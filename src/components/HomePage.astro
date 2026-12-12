@@ -2,7 +2,7 @@
 import Layout from './Layout.astro';
 import { getEntry } from 'astro:content';
 import copy from '../content/portfolio-home.json';
-import { caseHighlights } from '../content/case-highlights.mjs';
+import { serviceGroups } from '../content/service-groups.mjs';
 import { services } from '../content/services.mjs';
 import { guides } from '../content/guides.mjs';
 import { createEntryEnquiry } from '../content/enquiry.mjs';
@@ -12,7 +12,6 @@ const c = ru ? copy.ru : copy.en;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const catalog = base + '/showcase' + (ru ? '/' : '/en/');
 const projects = (await getEntry('showcase', 'projects_' + lang))?.data.projects ?? [];
-const picks = ['78-dosok','stalex-feed','arenda-pm-home-performance','diskprices-comparison-platform','wellland-facets','tara-bergman','seo-dashboard','codex-marketing-skills-workflow','wellland-editorial-ai-production','medicine-data'].flatMap(slug => projects.filter(p => p.slug === slug));
 const contacts = [
   {label:'Telegram · @wporgru',url:'https://t.me/wporgru'},
   {label:'zakaz@wp.org.ru',url:'mailto:zakaz@wp.org.ru'},
@@ -63,10 +62,6 @@ const orderTags = [ru?'Транзакционные письма':'Transactional
 const mediaTags = ['WebP','XnView',ru?'Оптимизация медиатеки WordPress':'WordPress media optimization',ru?'Исправление миниатюр каталога':'Catalog thumbnail repair',ru?'ИИ-увеличение изображений':'AI image upscaling',ru?'Генерация редакционных обложек по референсам':'Reference-based editorial cover generation'];
 const recoveryTags = ['ACF','MySQL','RabbitLoader','WP Rocket',ru?'Откат базы из резервной копии':'Database rollback from backup',ru?'Диагностика сбоев после обновления':'Post-update troubleshooting',ru?'Восстановление доступа в wp-admin':'WordPress admin access recovery'];
 const opsTags = ['Linux','Bash','cron','pigz',ru?'Обслуживание VPS':'VPS maintenance',ru?'Автоматизация резервных копий':'Backup automation',ru?'Проверка архивов и ротация':'Archive validation and retention',ru?'Аудит зависимостей медиатеки':'Media dependency auditing'];
-const roleLinks = c.roles.map(([label],i)=>({label,href:'#role-'+(i+1)}));
-const roleServices = ['website-redesign','catalog-automation','data-and-ai','technical-seo'].map(slug=>services.find(service=>service.slug===slug)!);
-const roleServiceSlugs = new Set(roleServices.map(service=>service.slug));
-const extraServices = services.filter(service=>!roleServiceSlugs.has(service.slug));
 const professionalProfile = 'https://wp.org.ru/about/';
 const person = {
   name:ru?'Олег Тишин':'Oleg Tishin',
@@ -86,35 +81,58 @@ const workSteps = ru ? [
   ['Retest the real workflows', 'Repeat the agreed checks after implementation and share the results. Label lab measurements as such. An open form does not prove delivery, and submitting a URL does not prove indexing.', 'arenda-pm-home-performance', 'How I tested speed and mobile homepage behavior'],
 ];
 const brief = createEntryEnquiry(lang,new URL(Astro.url.pathname,Astro.site ?? Astro.url).href,'home');
+const locale = ru ? 'ru' : 'en';
+const suffix = ru ? '/' : '/en/';
+const preview = (key:string) => base+'/media/previews/'+key+'--cover.webp';
+const featured = [
+  ['arenda-pm-home-performance','arenda-pm-catalog-indexability--seo-release-viewport.webp',ru?'Аренда-ПМ':'Arenda-PM',ru?'Скорость сайта':'Performance',ru?'72 → 96 баллов PageSpeed':'72 → 96 PageSpeed score',ru?'Ускорил мобильную главную: в лабораторном тесте LCP сократился с 6,8 до 2,7 с. Сохранил слайдер и подбор техники.':'Improved mobile homepage LCP from 6.8 to 2.7 seconds in lab tests while keeping the slider and equipment picker.'],
+  ['nomad-spain-landing-figma','nomad-spain-landing-figma--archive-full.webp','Digital Nomad',ru?'Дизайн и вёрстка':'Frontend',ru?'Лендинг по макету Figma':'From Figma to a live layout',ru?'Адаптировал страницу программы переезда в Испанию для компьютера и телефона. В кейсе — полный снимок страницы.':'Adapted a Spanish relocation landing page for desktop and mobile. The case includes a full-page capture.'],
+  ['stalex-feed','stalex-feed--site.png','STALEX',ru?'Автоматизация':'Automation',ru?'719 товаров из фида':'719 products from one feed',ru?'Разобрал нестандартный формат поставщика, разделил характеристики и исправил сопоставление наличия.':'Mapped a nonstandard supplier feed, separated specifications and corrected stock mapping.'],
+];
+const facts = [
+  ['15+',ru?'лет в веб-разработке':'years in web development','#experience'],
+  [projects.length,ru?'кейсов в портфолио':'published case studies',catalog],
+  ['582',ru?'заказа на Kwork':'completed Kwork orders','https://kwork.ru/user/wporgru'],
+  ['371',ru?'отзыв в архиве':'archived reviews','#client-feedback-title'],
+];
 ---
-<Layout title={c.title} description={c.description} lang={lang} profile={profile} section="main" personJsonLd={person} roleLinks={roleLinks}>
-<section class="container cv-home">
-  <div class="page-grid cv-grid">
-    <div class="main-content cv-main">
-      <article class="card hero">
-        <div class="hero__top">
-          <div>
-            <h1 class="hero__name">{c.h1}</h1>
-            <p class="hero__title">{ru ? '15+ лет в веб-разработке · Техническое SEO · Автоматизация' : '15+ years in web development · Technical SEO · Automation'}</p>
-            <p class="hero__summary">{c.lead}</p>
-            <div class="btnrow">
-              <a class="btn" href={brief.telegramHref} data-enquiry-telegram>{ru?'Обсудить проект':'Discuss a project'}</a>
-              <a class="btn btn--ghost" href={base+'/services'+(ru?'/':'/en/')}>{ru?'Услуги и примеры работ':'Services and case studies'}</a>
-              <a class="btn btn--ghost" href="#project-brief">{ru?'Что прислать для оценки':'What to send for an estimate'}</a>
-            </div>
-          </div>
+<Layout title={c.title} description={c.description} lang={lang} profile={profile} section="main" personJsonLd={person}>
+<div class="container studio">
+  <section class="intro">
+    <div class="pitch">
+      <p class="byline">{person.name} <span>/</span> {ru?'Веб-разработчик':'Web developer'}</p>
+      <h1>{ru?'Сайты и магазины':'Websites and stores'} <em>{ru?'на WordPress':'on WordPress'}</em> {ru?'и WooCommerce':'and WooCommerce'}</h1>
+      <p class="lead">{ru?'Запускаю магазины и дорабатываю действующие. Меняю дизайн, автоматизирую каталог и исправляю ошибки, из-за которых покупатель не может оформить заказ.':'I build and improve online stores. I redesign storefronts, automate supplier imports and fix the issues that stop customers from checking out.'}</p>
+      <div class="actions">
+        <a class="primary" href={brief.telegramHref} data-enquiry-telegram>{ru?'Обсудить проект':'Discuss a project'} <span aria-hidden="true">↗</span></a>
+        <a class="textlink" href="#work">{ru?'Смотреть работы':'View my work'} ↓</a>
+      </div>
+    </div>
+    <figure class="spotlight">
+      <div class="compare">
+        <fieldset>
+          <legend>{ru?'Главная магазина до и после редизайна':'Store homepage before and after redesign'}</legend>
+          <label><input type="radio" name="design" value="before"/><span>{ru?'До':'Before'}</span></label>
+          <label><input type="radio" name="design" value="after" checked/><span>{ru?'После':'After'}</span></label>
+        </fieldset>
+        <div class="browser">
+          <div class="browserbar" aria-hidden="true"><b></b>78dosok.ru</div>
+          <img class="after" src={preview('78-dosok--after-redesign.webp')} width="640" height="480" fetchpriority="high" alt={ru?'Витрина «78 Досок» после смены темы':'78 Dosok after the theme change'}/>
+          <img class="before" src={preview('78-dosok--before-redesign.webp')} width="640" height="480" loading="lazy" alt={ru?'Главная «78 Досок» до редизайна':'78 Dosok before the redesign'}/>
         </div>
-        <div class="hero__contacts">
-          <div class="section__title">{ru ? 'Контакты' : 'Contacts'}</div>
-          <div class="pillrow">{contacts.map(x=><a class="pill" href={x.url}>{x.label}</a>)}<a class="pill" href={professionalProfile}>{ru?'О разработчике':'About the developer (Russian)'}</a></div>
-        </div>
-      </article>
-
-      <article class="card card--achievements">
-        <h2 class="h2">{ru ? 'Достижения и результаты проектов' : 'Project achievements and measurable results'}</h2>
-        <ul class="list">
-          <li><a href={catalog}><strong>{projects.length} {ru?'кейсов в портфолио':'portfolio case studies'}</strong></a> — {ru?'с задачами, решениями и результатами на русском и английском.':'with briefs, solutions and outcomes in Russian and English.'}</li>
-          <li>{ru ? '582 выполненных заказа в собранном архиве Kwork; 371 отзыв сохранён со скриншотом.' : '582 completed orders in the collected Kwork archive; 371 reviews archived with screenshots.'}</li>
+      </div>
+      <figcaption><a href={projectHref('78-dosok')}>{ru?'78 Досок':'78 Dosok'} <span>↗</span></a>
+      <p>{ru?'Смена темы, редизайн и обновление магазина. После работ проверил 76 страниц.':'Theme replacement, redesign and store updates. Verified 76 pages after the changes.'}</p></figcaption>
+    </figure>
+  </section>
+  <div class="facts">{facts.map(([number,label,href])=><a href={String(href)}><strong>{number}</strong><span>{label}</span></a>)}</div>
+  <section class="chapter" id="work">
+    <div class="heading"><h2>{ru?'Избранные работы':'Selected work'}</h2><a class="textlink" href={catalog}>{ru?'Все кейсы':'All projects'} ({projects.length}) ↗</a></div>
+    <div class="trio">{featured.map(([slug,image,name,kind,title,body])=><a class="piece" href={projectHref(slug)}>
+      <div class="shot"><img src={preview(image)} loading="lazy" width="640" height="480" alt={name}/></div>
+      <div class="meta">{name} <span> / </span> {kind}</div><h3>{title} ↗</h3><p>{body}</p>
+    </a>)}</div>
+    <details class="more"><summary>{ru?'Ещё результаты проектов':'More project results'}</summary><ul class="list">
           {c.results.map(([title,body,slug])=><li><a href={projectHref(slug)}><strong>{title}</strong></a> — {body}</li>)}
           <li><a href={base+'/showcase/arenda-pm-catalog-indexability/'+(ru?'':'en/')}><strong>{ru?'Аренда-ПМ: 14 карточек открыты для индексации':'Arenda-PM: 14 listings made indexable'}</strong></a> — {ru?'сверил 83 адреса карты сайта и убрал подмены метаданных в теме.':'verified 83 sitemap URLs and removed theme metadata overrides.'}</li>
           <li><a href={base+'/showcase/bgtgroup-technical-seo-performance/'+(ru?'':'en/')}><strong>BGT Group: PageSpeed 37 → 86</strong></a> — {ru?'мобильный лабораторный замер; на компьютере 63 → 92.':'mobile lab measurement; desktop 63 → 92.'}</li>
@@ -122,105 +140,27 @@ const brief = createEntryEnquiry(lang,new URL(Astro.url.pathname,Astro.site ?? A
           <li><a href={base+'/showcase/faeton-blog-tag-archive-recovery/'+(ru?'':'en/')}><strong>{ru?'«Фаэтон»: 81 восстановленный архив тегов':'Faeton: 81 restored tag archives'}</strong></a> — {ru?'исправил ошибочный редирект и устранил пропуски записей при перелистывании.':'fixed the erroneous redirect and removed pagination gaps.'}</li>
           <li><a href={base+'/showcase/wellland-editorial-ai-production/'+(ru?'':'en/')}><strong>{ru?'Wellland: 6 публикаций и обложки на 93,8% легче':'Wellland: 6 publications and 93.8% lighter covers'}</strong></a> — {ru?'запустил редакционный раздел с кейсами, фильтрами по отраслям и подписанными ИИ-иллюстрациями.':'launched an editorial section with case studies, industry filters and labeled AI illustrations.'}</li>
           <li><a href={base+'/showcase/megawatt-service-template-migration/'+(ru?'':'en/')}><strong>{ru?'«Мегаватт»: 136 страниц услуг на новом шаблоне':'Megawatt: 136 service pages on a new template'}</strong></a> — {ru?'на тестовой копии проверил все страницы; у 135 из 136 сохранились адреса.':'verified every page on staging; 135 of 136 kept their URLs.'}</li>
-        </ul>
-      </article>
 
-      <section class="card" aria-labelledby="client-feedback-title">
-        <h2 class="h2" id="client-feedback-title">{ru?'Что заказчики отметили после сдачи':'What clients said after delivery'}</h2>
-        <p class="muted">{ru?'Короткие фрагменты отзывов на Kwork. В кейсах — задачи, ход работ и подтверждённые результаты.':'Short excerpts from Kwork reviews, translated from Russian. The case studies describe the briefs, work and verified outcomes.'}</p>
-        <ul class="list">
-          {customerNotes.map(({slug,project,quote})=><li data-client-note={slug}>
-            <a href={projectHref(slug)}><strong>{project}</strong></a> — <q>{quote}</q>
-          </li>)}
-        </ul>
-        <p><a href="https://kwork.ru/user/wporgru">{ru?'Открыть профиль и отзывы на Kwork':'View the Kwork profile and reviews'}</a></p>
-      </section>
-
-      <section class="section section--experience">
-        <h2 class="h2">{ru ? 'Профессиональный опыт в веб-разработке' : 'Professional web development experience'}</h2>
-        <div class="stack">
-          {c.experience.map(([title,body])=>{
-            const [name,period]=title.split(' · ');
-            return <article class="card item">
-              <div class="item__top"><strong>{name}</strong><span class="muted">{period}</span></div>
-              <ul class="list"><li>{body}</li></ul>
-            </article>;
-          })}
-        </div>
-      </section>
-
-      <section class="section cv-extra">
-        <h2 class="h2">{c.rolesTitle}</h2>
-        <div class="stack">{c.roles.map(([title,body],i)=><article class="card item" id={'role-'+(i+1)}>
-          <h3 class="h2">{title}</h3>
-          <p class="muted">{body}</p>
-          <a class="pill" href={base+'/services/'+roleServices[i].slug+(ru?'/':'/en/')}>{roleServices[i][ru?'ru':'en'][0]}</a>
-        </article>)}</div>
-        {extraServices.map(service=><article class="card item" style="margin-top: 14px">
-          <h3 class="h2">{service[ru?'ru':'en'][0]}</h3>
-          <p class="muted">{service[ru?'ru':'en'][1]}</p>
-          <a class="pill" href={base+'/services/'+service.slug+(ru?'/':'/en/')}>{ru?'Что входит в работу':'What the work covers'}</a>
-        </article>)}
-      </section>
-
-      <section class="section cv-extra">
-        <h2 class="h2">{c.workTitle}</h2>
-        <div class="stack">{picks.map(p=><article class="card item"><h3 class="h2"><a href={base+'/showcase/'+p.slug+(ru?'/':'/en/')}>{p.name}</a></h3><p class="muted">{caseHighlights[p.slug]?.[ru?'ru':'en'] ?? p.description}</p></article>)}</div>
-        <p><a class="btn btn--ghost" href={catalog}>{c.all} →</a></p>
-      </section>
-
-      <section class="section cv-extra">
-        <h2 class="h2">{ru?'Как я веду проекты и проверяю результат':'How I plan projects and verify outcomes'}</h2>
-        <ol class="list work-steps">
-          {workSteps.map(([title,body,slug,label])=><li class="card item">
-            <h3 class="h2">{title}</h3>
-            <p>{body}</p>
-            <a href={base+'/showcase/'+slug+(ru?'/':'/en/')}>{label}</a>
-          </li>)}
-        </ol>
-      </section>
-
-      <section class="card cv-extra">
-        <h2 class="h2">{ru?'Практические руководства для владельцев сайтов':'Practical guides for site owners'}</h2>
-        <ul class="list">
-          {guides.map(guide=><li><a href={base+'/guides/'+guide.slug+(ru?'/':'/en/')}>{guide[ru?'ru':'en'].title}</a></li>)}
-        </ul>
-        <a class="btn btn--ghost" href={base+'/guides'+(ru?'/':'/en/')}>{ru?'Все руководства по темам':'Browse guides by topic'}</a>
-      </section>
-
-      <section class="card cv-extra" id="project-brief" aria-labelledby="project-brief-title">
-        <h2 class="h2" id="project-brief-title">{c.contactTitle}</h2>
-        <p>{c.contactText}</p>
-        <ul class="list">
-          <li>{ru?'Новый сайт: пример, основные разделы и действие, которое должен выполнить посетитель.':'New site: a reference, key sections and the action visitors should take.'}</li>
-          <li>{ru?'Доработка: адрес страницы, что происходит сейчас и что должно измениться.':'Existing site: the affected URL, current behavior and desired change.'}</li>
-          <li>{ru?'Импорт или автоматизация: небольшой пример исходных данных и ожидаемого результата.':'Import or automation: a small sample of the input and expected output.'}</li>
-        </ul>
-        <p class="muted">{ru?'Доступы и пароли для первого обсуждения не нужны.':'No credentials or passwords are needed for the first discussion.'}</p>
-        <div class="btnrow">
-          <a class="btn" href={brief.href} data-enquiry-email>{ru?'Открыть шаблон письма':'Open enquiry email template'}</a>
-          <a class="btn btn--ghost" href={brief.telegramHref} data-enquiry-telegram>{ru?'Написать в Telegram':'Message me on Telegram'}</a>
-        </div>
-      </section>
-    </div>
-
-    <aside class="sidebar cv-sidebar">
-      <article class="card card--downloads" id="resume" tabindex="-1" aria-labelledby="resume-heading">
-        <h2 class="h2" id="resume-heading">{ru ? 'Скачать резюме и портфолио' : 'Download résumé and portfolio'}</h2>
-        <div class="skillsgroup__title">{ru ? 'Людям' : 'For people'}</div>
-        <div class="btnrow">
-          <a class="btn" href={downloadUrls.pdf} download aria-label={ru ? 'Скачать резюме PDF' : 'Download resume PDF'}>PDF</a>
-          <a class="btn btn--ghost" href={downloadUrls.docx} download aria-label={ru ? 'Скачать резюме DOCX' : 'Download resume DOCX'}>DOCX</a>
-        </div>
-        <div class="skillsgroup__title">{ru ? 'Для ATS' : 'For ATS'}</div>
-        <div class="btnrow">
-          <a class="btn btn--ghost" href={downloadUrls.pdfAts} download aria-label={ru ? 'Скачать одноколоночное резюме PDF для ATS' : 'Download single-column ATS resume PDF'}>PDF</a>
-          <a class="btn btn--ghost" href={downloadUrls.txt} download aria-label={ru ? 'Скачать текстовое резюме TXT' : 'Download plain text resume'}>TXT</a>
-        </div>
-      </article>
-      <article class="card card--skills">
-        <h2 class="h2">{ru ? 'Навыки и технологии веб-разработки' : 'Web development skills and technologies'}</h2>
-        <div class="skillsgrid">{c.skills.map(([group],i)=><div class="skillsgroup">
+    </ul></details>
+  </section>
+  <section class="chapter" id="services">
+    <div class="heading"><h2>{ru?'Чем могу помочь':'What I can help with'}</h2><a class="textlink" href={base+'/services'+suffix}>{ru?'Все услуги':'All services'} ↗</a></div>
+    {serviceGroups.map((group,i)=><details class="offer" id={'role-'+(i+1)}>
+      <summary><strong>{group[locale][0]}</strong><span>{group[locale][1]}</span></summary>
+      <div class="directory">{group.slugs.map(slug=><a href={base+'/services/'+slug+suffix}>{services.find(s=>s.slug===slug)![locale][0]} ↗</a>)}</div>
+    </details>)}
+  </section>
+  <section class="chapter">
+    <div class="heading"><h2 id="client-feedback-title">{ru?'Отзывы заказчиков':'Client feedback'}</h2><a class="textlink" href="https://kwork.ru/user/wporgru">{ru?'Профиль на Kwork':'Kwork profile'} ↗</a></div>
+    <div class="trio">{customerNotes.map(({slug,project,quote})=><blockquote data-client-note={slug}><q>{quote}</q><a href={projectHref(slug)}>{project} ↗</a></blockquote>)}</div>
+    <p class="fine">{ru?'Фрагменты отзывов на Kwork. По ссылкам — подробности каждого проекта.':'Excerpts from Kwork reviews, translated from Russian. Follow each link for project details.'}</p>
+  </section>
+  <section class="chapter" id="experience">
+    <h2>{ru?'Как я работаю':'How I work'}</h2>
+    <div class="trio steps">{workSteps.map(([title,body,slug,label],i)=><article><div class="num">0{i+1}</div><h3>{title}</h3><p>{body}</p><a href={projectHref(slug)}>{label} ↗</a></article>)}</div>
+    <details class="more"><summary>{c.experienceTitle}</summary>{c.experience.map(([title,body])=><p><strong>{title}</strong><br/>{body}</p>)}</details>
+    <details class="more"><summary>{c.skillsTitle}</summary>
+<div class="skillsgrid">{c.skills.map(([group],i)=><div class="skillsgroup">
           <div class="skillsgroup__title">{group}</div>
           <ul class="tags">{skillTags[i].map(tag=><li class="tag">{tag}</li>)}</ul>
           <p class="skill-example">{ru?'Кейс:':'Case study:'} <a data-skill-example href={projectHref(skillExamples[i][0])}>{skillExamples[i][ru?1:2]}</a></p>
@@ -260,33 +200,33 @@ const brief = createEntryEnquiry(lang,new URL(Astro.url.pathname,Astro.site ?? A
           <ul class="tags">{opsTags.map(tag=><li class="tag">{tag}</li>)}</ul>
           <p class="skill-example"><a href={projectHref('klimat-profi-backup-automation')}>{ru?'Автоматические копии, ротация и проверка читаемости дампа':'Automatic backups, retention and dump integrity checks'}</a></p>
         </div></div>
+
+    </details>
+    <details class="more"><summary>{ru?'Практические руководства':'Practical guides'}</summary><div class="directory">{guides.map(g=><a href={base+'/guides/'+g.slug+suffix}>{g[locale].title} ↗</a>)}</div></details>
+  </section>
+  <section id="project-brief" class="contact">
+    <div><h2>{ru?'Обсудим ваш проект?':'Tell me about your project'}</h2><p>{c.contactText}</p>
+      <div class="actions"><a class="primary" href={brief.telegramHref} data-enquiry-telegram>{ru?'Написать в Telegram':'Message on Telegram'} ↗</a><a class="textlink" href={brief.href} data-enquiry-email>{ru?'Отправить письмо':'Send an email'} ↗</a></div>
+      <p class="fine">{c.hours}</p>
+    </div>
+    <div class="channels">{contacts.map(x=><a href={x.url}>{x.label}</a>)}<a href={professionalProfile}>{ru?'О разработчике':'About the developer'}</a></div>
+  </section>
+      <article class="card card--downloads" id="resume" tabindex="-1" aria-labelledby="resume-heading">
+        <h2 class="h2" id="resume-heading">{ru ? 'Скачать резюме и портфолио' : 'Download résumé and portfolio'}</h2>
+        <div class="skillsgroup__title">{ru ? 'Людям' : 'For people'}</div>
+        <div class="btnrow">
+          <a class="btn" href={downloadUrls.pdf} download aria-label={ru ? 'Скачать резюме PDF' : 'Download resume PDF'}>PDF</a>
+          <a class="btn btn--ghost" href={downloadUrls.docx} download aria-label={ru ? 'Скачать резюме DOCX' : 'Download resume DOCX'}>DOCX</a>
+        </div>
+        <div class="skillsgroup__title">{ru ? 'Для ATS' : 'For ATS'}</div>
+        <div class="btnrow">
+          <a class="btn btn--ghost" href={downloadUrls.pdfAts} download aria-label={ru ? 'Скачать одноколоночное резюме PDF для ATS' : 'Download single-column ATS resume PDF'}>PDF</a>
+          <a class="btn btn--ghost" href={downloadUrls.txt} download aria-label={ru ? 'Скачать текстовое резюме TXT' : 'Download plain text resume'}>TXT</a>
+        </div>
       </article>
-    </aside>
-  </div>
-</section>
+
+</div>
 </Layout>
 <style>
-.cv-home{padding-block:16px 32px}
-.skill-example{margin:8px 0 0;color:var(--muted);font-size:.875rem}
-.skill-example a{color:var(--text);text-decoration:underline;text-underline-offset:.2em}
-#project-brief{scroll-margin-top:8rem}
-.work-steps{display:grid;gap:14px;list-style-position:inside;padding:0}
-.work-steps h3{display:inline}
-#resume{scroll-margin-top:85px}
-#resume:target{outline:2px solid rgba(var(--accent-rgb) / .65);outline-offset:2px}
-.cv-grid :global([id^="role-"]){scroll-margin-top:85px}
-@media(max-width:480px){
-  #resume{scroll-margin-top:136px}
-  .cv-grid :global([id^="role-"]){scroll-margin-top:120px}
-}
-@media(max-width:360px){
-  #resume{scroll-margin-top:152px}
-}
-@media(min-width:960px){
-  .cv-sidebar{grid-column:1;grid-row:1}
-  .cv-main{grid-column:2;grid-row:1;min-width:0}
-}
-@media(max-width:959px){
-  .cv-grid .cv-extra{order:6}
-}
+  @import '../styles/studio.css';
 </style>

@@ -67,7 +67,7 @@ const pageTitle = projectTitle === 'CV Hub' ? 'CV Hub' : `${projectTitle} — WP
   <!-- Nav: back + share button -->
   <nav class="project-page__nav">
     <a class="btn btn--ghost" href={showcaseHref}>{lang === "ru" ? "← Все проекты" : "← All projects"}</a>
-    <a class="btn btn--ghost" href="#enquiry">{ru?'Заказать похожую работу':'Request similar work'}</a>
+    <a class="btn btn--ghost" href="#enquiry">{ru?'Обсудить задачу':'Discuss a project'}</a>
     
     {data.shareable === true && (
       <button 
@@ -258,6 +258,13 @@ const pageTitle = projectTitle === 'CV Hub' ? 'CV Hub' : `${projectTitle} — WP
     justify-content: start;
     gap: 16px;
     flex-wrap: wrap;
+  }
+  .project-page__nav a:first-child{background:none;border:0;padding-inline:0;color:var(--muted)}
+  .project-page__nav a[href="#enquiry"]{background:var(--accent);color:#102016;border:0;border-radius:8px}
+  @media(max-width:480px){
+    .project-page__nav{gap:12px}
+    .project-page__nav .btn{font-size:14px;padding-block:9px}
+    .project-page__nav a[href="#enquiry"]{padding-inline:12px}
   }
 
   .project-page__header {

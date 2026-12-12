@@ -56,6 +56,7 @@ const withBase = (p = '') => {
 const featuredMedia = media.find((m) => m.featured) ?? media[0] ?? null;
 const featuredImage = projectImage(featuredMedia?.src);
 const isInternal = (url: string) => url.startsWith('/') && !url.startsWith('//');
+const caseHref = withBase('/showcase/'+project.slug+(lang==='ru'?'/':'/en/'));
 
 // Inline style override if accent HEX is provided
 const accentStyle = accent ? `--card-accent: ${accent};` : '';
@@ -92,7 +93,7 @@ const accentStyle = accent ? `--card-accent: ${accent};` : '';
             {year && <span class="muted" data-project-year>{role ? ' · ' : ''}{year}</span>}
           </div>
         )}
-        <h2 class="card__title">{title}</h2>
+        <h2 class="card__title"><a href={caseHref}>{title}</a></h2>
       </div>
     </header>
 
@@ -253,7 +254,7 @@ const accentStyle = accent ? `--card-accent: ${accent};` : '';
             {year && <span class="muted" data-project-year>{role ? ' · ' : ''}{year}</span>}
           </div>
         )}
-        <h2 class="card__title">{title}</h2>
+        <h2 class="card__title"><a href={caseHref}>{title}</a></h2>
       </div>
     </header>
 
@@ -272,6 +273,7 @@ const accentStyle = accent ? `--card-accent: ${accent};` : '';
         )}
 
         {(featuredMedia.type === 'image' || featuredMedia.type === 'gif') && (
+          <a class="case-cover" href={caseHref} aria-label={title}>
           <img
             class="media__el"
             src={withBase(featuredImage?.cover ?? featuredMedia.src)}
@@ -282,6 +284,7 @@ const accentStyle = accent ? `--card-accent: ${accent};` : '';
             fetchpriority={eager ? 'high' : undefined}
             onerror="this.closest('.media')?.remove();"
           />
+          </a>
         )}
 
         {media.length > 1 && (
