@@ -9,6 +9,10 @@ stack:
   - CAPTCHA
   - CDEK
 blocks:
+  - type: image
+    src: /media/projects/presnya-tea-captcha-cdek/editorial-cover.webp
+    alt: "Illustration: Presnya Tea: CAPTCHA and delivery setup"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Refined an existing tea storefront, extending protection beyond an already

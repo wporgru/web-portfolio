@@ -10,6 +10,10 @@ stack:
   - Stock visibility
   - Telegram
 blocks:
+  - type: image
+    src: /media/projects/woocommerce-checkout-in-stock-recommendations/editorial-cover.webp
+    alt: "Illustration: Simpler checkout and in-stock product recommendations"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: "Improved two related store flows: placing an order without postcode-based

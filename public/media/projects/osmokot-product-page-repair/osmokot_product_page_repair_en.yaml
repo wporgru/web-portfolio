@@ -8,6 +8,10 @@ stack:
   - WooCommerce
   - Yandex Metrica
 blocks:
+  - type: image
+    src: /media/projects/osmokot-product-page-repair/editorial-cover.webp
+    alt: "Illustration: Repairing an Osmokot product page and its template"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: A product page failed and its template displayed an unnecessary menu

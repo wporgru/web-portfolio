@@ -9,6 +9,10 @@ stack:
   - XML
   - Catalog Migration
 blocks:
+  - type: image
+    src: /media/projects/furniture-catalog-csv-migration/editorial-cover.webp
+    alt: "Illustration: Migrating a furniture catalog to WooCommerce"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Migrated supplier products into an existing furniture catalog where

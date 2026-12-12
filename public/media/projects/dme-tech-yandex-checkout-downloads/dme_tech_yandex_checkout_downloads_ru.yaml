@@ -10,6 +10,10 @@ stack:
   - Digital downloads
   - Checkout
 blocks:
+  - type: image
+    src: /media/projects/dme-tech-yandex-checkout-downloads/editorial-cover.webp
+    alt: "Иллюстрация: DME Tech: оплата и выдача файлов через WooCommerce"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: Покупателю цифрового файла нужно было оформить заказ без обязательной
@@ -33,3 +37,6 @@ blocks:
     links:
       - label: "Следующий этап: платёжные кнопки и мобильная витрина"
         url: /showcase/dme-tech-payment-buttons-mobile/
+  - type: text
+    title: "ЮKassa в WooCommerce: что проверить"
+    body: "Сравните доступность загрузки DME Tech для неоплаченного и оплаченного заказа. Отдельно проверьте ссылку из письма."

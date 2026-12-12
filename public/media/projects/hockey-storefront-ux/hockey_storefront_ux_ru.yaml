@@ -10,6 +10,10 @@ stack:
   - Mobile layout
   - Product variants
 blocks:
+  - type: image
+    src: /media/projects/hockey-storefront-ux/editorial-cover.webp
+    alt: "Иллюстрация: Редизайн карточек и мобильной витрины магазина"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: После переноса каталога нужно было облегчить выбор вариации, разгрузить
@@ -31,3 +35,6 @@ blocks:
     links:
       - label: "Предыдущий этап: перенос каталога из InSales"
         url: /showcase/hockey-insales-woodmart/
+  - type: text
+    title: "Доработка сайта: что проверить"
+    body: "На телефоне последовательно выберите модификацию, просмотрите фото и вернитесь в список. Проверьте, сохранился ли выбор."

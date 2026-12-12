@@ -9,6 +9,10 @@ stack:
   - LuckyWP
   - Editorial workflow
 blocks:
+  - type: image
+    src: /media/projects/generatepress-editorial-blog/editorial-cover.webp
+    alt: "Illustration: GeneratePress blog: article layout and auto contents"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: A blog that is easy to read and extend
     body: "In January 2023, the client needed a foundation for a lightweight

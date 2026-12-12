@@ -11,6 +11,10 @@ stack:
   - SEO migration
   - Playwright
 blocks:
+  - type: image
+    src: /media/projects/megawatt-service-template-migration/editorial-cover.webp
+    alt: "Illustration: Megawatt: migrating 136 commercial WordPress pages"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: On staging, commercial services needed to be separated from articles and

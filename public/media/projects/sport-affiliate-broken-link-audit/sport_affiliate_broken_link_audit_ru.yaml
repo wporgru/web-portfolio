@@ -9,6 +9,10 @@ stack:
   - WP All Import
   - SQL
 blocks:
+  - type: image
+    src: /media/projects/sport-affiliate-broken-link-audit/editorial-cover.webp
+    alt: "Иллюстрация: Sport-man: расследование битых партнёрских ссылок"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Зачем искать источник до исправления
     body: Запись в партнёрском отчёте показывает, что конкретная ссылка не сработала. Но прежде
@@ -47,3 +51,6 @@ blocks:
         url: /services/affiliate-link-audit/
       - label: "Отдельный кейс: обратимая пауза для 1 892 предложений"
         url: /showcase/sport-affiliate/
+  - type: text
+    title: "Партнёрская витрина: что проверить"
+    body: "Для Sport-man запишите конечный адрес и доступность точного варианта. Ответ сервера 200 может скрывать переход на главную продавца."

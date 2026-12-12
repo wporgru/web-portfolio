@@ -8,6 +8,10 @@ stack:
   - Data export
   - Bulk editing
 blocks:
+  - type: image
+    src: /media/projects/woocommerce-bulk-editor/editorial-cover.webp
+    alt: "Иллюстрация: Выгрузка каталога и массовое редактирование товаров"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: Владельцу требовался полный экспорт каталога и более удобный способ вносить
@@ -27,3 +31,6 @@ blocks:
     links:
       - label: Объединение товарных таблиц CWZ и Artred
         url: /showcase/two-brand-catalog-merge/
+  - type: text
+    title: "Настройка WooCommerce: что проверить"
+    body: "Сохраните исходную выгрузку и измените только одно поле в небольшой группе. Сравните остальные столбцы до массового применения."

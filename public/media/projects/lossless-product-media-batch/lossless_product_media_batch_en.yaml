@@ -10,6 +10,10 @@ stack:
   - Lossless optimization
   - Catalog media
 blocks:
+  - type: image
+    src: /media/projects/lossless-product-media-batch/editorial-cover.webp
+    alt: "Illustration: Lossless batch optimization of catalog images"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Processed a large product-image archive while preserving filenames and

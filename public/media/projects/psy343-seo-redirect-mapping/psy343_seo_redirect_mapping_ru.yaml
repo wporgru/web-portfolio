@@ -12,6 +12,10 @@ stack:
   - 301 redirects
   - Technical SEO
 blocks:
+  - type: image
+    src: /media/projects/psy343-seo-redirect-mapping/editorial-cover.webp
+    alt: "Иллюстрация: Карта редиректов для редизайна сайта психолога"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: При редизайне менялись устаревшие адреса с кириллицей, датами и
@@ -37,3 +41,6 @@ blocks:
     links:
       - label: "Связанный этап: редизайн на Gutenberg"
         url: /showcase/psy343-gutenberg-site-redesign/
+  - type: text
+    title: "Настройка редиректов: что проверить"
+    body: "Сопоставьте старый адрес каждой консультации с близкой по смыслу новой страницей. Общая переадресация на главную теряет контекст."

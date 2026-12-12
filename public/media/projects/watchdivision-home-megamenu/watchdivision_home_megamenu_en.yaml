@@ -10,6 +10,10 @@ stack:
   - Figma
   - Responsive design
 blocks:
+  - type: image
+    src: /media/projects/watchdivision-home-megamenu/editorial-cover.webp
+    alt: "Illustration: WatchDivision homepage and mega menu redesign"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Updated the homepage and mega menu of an existing watch store using client

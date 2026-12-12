@@ -12,6 +12,10 @@ stack:
   - Data validation
   - Affiliate catalogs
 blocks:
+  - type: image
+    src: /media/projects/affiliate-feed-readiness-audit/editorial-cover.webp
+    alt: "Illustration: Feed readiness audit across three affiliate networks"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Needed to choose sources for an affiliate storefront. An API offer listing

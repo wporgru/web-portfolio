@@ -8,6 +8,10 @@ stack:
   - MySQL
   - Redirect diagnostics
 blocks:
+  - type: image
+    src: /media/projects/metakredits-wordpress-domain-recovery/editorial-cover.webp
+    alt: "Illustration: Metakredits WordPress recovery on a new domain"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: "The client wanted an existing WordPress site to open on the new metakredits.lv domain. This order covered domain-to-hosting setup and recovery after the switch, not a ground-up build. Once the domain was activated, visitors were redirected to finlat.lv because the site was using the wrong database. A planned blog and 30 future articles were not part of this order."

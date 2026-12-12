@@ -9,6 +9,10 @@ stack:
   - WordPress
   - Content import
 blocks:
+  - type: image
+    src: /media/projects/course-catalog-excel/editorial-cover.webp
+    alt: "Illustration: Importing a training course catalog from Excel"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The training provider needed to move its prepared course catalog into

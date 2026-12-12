@@ -13,6 +13,10 @@ stack:
   - SHA-256
   - GitHub Actions
 blocks:
+  - type: image
+    src: /media/projects/medimarket-image-fallback-recovery/editorial-cover.webp
+    alt: "Иллюстрация: MediMarket24: восстановление 120 изображений каталога"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: В каталоге пропадали изображения, когда поставщик временно не отвечал.
@@ -37,3 +41,6 @@ blocks:
     links:
       - label: "Связанная работа: аналитика партнёрских переходов"
         url: /showcase/medimarket-affiliate-click-attribution/
+  - type: text
+    title: "Изображения на сайте: что проверить"
+    body: "Для восстановленных фото MediMarket24 сопоставьте точную упаковку с карточкой. Если совпадение сомнительно, лучше оставить нейтральную заглушку."

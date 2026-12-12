@@ -10,6 +10,10 @@ stack:
   - Excerpt
   - Product attributes
 blocks:
+  - type: image
+    src: /media/projects/woocommerce-excerpt-import-repair/editorial-cover.webp
+    alt: "Illustration: Restoring short descriptions in a WooCommerce import"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Repaired a product update where spreadsheet values did not match what

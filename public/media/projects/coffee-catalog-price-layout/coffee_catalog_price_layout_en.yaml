@@ -9,6 +9,10 @@ stack:
   - Figma
   - Product variations
 blocks:
+  - type: image
+    src: /media/projects/coffee-catalog-price-layout/editorial-cover.webp
+    alt: "Illustration: WooCommerce coffee cards with pack-size options"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Refined catalog cards from a design mockup so shoppers could see current

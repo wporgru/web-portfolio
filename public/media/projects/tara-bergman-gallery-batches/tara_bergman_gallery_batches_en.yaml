@@ -12,6 +12,10 @@ stack:
   - Image loading
   - Playwright
 blocks:
+  - type: image
+    src: /media/projects/tara-bergman-gallery-batches/editorial-cover.webp
+    alt: "Illustration: Tara Bergman: faster photo galleries with batch loading"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Almost three hundred photos already used lazy loading, yet opening the

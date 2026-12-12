@@ -10,6 +10,10 @@ stack:
   - Checkout
   - Payment QA
 blocks:
+  - type: image
+    src: /media/projects/robokassa-woocommerce-payment-acceptance/editorial-cover.webp
+    alt: "Illustration: Robokassa for WooCommerce: test payment and refund request"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: "The store needed to accept payments through Robokassa and send order

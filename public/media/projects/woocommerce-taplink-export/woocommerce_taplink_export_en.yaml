@@ -9,6 +9,10 @@ stack:
   - Catalog export
   - Taplink
 blocks:
+  - type: image
+    src: /media/projects/woocommerce-taplink-export/editorial-cover.webp
+    alt: "Illustration: Exporting a WooCommerce catalog for Taplink"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Prepared a portable product spreadsheet with euro prices so the owner

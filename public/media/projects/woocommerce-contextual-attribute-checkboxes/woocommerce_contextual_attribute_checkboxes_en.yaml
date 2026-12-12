@@ -10,6 +10,10 @@ stack:
   - Catalog filters
   - Taxonomies
 blocks:
+  - type: image
+    src: /media/projects/woocommerce-contextual-attribute-checkboxes/editorial-cover.webp
+    alt: "Illustration: WooCommerce category filters with attribute checkboxes"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Shoppers needed multi-select attributes and product counts. The long

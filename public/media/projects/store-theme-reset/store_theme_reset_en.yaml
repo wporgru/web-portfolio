@@ -8,6 +8,10 @@ stack:
   - WPBakery
   - Recovery
 blocks:
+  - type: image
+    src: /media/projects/store-theme-reset/editorial-cover.webp
+    alt: "Illustration: Resetting a WordPress store after failed page edits"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The homepage disappeared on an existing WooCommerce store after unsuccessful editing. The client needed a working foundation, but first we had to determine whether the host could restore a backup and what would happen to existing content. The store had not yet been substantially populated, so a clean reinstall was an option—but only after its consequences were explained and approved.

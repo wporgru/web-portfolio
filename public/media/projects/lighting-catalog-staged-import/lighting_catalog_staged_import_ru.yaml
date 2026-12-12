@@ -10,6 +10,10 @@ stack:
   - Cron
   - Hosting
 blocks:
+  - type: image
+    src: /media/projects/lighting-catalog-staged-import/editorial-cover.webp
+    alt: "Иллюстрация: Поэтапный импорт большого каталога освещения"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: Подготовил каталог освещения к загрузке по частям. Главным ограничением
@@ -31,3 +35,6 @@ blocks:
     links:
       - label: "Связанный этап: навигация и фильтры витрины"
         url: /showcase/lighting-catalog-navigation/
+  - type: text
+    title: "Импорт товаров в WooCommerce: что проверить"
+    body: "На границе двух партий светильников сверьте последние и первые артикулы. Разрывы проще обнаружить до следующей загрузки."

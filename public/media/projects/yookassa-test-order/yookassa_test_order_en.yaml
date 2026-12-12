@@ -8,6 +8,10 @@ stack:
   - YooKassa
   - Payment QA
 blocks:
+  - type: image
+    src: /media/projects/yookassa-test-order/editorial-cover.webp
+    alt: "Illustration: Integrating YooKassa and testing payment and receipt"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Add an online payment flow to an existing service store. Handoff needed

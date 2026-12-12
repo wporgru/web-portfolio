@@ -10,6 +10,10 @@ stack:
   - Elementor
   - Altr
 blocks:
+  - type: image
+    src: /media/projects/altr-storefront-adaptation/editorial-cover.webp
+    alt: "Illustration: Adapting an existing WooCommerce store to Altr"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Adapted an off-the-shelf theme to an existing store, retaining key pages

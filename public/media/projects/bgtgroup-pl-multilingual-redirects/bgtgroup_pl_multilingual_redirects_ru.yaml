@@ -10,6 +10,10 @@ stack:
   - Redirects
   - Localization
 blocks:
+  - type: image
+    src: /media/projects/bgtgroup-pl-multilingual-redirects/editorial-cover.webp
+    alt: "Иллюстрация: Редиректы и битые ссылки трёх языковых версий"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: Доработал поисковую навигацию польской, английской и русской версий BGT
@@ -32,3 +36,6 @@ blocks:
     links:
       - label: "Другой сайт BGT Group: техническое SEO и скорость"
         url: /showcase/bgtgroup-technical-seo-performance/
+  - type: text
+    title: "Настройка редиректов: что проверить"
+    body: "Проследите старую ссылку на каждом языке до конечной страницы. Рабочий редирект на другую языковую версию всё равно нарушает маршрут читателя."

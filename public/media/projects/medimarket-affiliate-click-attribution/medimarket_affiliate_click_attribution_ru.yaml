@@ -12,6 +12,10 @@ stack:
   - Admitad
   - Event tracking
 blocks:
+  - type: image
+    src: /media/projects/medimarket-affiliate-click-attribution/editorial-cover.webp
+    alt: "Иллюстрация: MediMarket24: аналитика партнёрских переходов"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: На витрине один товар мог появляться на главной, в каталоге, рекомендациях
@@ -35,3 +39,6 @@ blocks:
     links:
       - label: "Связанная работа: устойчивость ежедневных релизов"
         url: /showcase/medimarket-ci-recrawl-resilience/
+  - type: text
+    title: "Партнёрская витрина: что проверить"
+    body: "Сравните клики MediMarket24 с исходящими переходами в партнёрской статистике. Переход не равен подтверждённому заказу."

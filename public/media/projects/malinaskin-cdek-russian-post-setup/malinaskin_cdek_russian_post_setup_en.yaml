@@ -9,6 +9,10 @@ stack:
   - Russian Post
   - Shipping integrations
 blocks:
+  - type: image
+    src: /media/projects/malinaskin-cdek-russian-post-setup/editorial-cover.webp
+    alt: "Illustration: Malinaskin: CDEK and Russian Post integration"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: A skincare store needed two agreed carriers in one WooCommerce shop. The

@@ -47,3 +47,6 @@ blocks:
         url: /services/catalog-automation/
       - label: Перенос WordPress и WooCommerce
         url: /services/hosting-migration/
+  - type: text
+    title: "Создание интернет-магазина на WordPress: что проверить"
+    body: "Сверьте одинаковый сорт чая в двух каталогах: пачки разного веса нельзя объединять только по названию."

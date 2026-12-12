@@ -11,6 +11,10 @@ stack:
   - Product attributes
   - Catalog filters
 blocks:
+  - type: image
+    src: /media/projects/lightproof-elementor-catalog-filters/editorial-cover.webp
+    alt: "Illustration: Lightproof: configuring and repairing an Elementor filter"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The owner was building an Elementor store, but attribute filtering did not

@@ -10,6 +10,10 @@ stack:
   - Navigation
   - On-page SEO
 blocks:
+  - type: image
+    src: /media/projects/construction-services-site/editorial-cover.webp
+    alt: "Illustration: Reworking service pages for a construction company"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The construction company needed to remove demo projects and give visitors

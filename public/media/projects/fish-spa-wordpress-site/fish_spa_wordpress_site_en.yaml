@@ -8,6 +8,10 @@ stack:
   - Responsive design
   - Client handover
 blocks:
+  - type: image
+    src: /media/projects/fish-spa-wordpress-site/editorial-cover.webp
+    alt: "Illustration: Fish Spa: service website and owner handover"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief
     body: Build a WordPress service website for Fish Spa using an agreed reference

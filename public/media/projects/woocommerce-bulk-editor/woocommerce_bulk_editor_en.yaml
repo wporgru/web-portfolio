@@ -8,6 +8,10 @@ stack:
   - Data export
   - Bulk editing
 blocks:
+  - type: image
+    src: /media/projects/woocommerce-bulk-editor/editorial-cover.webp
+    alt: "Illustration: Catalog export and bulk product editing in WooCommerce"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The store owner needed a full catalog export and a way to make repetitive updates

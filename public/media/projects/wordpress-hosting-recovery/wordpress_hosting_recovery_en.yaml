@@ -9,6 +9,10 @@ stack:
   - MySQL
   - Incident recovery
 blocks:
+  - type: image
+    src: /media/projects/wordpress-hosting-recovery/editorial-cover.webp
+    alt: "Illustration: Recovering a WordPress site after a malware incident"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: In addition to cleanup, the job required restoring admin access and

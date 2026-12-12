@@ -12,6 +12,10 @@ stack:
   - Search Console
   - Yandex Webmaster
 blocks:
+  - type: image
+    src: /media/projects/trends-search-demand-history/editorial-cover.webp
+    alt: "Illustration: Search demand dashboard with Google Trends history"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: A query rising in one export is not enough reason to create a new page.

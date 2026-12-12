@@ -10,6 +10,10 @@ stack:
   - Taxonomy
   - Catalog filters
 blocks:
+  - type: image
+    src: /media/projects/lighting-catalog-navigation/editorial-cover.webp
+    alt: "Иллюстрация: Навигация и фильтры большого каталога освещения"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: "Настроил навигацию для большого WooCommerce-каталога: категории в боковой
@@ -30,3 +34,6 @@ blocks:
     links:
       - label: "Связанный этап: сбор и поэтапный импорт"
         url: /showcase/lighting-catalog-staged-import/
+  - type: text
+    title: "Категории товаров: что проверить"
+    body: "Пройдите от общего раздела освещения до конкретного типа светильника. Проверьте, какие фильтры остались после смены категории."

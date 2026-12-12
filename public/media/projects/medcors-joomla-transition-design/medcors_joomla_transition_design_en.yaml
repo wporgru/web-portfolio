@@ -10,6 +10,10 @@ stack:
   - Elementor
   - CMS migration preparation
 blocks:
+  - type: image
+    src: /media/projects/medcors-joomla-transition-design/editorial-cover.webp
+    alt: "Illustration: Medcors website design ahead of a CMS migration"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: "The company was preparing to move from Joomla to WordPress, while the existing main site remained separate during the work. The client asked to design the already-installed WordPress version under medcors.ru/wp/: structure the section, refine the homepage, header and footer, and iterate on visual details. This was a preparation environment, not the complete site migration."

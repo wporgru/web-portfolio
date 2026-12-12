@@ -10,6 +10,10 @@ stack:
   - Digiseller
   - Transactional email
 blocks:
+  - type: image
+    src: /media/projects/woocommerce-alongside-digiseller/editorial-cover.webp
+    alt: "Иллюстрация: WooCommerce рядом с витриной Digiseller"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: Подготовил отдельный магазин внутри существующего WordPress, не заменяя
@@ -25,3 +29,6 @@ blocks:
     title: Результат и проверка
     body: Клиент подтвердил появление категорий и принял этап. Общий ассортимент,
       единая корзина и синхронизация по API не входили в выполненную настройку.
+  - type: text
+    title: "Интеграция с WooCommerce: что проверить"
+    body: "Откройте по одному товару WooCommerce и Digiseller. Покупателю должно быть заранее понятно, через какую систему пройдёт покупка."

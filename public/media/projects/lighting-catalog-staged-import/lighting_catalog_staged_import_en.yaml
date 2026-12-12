@@ -10,6 +10,10 @@ stack:
   - Cron
   - Hosting
 blocks:
+  - type: image
+    src: /media/projects/lighting-catalog-staged-import/editorial-cover.webp
+    alt: "Illustration: Staged import of a large lighting catalog"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Prepared a large lighting catalog for a staged import. The main constraint

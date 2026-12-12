@@ -10,6 +10,10 @@ stack:
   - XML feeds
   - Catalog UX
 blocks:
+  - type: image
+    src: /media/projects/sewing-shop-brand-product-pages/editorial-cover.webp
+    alt: "Иллюстрация: Магазин швейной техники: бренды, сравнение и избранное"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: "В каталоге швейных машин нужно было упростить выбор модели: вывести
@@ -34,3 +38,6 @@ blocks:
     links:
       - label: "Следующий этап: импорт Промэксперта"
         url: /showcase/promexpert-multi-supplier-catalog/
+  - type: text
+    title: "Карточка товара WooCommerce: что проверить"
+    body: "Добавьте две машины одного бренда в сравнение и одну в избранное. Проверьте, что списки работают независимо."

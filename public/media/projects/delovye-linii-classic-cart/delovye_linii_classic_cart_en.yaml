@@ -10,6 +10,10 @@ stack:
   - Checkout
   - Plugin compatibility
 blocks:
+  - type: image
+    src: /media/projects/delovye-linii-classic-cart/editorial-cover.webp
+    alt: "Illustration: Delovye Linii shipping and WooCommerce cart diagnosis"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Investigated why an installed carrier did not work in the expected

@@ -9,6 +9,10 @@ stack:
   - On-page SEO
   - Accessibility
 blocks:
+  - type: image
+    src: /media/projects/prelaunch-wordpress-seo/editorial-cover.webp
+    alt: "Illustration: WordPress SEO preparation before launch"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Prepared the internal structure of a WordPress site before it was opened

@@ -9,6 +9,10 @@ stack:
   - Joinchat
   - Localization
 blocks:
+  - type: image
+    src: /media/projects/bowling-stock-notices/editorial-cover.webp
+    alt: "Illustration: Back-in-stock notifications and WhatsApp in BowlingStore"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Shoppers needed a way to register interest in unavailable products or

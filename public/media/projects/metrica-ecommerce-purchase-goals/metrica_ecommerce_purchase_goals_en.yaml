@@ -8,6 +8,10 @@ stack:
   - Yandex Metrica
   - E-commerce analytics
 blocks:
+  - type: image
+    src: /media/projects/metrica-ecommerce-purchase-goals/editorial-cover.webp
+    alt: "Illustration: Yandex Metrica e-commerce and purchase goals"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Set up analytics for an existing store to distinguish cart interest from

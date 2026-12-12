@@ -9,6 +9,10 @@ stack:
   - Conditional forms
   - Lead capture
 blocks:
+  - type: image
+    src: /media/projects/blinds-conditional-enquiry-fields/editorial-cover.webp
+    alt: "Illustration: Conditional enquiry fields for a blinds website"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Configured a form where available materials depend on the type of blinds

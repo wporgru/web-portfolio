@@ -8,6 +8,10 @@ stack:
   - Data extraction
   - Regional directories
 blocks:
+  - type: image
+    src: /media/projects/regional-sports-directory-extract/editorial-cover.webp
+    alt: "Illustration: Extracting a regional sports organization directory"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The client needed sports organization records from sportschools.ru for a separate directory, split between Moscow and requested cities in the Moscow region. The order history shows source limitations under frequent requests and an incomplete available list of regional cities. The scope therefore had to be reported as a source-bounded extract, not passed off as a complete regional register.

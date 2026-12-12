@@ -10,6 +10,10 @@ stack:
   - Checkout
   - Mobile layout
 blocks:
+  - type: image
+    src: /media/projects/academy-opt-one-page-checkout/editorial-cover.webp
+    alt: "Illustration: One-page course checkout with Tinkoff payment"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Restored the transition from course checkout to payment and removed the

@@ -8,6 +8,10 @@ stack:
   - Yandex Metrica
   - E-commerce analytics
 blocks:
+  - type: image
+    src: /media/projects/metrica-ecommerce-purchase-goals/editorial-cover.webp
+    alt: "Иллюстрация: Электронная торговля и цели Яндекс Метрики"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: Настроил аналитику действующего магазина, чтобы отличать интерес к корзине
@@ -28,3 +32,6 @@ blocks:
     links:
       - label: "Связанный этап: оформление карточки пакета документов"
         url: /showcase/woocommerce-document-pack-product-page/
+  - type: text
+    title: "Как исключить дубли покупок в Яндекс Метрике?"
+    body: "Сопоставьте номер покупки в Метрике с заказом магазина. Обновление страницы благодарности не должно создавать вторую продажу."

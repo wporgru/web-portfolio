@@ -10,6 +10,10 @@ stack:
   - 301 redirects
   - Antigravity
 blocks:
+  - type: image
+    src: /media/projects/don-roof-wordpress-blog-migration/editorial-cover.webp
+    alt: "Illustration: Don Roof: WordPress migration of 22 articles"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Organized articles as editable blog posts
     body: The articles existed as static WordPress pages. The job was to move 22

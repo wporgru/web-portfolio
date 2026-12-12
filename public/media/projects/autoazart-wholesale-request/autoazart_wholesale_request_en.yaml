@@ -8,6 +8,10 @@ stack:
   - B2B enquiries
   - Website UI
 blocks:
+  - type: image
+    src: /media/projects/autoazart-wholesale-request/editorial-cover.webp
+    alt: "Illustration: Autoazart: wholesale enquiries instead of a cart"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief
     body: Replace the standard cart on a store copy with separate wholesale enquiry

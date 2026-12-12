@@ -9,6 +9,10 @@ stack:
   - Product UX
   - Editorial layout
 blocks:
+  - type: image
+    src: /media/projects/woocommerce-document-pack-product-page/editorial-cover.webp
+    alt: "Illustration: WooCommerce product page for a document bundle"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Refined a digital bundle page so long descriptions were easier to read

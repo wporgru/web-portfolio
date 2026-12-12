@@ -9,6 +9,10 @@ stack:
   - Affiliate feeds
   - YML
 blocks:
+  - type: image
+    src: /media/projects/fashion-affiliate-storefront-launch/editorial-cover.webp
+    alt: "Illustration: Fashion affiliate storefront: WordPress and product feeds"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief
     body: Build a WordPress and WooCommerce fashion affiliate catalog with a domain,

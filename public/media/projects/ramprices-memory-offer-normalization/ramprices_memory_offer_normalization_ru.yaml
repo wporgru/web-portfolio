@@ -12,6 +12,10 @@ stack:
   - Data normalization
   - Product feeds
 blocks:
+  - type: image
+    src: /media/projects/ramprices-memory-offer-normalization/editorial-cover.webp
+    alt: "Иллюстрация: RamPrices: каталог и сопоставление модулей памяти"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: Адаптировал ядро проекта сравнения цен под оперативную память. Здесь
@@ -37,3 +41,6 @@ blocks:
     links:
       - label: "Основа проекта: платформа сравнения цен DiskPrices"
         url: /showcase/diskprices-comparison-platform/
+  - type: text
+    title: "Обработка данных: что проверить"
+    body: "Для RamPrices сопоставьте полный код модуля и комплектность. Одна планка и комплект той же суммарной ёмкости не взаимозаменяемы."

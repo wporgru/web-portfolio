@@ -12,6 +12,10 @@ stack:
   - React Router
   - Tailwind CSS
 blocks:
+  - type: image
+    src: /media/projects/vysota-tepla-prototype/editorial-cover.webp
+    alt: "Illustration: VysotaTepla service website prototype with a price estimator"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The local Antigravity workspace contains source code for a landing page

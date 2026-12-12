@@ -9,6 +9,10 @@ stack:
   - Telegram
   - Mobile QA
 blocks:
+  - type: image
+    src: /media/projects/animated-max-telegram-widget/editorial-cover.webp
+    alt: "Illustration: An animated MAX and Telegram contact widget"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The site needed to make two contact channels visible on mobile without

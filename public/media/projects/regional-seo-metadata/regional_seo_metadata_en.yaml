@@ -10,6 +10,10 @@ stack:
   - Screaming Frog
   - Technical SEO
 blocks:
+  - type: image
+    src: /media/projects/regional-seo-metadata/editorial-cover.webp
+    alt: "Illustration: Resolving duplicate metadata across a regional catalog"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: A store with regional subdomains had repeated titles and descriptions.

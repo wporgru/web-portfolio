@@ -10,6 +10,10 @@ stack:
   - Pickup points
   - Checkout
 blocks:
+  - type: image
+    src: /media/projects/yandex-delivery-pickup-setup/editorial-cover.webp
+    alt: "Illustration: Setting up Yandex Delivery pickup in WooCommerce"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: "Connected a third-party shipping extension and investigated two separate

@@ -8,6 +8,10 @@ stack:
   - YML
   - Product exports
 blocks:
+  - type: image
+    src: /media/projects/kubachi-silver-shop-yml-feed/editorial-cover.webp
+    alt: "Illustration: Kubachi Silver Shop: a YML product feed"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: A new silverware store needed a product export URL for Yandex. Before

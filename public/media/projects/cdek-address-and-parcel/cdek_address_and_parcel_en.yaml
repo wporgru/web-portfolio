@@ -9,6 +9,10 @@ stack:
   - Address autocomplete
   - Shipping
 blocks:
+  - type: image
+    src: /media/projects/cdek-address-and-parcel/editorial-cover.webp
+    alt: "Illustration: CDEK shipping quotes and address suggestions in checkout"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Shipping quotes required parcel dimensions, but not every product had

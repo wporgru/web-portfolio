@@ -10,6 +10,10 @@ stack:
   - Catalog filters
   - Coupons
 blocks:
+  - type: image
+    src: /media/projects/sewing-shop-sku-search-filters/editorial-cover.webp
+    alt: "Illustration: SKU search and filters for a sewing-equipment store"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: After catalog import, shoppers needed to find a model by SKU, filter by

@@ -8,6 +8,10 @@ stack:
   - Product variants
   - Catalog data
 blocks:
+  - type: image
+    src: /media/projects/randewoo-perfume-data-extract/editorial-cover.webp
+    alt: "Illustration: Randewoo perfume catalog data extraction"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Prepared a large catalog for the client’s team. Perfume needed its own

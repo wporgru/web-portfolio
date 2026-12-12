@@ -9,6 +9,10 @@ stack:
   - CSV
   - Product taxonomy
 blocks:
+  - type: image
+    src: /media/projects/grundfos-pump-catalog-import/editorial-cover.webp
+    alt: "Illustration: Configuring a pump catalog import in WooCommerce"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Defined the data handoff between a third-party collector and WooCommerce,

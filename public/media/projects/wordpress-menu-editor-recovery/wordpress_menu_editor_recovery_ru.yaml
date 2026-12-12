@@ -9,6 +9,10 @@ stack:
   - Navigation
   - Admin troubleshooting
 blocks:
+  - type: image
+    src: /media/projects/wordpress-menu-editor-recovery/editorial-cover.webp
+    alt: "Иллюстрация: Восстановление редактора меню WordPress"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: Исправил зависание при редактировании главного меню через «Настроить».
@@ -24,3 +28,6 @@ blocks:
     title: Результат и проверка
     body: Клиент повторил проверку и подтвердил работу редактора. Причина сбоя и
       конкретный патч в истории не сохранились.
+  - type: text
+    title: "Меню WordPress: что проверить"
+    body: "Сохраните тестовый пункт во вложенном меню WordPress и откройте редактор повторно. Проверьте порядок и уровень вложенности."

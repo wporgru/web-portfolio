@@ -9,6 +9,10 @@ stack:
   - WoodMart
   - Metrica
 blocks:
+  - type: image
+    src: /media/projects/tile-storefront-woodmart/editorial-cover.webp
+    alt: "Illustration: A WoodMart tile storefront with an inquiry form"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: A tile retailer needed the first stage of a WooCommerce storefront on the WoodMart Megamarket theme. The catalog was supplied from 1C, and the business wanted enquiries routed to a sales manager without launching ordinary online purchases in this phase. The client also preferred standard Gutenberg editing over an additional heavy visual builder.

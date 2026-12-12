@@ -10,6 +10,10 @@ stack:
   - XnView
   - Image optimization
 blocks:
+  - type: image
+    src: /media/projects/wordpress-webp-image-workflow/editorial-cover.webp
+    alt: "Illustration: WordPress image optimization and WebP delivery"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Reduced the burden of oversized originals and set up a repeatable

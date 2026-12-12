@@ -10,6 +10,10 @@ stack:
   - Product variants
   - Preorders
 blocks:
+  - type: image
+    src: /media/projects/anta-preorder-variant-import/editorial-cover.webp
+    alt: "Illustration: Importing ANTA preorder variants from three spreadsheets"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: "Configured an ANTA preorder import from three sources: footwear, apparel

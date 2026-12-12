@@ -8,6 +8,10 @@ stack:
 - Shortcodes
 - Editorial workflow
 blocks:
+- type: image
+  src: /media/projects/related-articles-product-tabs/editorial-cover.webp
+  alt: "Illustration: Related articles in WooCommerce product tabs"
+  caption: Editorial illustration, not a website screenshot.
 - type: text
   title: The product-page task
   body: The client for Voblachke wanted useful articles alongside products, using another site

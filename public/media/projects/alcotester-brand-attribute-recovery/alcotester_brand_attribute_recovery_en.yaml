@@ -10,6 +10,10 @@ stack:
   - Catalog data
   - Product filters
 blocks:
+  - type: image
+    src: /media/projects/alcotester-brand-attribute-recovery/editorial-cover.webp
+    alt: "Illustration: Adding a brand attribute to an existing WooCommerce catalog"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: A breathalyzer store needed brand and technical specifications on existing

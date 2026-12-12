@@ -12,6 +12,10 @@ stack:
   - CSV
   - Staging
 blocks:
+  - type: image
+    src: /media/projects/svl-avto-woocommerce-catalog/editorial-cover.webp
+    alt: "Illustration: SVL-AVTO: moving an equipment store from Joomla to WooCommerce"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: An auto workshop equipment store needed a new storefront with SKU search

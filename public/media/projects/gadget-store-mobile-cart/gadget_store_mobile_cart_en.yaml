@@ -8,6 +8,10 @@ stack:
   - WoodMart
   - Mobile layout
 blocks:
+  - type: image
+    src: /media/projects/gadget-store-mobile-cart/editorial-cover.webp
+    alt: "Illustration: Mobile navigation and cart for a gadget store"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The store needed clearer product groupings in navigation and the footer,

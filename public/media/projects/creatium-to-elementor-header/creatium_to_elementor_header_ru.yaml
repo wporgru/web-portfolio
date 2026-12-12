@@ -9,6 +9,10 @@ stack:
   - Elementor
   - Responsive design
 blocks:
+  - type: image
+    src: /media/projects/creatium-to-elementor-header/editorial-cover.webp
+    alt: "Иллюстрация: Перенос шапки из Creatium в WordPress"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Что переносили
     body: >-
@@ -21,3 +25,6 @@ blocks:
     title: Приёмка на тестовой копии
     body: >-
       Товарные карточки обсуждали, но вынесли из этого этапа. Заказчик проверил изменения и принял заказ. Выкладка на основной домен и перенос каталога этой приёмкой не подтверждаются.
+  - type: text
+    title: "Настройка Elementor: что проверить"
+    body: "Сравните шапку Creatium и WordPress на ширине, где меню сворачивается. Отдельно проверьте кликабельные области контактов."

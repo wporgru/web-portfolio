@@ -10,6 +10,10 @@ stack:
   - Pickup points
   - Order QA
 blocks:
+  - type: image
+    src: /media/projects/cdek-pickup-without-rating/editorial-cover.webp
+    alt: "Illustration: CDEK pickup point selection without rate calculation"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Set up pickup selection for a store without product dimensions. The

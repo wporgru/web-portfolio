@@ -8,6 +8,10 @@ stack:
   - XLS
   - Product import
 blocks:
+  - type: image
+    src: /media/projects/smartworld-xls-repeat-import/editorial-cover.webp
+    alt: "Illustration: Smartworld: repeat WooCommerce imports from XLS"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: First import and price mapping
     body: "I mapped the supplier columns, then corrected the price mapping after

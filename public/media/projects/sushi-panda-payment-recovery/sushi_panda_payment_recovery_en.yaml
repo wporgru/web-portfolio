@@ -9,6 +9,10 @@ stack:
   - YooKassa
   - Incident recovery
 blocks:
+  - type: image
+    src: /media/projects/sushi-panda-payment-recovery/editorial-cover.webp
+    alt: "Illustration: Sushi Panda website and payment recovery"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Restored the delivery store and its cart-to-payment flow so the client

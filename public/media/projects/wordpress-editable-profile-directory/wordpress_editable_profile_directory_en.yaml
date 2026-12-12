@@ -9,6 +9,10 @@ stack:
   - Mobile search
   - Editorial workflow
 blocks:
+  - type: image
+    src: /media/projects/wordpress-editable-profile-directory/editorial-cover.webp
+    alt: "Illustration: Editable WordPress profile directory"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Built a WordPress profile directory that the owner could maintain and

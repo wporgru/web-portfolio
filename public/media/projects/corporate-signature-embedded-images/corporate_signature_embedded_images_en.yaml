@@ -11,6 +11,10 @@ stack:
   - Data URI
   - Browser QA
 blocks:
+  - type: image
+    src: /media/projects/corporate-signature-embedded-images/editorial-cover.webp
+    alt: "Illustration: Corporate HTML signature without external images"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Two companies needed to keep their existing signature design and links

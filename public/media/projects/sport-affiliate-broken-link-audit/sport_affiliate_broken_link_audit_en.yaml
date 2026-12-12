@@ -9,6 +9,10 @@ stack:
   - WP All Import
   - SQL
 blocks:
+  - type: image
+    src: /media/projects/sport-affiliate-broken-link-audit/editorial-cover.webp
+    alt: "Illustration: Sport-man: broken affiliate link investigation"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Why investigate before changing the catalog
     body: An affiliate report confirms that a tracking link failed. It does not, by itself, show

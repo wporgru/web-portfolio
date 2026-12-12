@@ -8,6 +8,10 @@ stack:
   - Service architecture
   - English-language interface
 blocks:
+  - type: image
+    src: /media/projects/dme-english-service-site/editorial-cover.webp
+    alt: "Illustration: DME Repair Service: English website at dme.kz"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: What the published work shows
     body: The dme.kz homepage introduces the repair service and makes contact information and

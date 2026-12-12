@@ -12,6 +12,10 @@ stack:
   - Admitad
   - Event tracking
 blocks:
+  - type: image
+    src: /media/projects/medimarket-affiliate-click-attribution/editorial-cover.webp
+    alt: "Illustration: MediMarket24: affiliate click attribution"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: A product could appear on the homepage, catalog, recommendations or

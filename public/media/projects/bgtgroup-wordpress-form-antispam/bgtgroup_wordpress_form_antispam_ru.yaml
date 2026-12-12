@@ -10,6 +10,10 @@ stack:
   - CAPTCHA
   - Spam prevention
 blocks:
+  - type: image
+    src: /media/projects/bgtgroup-wordpress-form-antispam/editorial-cover.webp
+    alt: "Иллюстрация: BGT Group: защита WordPress-форм от спама"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: Через существующие формы обратной связи периодически приходил спам. Нужно
@@ -31,3 +35,6 @@ blocks:
     links:
       - label: "Связанный этап: согласие и ссылки на политику в трёх языковых версиях"
         url: /showcase/multilingual-consent-forms/
+  - type: text
+    title: "Как оценить защиту форм WordPress от спама?"
+    body: "Для BGT Group сравните количество нежелательных сообщений до и после изменения и проверьте прохождение обычной заявки с телефона."

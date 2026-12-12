@@ -10,6 +10,10 @@ stack:
   - On-demand forms
   - UX repair
 blocks:
+  - type: image
+    src: /media/projects/wordpress-mobile-video-measurement-form/editorial-cover.webp
+    alt: "Illustration: WordPress: mobile video and a measurement request form"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: On mobile the video was misaligned, the enquiry link did not open the

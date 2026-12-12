@@ -10,6 +10,10 @@ stack:
   - Python
   - ETL
 blocks:
+  - type: image
+    src: /media/projects/medicine-data/editorial-cover.webp
+    alt: "Illustration: Medical reference data and normalization in Directus"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Why the records need separate layers
     body: The same medicine may appear under different names in registration data, catalogs

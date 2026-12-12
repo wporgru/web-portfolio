@@ -10,6 +10,10 @@ stack:
   - WooCommerce
   - Data normalization
 blocks:
+  - type: image
+    src: /media/projects/ozon-pet-catalog/editorial-cover.webp
+    alt: "Illustration: From Ozon exports to a pet product catalog"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Several Ozon exports needed to become one import dataset. Product names

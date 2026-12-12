@@ -8,6 +8,10 @@ stack:
   - Product visibility
   - WordPress
 blocks:
+  - type: image
+    src: /media/projects/woocommerce-draft-products-visibility/editorial-cover.webp
+    alt: "Illustration: Restoring the WooCommerce gallery shop in Romanovo"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: "The brief: bring gallery products back to shoppers"
     body: In February 2020, the owner of artdom-romanovo.ru reported that products

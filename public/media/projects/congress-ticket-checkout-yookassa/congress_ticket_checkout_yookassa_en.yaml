@@ -10,6 +10,10 @@ stack:
   - Event tickets
   - Coupons
 blocks:
+  - type: image
+    src: /media/projects/congress-ticket-checkout-yookassa/editorial-cover.webp
+    alt: "Illustration: WooCommerce checkout for congress tickets"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: A congress organizer needed a short path from the event page to one of

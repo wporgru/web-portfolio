@@ -9,6 +9,10 @@ stack:
   - Wishlist
   - Cart UX
 blocks:
+  - type: image
+    src: /media/projects/woocommerce-quick-view-cart-refinement/editorial-cover.webp
+    alt: "Illustration: WooCommerce product page, quick view and cart refinements"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: "Refined several shopping steps: product pages and quick view, the

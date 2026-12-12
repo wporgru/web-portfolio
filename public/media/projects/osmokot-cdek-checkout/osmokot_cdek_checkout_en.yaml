@@ -9,6 +9,10 @@ stack:
   - CDEK
   - Checkout
 blocks:
+  - type: image
+    src: /media/projects/osmokot-cdek-checkout/editorial-cover.webp
+    alt: "Illustration: CDEK delivery and simpler checkout for Osmokot"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Checkout needed fewer unnecessary fields without losing the data required

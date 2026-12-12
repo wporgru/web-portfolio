@@ -9,6 +9,10 @@ stack:
   - LibreOffice
   - Catalog data
 blocks:
+  - type: image
+    src: /media/projects/textili-header-import-diagnostics/editorial-cover.webp
+    alt: "Illustration: Textili header update and import diagnostics"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Improved phone visibility in the header and separately investigated why

@@ -11,6 +11,10 @@ stack:
   - Contact Form 7
   - Playwright
 blocks:
+  - type: image
+    src: /media/projects/arenda-pm-legacy-js-cleanup/editorial-cover.webp
+    alt: "Illustration: Arenda-PM: fixing JavaScript without disrupting analytics"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Context and brief
     body: "After users interacted with the site, a JavaScript error appeared:

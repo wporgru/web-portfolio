@@ -7,6 +7,10 @@ stack:
   - HTML
   - DOCX
 blocks:
+  - type: image
+    src: /media/projects/docx-to-html-email-signature/editorial-cover.webp
+    alt: "Illustration: Converting a DOCX email signature to HTML"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: One signature, not a full set
     body: The client had a document with seven examples. We agreed on one HTML

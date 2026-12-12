@@ -9,6 +9,10 @@ stack:
   - Supplier feed
   - Pricing rules
 blocks:
+  - type: image
+    src: /media/projects/vstrade-supplier-pricing/editorial-cover.webp
+    alt: "Illustration: Importing VsTrade products and syncing prices and stock"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The store needed to import a supplier assortment, convert wholesale prices

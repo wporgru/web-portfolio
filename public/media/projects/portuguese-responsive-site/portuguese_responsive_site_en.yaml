@@ -9,6 +9,10 @@ stack:
   - Responsive layout
   - Redirects
 blocks:
+  - type: image
+    src: /media/projects/portuguese-responsive-site/editorial-cover.webp
+    alt: "Illustration: Responsive Portuguese-language website from a reference"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Built a Portuguese-language site on a staging host using a visual

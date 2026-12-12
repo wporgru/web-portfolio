@@ -8,6 +8,10 @@ stack:
   - CSS
   - Outlook
 blocks:
+  - type: image
+    src: /media/projects/corporate-email-signatures-47/editorial-cover.webp
+    alt: "Illustration: Corporate HTML signatures for 47 employees"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief
     body: The client supplied the design, logos and employee details. They needed

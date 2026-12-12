@@ -9,6 +9,10 @@ stack:
   - Product feeds
   - Scheduled updates
 blocks:
+  - type: image
+    src: /media/projects/florist-scheduled-yml-feed/editorial-cover.webp
+    alt: "Illustration: Automatically refreshed YML feed for a florist"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Set up a product feed for an existing florist so the export would not need

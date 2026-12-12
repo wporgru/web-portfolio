@@ -12,6 +12,10 @@ stack:
   - Search Console
   - Yandex Webmaster
 blocks:
+  - type: image
+    src: /media/projects/trends-search-demand-history/editorial-cover.webp
+    alt: "Иллюстрация: Дашборд спроса: история выгрузок Google Trends"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: Отчётливый рост запроса в одной выгрузке ещё не повод делать новую
@@ -36,3 +40,6 @@ blocks:
     links:
       - label: "Связанный модуль: сверка партнёрских кликов и заказов"
         url: /showcase/admitad-order-click-reconciliation/
+  - type: text
+    title: "Можно ли сравнивать выгрузки Google Trends?"
+    body: "Сравнивайте выгрузки Google Trends с одинаковыми регионом и интервалом. Относительная шкала не показывает абсолютное количество запросов."

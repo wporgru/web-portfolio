@@ -10,6 +10,10 @@ stack:
   - DNS
   - TLS
 blocks:
+  - type: image
+    src: /media/projects/schmidt-studio-migration-performance/editorial-cover.webp
+    alt: "Illustration: Schmidt Studio: WordPress migration and optimization"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Helped move WordPress to a new host. Before switching the domain, found

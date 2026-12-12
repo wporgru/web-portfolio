@@ -9,6 +9,10 @@ stack:
   - XLSX
   - Data validation
 blocks:
+  - type: image
+    src: /media/projects/fashion-data-preparation/editorial-cover.webp
+    alt: "Illustration: Collecting a fashion catalog and preparing import data"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: "The client needed more than a raw copy of the supplier catalog: the

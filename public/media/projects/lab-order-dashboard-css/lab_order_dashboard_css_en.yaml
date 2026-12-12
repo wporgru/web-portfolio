@@ -9,6 +9,10 @@ stack:
   - Admin interface
   - Workflow design
 blocks:
+  - type: image
+    src: /media/projects/lab-order-dashboard-css/editorial-cover.webp
+    alt: "Illustration: Interface styling for a lab order dashboard"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Refined an existing dashboard so staff could distinguish button states and

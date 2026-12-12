@@ -12,6 +12,10 @@ stack:
   - JSON
   - YAML
 blocks:
+  - type: image
+    src: /media/projects/codex-marketing-skills-workflow/editorial-cover.webp
+    alt: "Illustration: Local Codex skills for marketing workflows"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Why repeatable AI workflows matter
     body: "One-off AI prompts can produce inconsistent output and lose important operating

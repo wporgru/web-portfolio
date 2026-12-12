@@ -8,6 +8,10 @@ stack:
   - Product import
   - Images
 blocks:
+  - type: image
+    src: /media/projects/glamur-dog-product-import/editorial-cover.webp
+    alt: "Illustration: Glamur Dog: bulk product and image import"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief
     body: Import a WooCommerce catalog so editors could continue working on product

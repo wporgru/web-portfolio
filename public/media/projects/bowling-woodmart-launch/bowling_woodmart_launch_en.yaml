@@ -9,6 +9,10 @@ stack:
   - WoodMart
   - Localization
 blocks:
+  - type: image
+    src: /media/projects/bowling-woodmart-launch/editorial-cover.webp
+    alt: "Illustration: Building the foundation for a bowling equipment store"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The owner needed a WordPress store foundation ready for their own products

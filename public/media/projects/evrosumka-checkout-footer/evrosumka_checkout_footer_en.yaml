@@ -9,6 +9,10 @@ stack:
   - Quick view
   - Flamp
 blocks:
+  - type: image
+    src: /media/projects/evrosumka-checkout-footer/editorial-cover.webp
+    alt: "Illustration: Simplifying checkout for the Evrosumka store"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Reduced checkout to the information staff needed and refined the

@@ -10,6 +10,10 @@ stack:
   - Data import
   - Product media
 blocks:
+  - type: image
+    src: /media/projects/video-surveillance-catalog-migration/editorial-cover.webp
+    alt: "Illustration: Migrating a video surveillance equipment catalog"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Moved equipment categories and specifications into WooCommerce. Beyond

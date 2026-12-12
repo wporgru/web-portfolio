@@ -9,6 +9,10 @@ stack:
   - WP All Import
   - CSV
 blocks:
+  - type: image
+    src: /media/projects/footwear-variation-import/editorial-cover.webp
+    alt: "Illustration: Reusable import template for footwear variations"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The client wanted repeat CSV imports of shoe variants without remapping

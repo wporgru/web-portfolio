@@ -10,6 +10,10 @@ stack:
   - PageSpeed Insights
   - Technical SEO
 blocks:
+  - type: image
+    src: /media/projects/bgtgroup-technical-seo-performance/editorial-cover.webp
+    alt: "Иллюстрация: BGT Group: техническое SEO и скорость сайта"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: "Исправил внутренние ссылки и карту сайта BGT Group и провёл работы по
@@ -33,3 +37,6 @@ blocks:
     links:
       - label: "Другой сайт BGT Group: ссылки и языковые редиректы"
         url: /showcase/bgtgroup-pl-multilingual-redirects/
+  - type: text
+    title: "Технический SEO-аудит: как отделить скорость от доступности?"
+    body: "На BGT Group сравните время загрузки шаблонов с разной долей изображений. Проверяйте поисковую доступность страниц независимо от скорости."

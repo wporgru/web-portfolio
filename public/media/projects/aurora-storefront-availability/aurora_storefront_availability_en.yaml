@@ -9,6 +9,10 @@ stack:
   - W3 Total Cache
   - Product labels
 blocks:
+  - type: image
+    src: /media/projects/aurora-storefront-availability/editorial-cover.webp
+    alt: "Illustration: Displaying availability and lead times on the Aurora storefront"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: After feed setup, shoppers needed to distinguish items available now from

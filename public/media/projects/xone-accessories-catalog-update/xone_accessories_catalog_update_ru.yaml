@@ -50,3 +50,6 @@ blocks:
     links:
       - label: "Март: характеристики и YML-фид"
         url: /showcase/xone-market-feed-attributes/
+  - type: text
+    title: "Импорт товаров в WooCommerce: что проверить"
+    body: "Сопоставьте варианты X-ONE с моделями устройств. Сходные названия не должны объединять аксессуары разной совместимости."

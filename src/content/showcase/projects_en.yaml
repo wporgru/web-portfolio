@@ -97,6 +97,11 @@ projects:
         url: /showcase/tara-bergman/en/
         type: product
   - slug: primeclean-forms
+    media:
+      - type: image
+        src: /media/projects/primeclean-forms/editorial-cover.webp
+        alt: "Illustration: PrimeClean: Contact Form 7 anti-spam protection"
+        featured: true
     name: "PrimeClean: Contact Form 7 anti-spam protection"
     description: Reviewed spam samples, configured protection for existing forms
       and clarified site scope from the correspondence. The client accepted the
@@ -110,7 +115,6 @@ projects:
     order: 5
     featured: false
     theme: cyan
-    media: []
     links:
       - label: Read case study
         url: /showcase/primeclean-forms/en/
@@ -342,6 +346,11 @@ projects:
         url: /showcase/bowling-migration/en/
         type: product
   - slug: seo-dashboard
+    media:
+      - type: image
+        src: /media/projects/seo-dashboard/editorial-cover.webp
+        alt: "Illustration: SEO dashboard for analytics and indexing history"
+        featured: true
     name: SEO dashboard for analytics and indexing history
     year: "2026"
     role: Web development and automation
@@ -359,6 +368,11 @@ projects:
         url: /showcase/seo-dashboard/en/
         type: product
   - slug: medicine-data
+    media:
+      - type: image
+        src: /media/projects/medicine-data/editorial-cover.webp
+        alt: "Illustration: Medical reference data and normalization in Directus"
+        featured: true
     name: Medical reference data and normalization in Directus
     year: "2026"
     role: Web development and automation
@@ -377,6 +391,11 @@ projects:
         url: /showcase/medicine-data/en/
         type: product
   - slug: medimarket-catalog
+    media:
+      - type: image
+        src: /media/projects/medimarket-catalog/editorial-cover.webp
+        alt: "Illustration: MediMarket24: catalog builds from affiliate feeds"
+        featured: true
     name: "MediMarket24: catalog builds from affiliate feeds"
     year: "2026"
     role: Web development and automation
@@ -439,6 +458,11 @@ projects:
         alt: Wellland catalog filters
         featured: true
   - slug: autopartner-import
+    media:
+      - type: image
+        src: /media/projects/autopartner-import/editorial-cover.webp
+        alt: "Illustration: Autopartner: catalog update package"
+        featured: true
     name: "Autopartner: catalog update package"
     year: "10.2026"
     role: Web development and automation
@@ -456,6 +480,11 @@ projects:
         url: /showcase/autopartner-import/en/
         type: product
   - slug: wp-studio
+    media:
+      - type: image
+        src: /media/projects/wp-studio/wporg-home-current.webp
+        alt: "Full-length homepage of the WP.ORG.RU web practice with services, technologies, testimonials and contact section"
+        featured: true
     name: "WP.ORG.RU: web developer website and services hub"
     year: "2026"
     role: Web development and automation
@@ -474,6 +503,11 @@ projects:
         url: /showcase/wp-studio/en/
         type: product
   - slug: wpgencrm-recovery
+    media:
+      - type: image
+        src: /media/projects/wpgencrm-recovery/editorial-cover.webp
+        alt: "Illustration: Recovering the Streamlit dashboard for WPGenCRM"
+        featured: true
     name: Recovering the Streamlit dashboard for WPGenCRM
     year: "2026"
     role: Web development and automation
@@ -574,6 +608,11 @@ projects:
         alt: Public Gdetamo homepage
         featured: true
   - slug: guest-cdek
+    media:
+      - type: image
+        src: /media/projects/guest-cdek/editorial-cover.webp
+        alt: "Illustration: Boom Shop: fixing CDEK delivery quotes for shoppers"
+        featured: true
     name: "Boom Shop: fixing CDEK delivery quotes for shoppers"
     year: "12.2024"
     role: Web development and automation
@@ -590,6 +629,11 @@ projects:
         url: /showcase/guest-cdek/en/
         type: product
   - slug: electrical-catalog
+    media:
+      - type: image
+        src: /media/projects/electrical-catalog/editorial-cover.webp
+        alt: "Illustration: Electrical equipment scraping and catalog restructuring"
+        featured: true
     name: Electrical equipment scraping and catalog restructuring
     year: "02.2026"
     role: Web development and automation
@@ -606,6 +650,11 @@ projects:
         url: /showcase/electrical-catalog/en/
         type: product
   - slug: site-cleanup-recovery
+    media:
+      - type: image
+        src: /media/projects/site-cleanup-recovery/editorial-cover.webp
+        alt: "Illustration: RumbaStock: WordPress cleanup and blog/promotions recovery"
+        featured: true
     name: "RumbaStock: WordPress cleanup and blog/promotions recovery"
     year: "04.2026"
     role: Web development and automation
@@ -623,6 +672,11 @@ projects:
         url: /showcase/site-cleanup-recovery/en/
         type: product
   - slug: legacy-php-compatibility
+    media:
+      - type: image
+        src: /media/projects/legacy-php-compatibility/editorial-cover.webp
+        alt: "Illustration: Updating RT-Theme 19 and its extension for PHP 8.5"
+        featured: true
     name: Updating RT-Theme 19 and its extension for PHP 8.5
     year: "07.2026"
     role: Web development and automation
@@ -640,6 +694,11 @@ projects:
         url: /showcase/legacy-php-compatibility/en/
         type: product
   - slug: catalog-relaunch-cleanup
+    media:
+      - type: image
+        src: /media/projects/catalog-relaunch-cleanup/editorial-cover.webp
+        alt: "Illustration: Preparing a WooCommerce store for a catalog relaunch"
+        featured: true
     name: Preparing a WooCommerce store for a catalog relaunch
     year: "02.2026"
     role: Web development and automation
@@ -677,6 +736,11 @@ projects:
         alt: Public Eurosantehnik blog homepage
         featured: true
   - slug: checkout-tax-breakdown
+    media:
+      - type: image
+        src: /media/projects/checkout-tax-breakdown/editorial-cover.webp
+        alt: "Illustration: Separating product and shipping VAT in WooCommerce"
+        featured: true
     name: Separating product and shipping VAT in WooCommerce
     year: "01.2026"
     role: Web development and automation
@@ -694,6 +758,11 @@ projects:
         url: /showcase/checkout-tax-breakdown/en/
         type: product
   - slug: yookassa-test-order
+    media:
+      - type: image
+        src: /media/projects/yookassa-test-order/editorial-cover.webp
+        alt: "Illustration: Integrating YooKassa and testing payment and receipt"
+        featured: true
     name: Integrating YooKassa and testing payment and receipt
     year: "03.2026"
     role: Web development and automation
@@ -711,6 +780,11 @@ projects:
         url: /showcase/yookassa-test-order/en/
         type: product
   - slug: course-catalog-excel
+    media:
+      - type: image
+        src: /media/projects/course-catalog-excel/editorial-cover.webp
+        alt: "Illustration: Importing a training course catalog from Excel"
+        featured: true
     name: Importing a training course catalog from Excel
     year: "05.2025"
     role: Web development and automation
@@ -728,6 +802,11 @@ projects:
         url: /showcase/course-catalog-excel/en/
         type: product
   - slug: pool-sites-forms
+    media:
+      - type: image
+        src: /media/projects/pool-sites-forms/editorial-cover.webp
+        alt: "Illustration: Refining inquiry forms across a group of pool websites"
+        featured: true
     name: Refining inquiry forms across a group of pool websites
     year: "06.2025"
     role: Web development and automation
@@ -746,6 +825,11 @@ projects:
         url: /showcase/pool-sites-forms/en/
         type: product
   - slug: woodmart-category-tools
+    media:
+      - type: image
+        src: /media/projects/woodmart-category-tools/editorial-cover.webp
+        alt: "Illustration: Configuring a tool store and automating its categories"
+        featured: true
     name: Configuring a tool store and automating its categories
     year: "02.2024"
     role: Web development and automation
@@ -828,6 +912,11 @@ projects:
         alt: Public Faeton homepage
         featured: true
   - slug: woocommerce-bulk-editor
+    media:
+      - type: image
+        src: /media/projects/woocommerce-bulk-editor/editorial-cover.webp
+        alt: "Illustration: Catalog export and bulk product editing in WooCommerce"
+        featured: true
     name: Catalog export and bulk product editing in WooCommerce
     year: "04.2026"
     role: Web development and automation
@@ -844,6 +933,11 @@ projects:
         url: /showcase/woocommerce-bulk-editor/en/
         type: product
   - slug: catalog-thumbnail-disk
+    media:
+      - type: image
+        src: /media/projects/catalog-thumbnail-disk/editorial-cover.webp
+        alt: "Illustration: Managing thumbnail growth in a large WooCommerce catalog"
+        featured: true
     name: Managing thumbnail growth in a large WooCommerce catalog
     year: "02.2026"
     role: Web development and automation
@@ -861,6 +955,11 @@ projects:
         url: /showcase/catalog-thumbnail-disk/en/
         type: product
   - slug: variation-import-template
+    media:
+      - type: image
+        src: /media/projects/variation-import-template/editorial-cover.webp
+        alt: "Illustration: SKU-based WooCommerce variation import template"
+        featured: true
     name: SKU-based WooCommerce variation import template
     year: "10.2025"
     role: Web development and automation
@@ -878,6 +977,11 @@ projects:
         url: /showcase/variation-import-template/en/
         type: product
   - slug: woodmart-plural-forms
+    media:
+      - type: image
+        src: /media/projects/woodmart-plural-forms/editorial-cover.webp
+        alt: "Illustration: Fixing Russian plural forms in a WoodMart catalog"
+        featured: true
     name: Fixing Russian plural forms in a WoodMart catalog
     year: "03.2025"
     role: Web development and automation
@@ -894,6 +998,11 @@ projects:
         url: /showcase/woodmart-plural-forms/en/
         type: product
   - slug: form-confirmation-recovery
+    media:
+      - type: image
+        src: /media/projects/form-confirmation-recovery/editorial-cover.webp
+        alt: "Illustration: Restoring WordPress form submission feedback"
+        featured: true
     name: Restoring WordPress form submission feedback
     year: "09.2025"
     role: Web development and automation
@@ -933,6 +1042,11 @@ projects:
         alt: Public Kaida fishing store catalog
         featured: true
   - slug: tile-storefront-woodmart
+    media:
+      - type: image
+        src: /media/projects/tile-storefront-woodmart/editorial-cover.webp
+        alt: "Illustration: A WoodMart tile storefront with an inquiry form"
+        featured: true
     name: A WoodMart tile storefront with an inquiry form
     year: "03.2026"
     role: Web development and automation
@@ -949,6 +1063,11 @@ projects:
         url: /showcase/tile-storefront-woodmart/en/
         type: product
   - slug: product-accessories-logistics
+    media:
+      - type: image
+        src: /media/projects/product-accessories-logistics/editorial-cover.webp
+        alt: "Illustration: Compatible accessories and shipping in WooCommerce"
+        featured: true
     name: Compatible accessories and shipping in WooCommerce
     year: "10.2025"
     role: Web development and automation
@@ -965,6 +1084,11 @@ projects:
         url: /showcase/product-accessories-logistics/en/
         type: product
   - slug: wordpress-footer-update
+    media:
+      - type: image
+        src: /media/projects/wordpress-footer-update/editorial-cover.webp
+        alt: "Illustration: WordPress component updates and footer recovery"
+        featured: true
     name: WordPress component updates and footer recovery
     year: "04.2026"
     role: Web development and automation
@@ -1003,6 +1127,11 @@ projects:
         alt: Public Faeton homepage and equipment catalog
         featured: true
   - slug: wordpress-broken-media-repair
+    media:
+      - type: image
+        src: /media/projects/wordpress-broken-media-repair/editorial-cover.webp
+        alt: "Illustration: Fixing broken blog images and redirect issues"
+        featured: true
     name: Fixing broken blog images and redirect issues
     year: "04.2025"
     role: Web development and automation
@@ -1044,6 +1173,11 @@ projects:
         alt: Public Unipooling homepage
         featured: true
   - slug: woodmart-marketplace-handoff
+    media:
+      - type: image
+        src: /media/projects/woodmart-marketplace-handoff/editorial-cover.webp
+        alt: "Illustration: Preparing WoodMart Marketplace for client-managed content"
+        featured: true
     name: Preparing WoodMart Marketplace for client-managed content
     year: "04.2025"
     role: Web development and automation
@@ -1061,6 +1195,11 @@ projects:
         url: /showcase/woodmart-marketplace-handoff/en/
         type: product
   - slug: bowling-stock-notices
+    media:
+      - type: image
+        src: /media/projects/bowling-stock-notices/editorial-cover.webp
+        alt: "Illustration: Back-in-stock notifications and WhatsApp in BowlingStore"
+        featured: true
     name: Back-in-stock notifications and WhatsApp in BowlingStore
     year: "02.2025"
     role: Web development and automation
@@ -1078,6 +1217,11 @@ projects:
         url: /showcase/bowling-stock-notices/en/
         type: product
   - slug: ghibli-import-attributes
+    media:
+      - type: image
+        src: /media/projects/ghibli-import-attributes/editorial-cover.webp
+        alt: "Illustration: Importing Ghibli & Wirbel and fixing missing specifications"
+        featured: true
     name: Importing Ghibli & Wirbel and fixing missing specifications
     year: "05.2025"
     role: Web development and automation
@@ -1095,6 +1239,11 @@ projects:
         url: /showcase/ghibli-import-attributes/en/
         type: product
   - slug: multilingual-consent-forms
+    media:
+      - type: image
+        src: /media/projects/multilingual-consent-forms/editorial-cover.webp
+        alt: "Illustration: Consent and policy links in multilingual forms"
+        featured: true
     name: Consent and policy links in multilingual forms
     year: "03.2024"
     role: Web development and automation
@@ -1111,6 +1260,11 @@ projects:
         url: /showcase/multilingual-consent-forms/en/
         type: product
   - slug: osmokot-cdek-checkout
+    media:
+      - type: image
+        src: /media/projects/osmokot-cdek-checkout/editorial-cover.webp
+        alt: "Illustration: CDEK delivery and simpler checkout for Osmokot"
+        featured: true
     name: CDEK delivery and simpler checkout for Osmokot
     year: 03–04.2024
     role: Web development and automation
@@ -1128,6 +1282,11 @@ projects:
         url: /showcase/osmokot-cdek-checkout/en/
         type: product
   - slug: cargoterra-service-pages
+    media:
+      - type: image
+        src: /media/projects/cargoterra-service-pages/editorial-cover.webp
+        alt: "Illustration: CargoTerra: structuring a freight services website"
+        featured: true
     name: "CargoTerra: structuring a freight services website"
     year: "12.2021"
     role: Web development and automation
@@ -1144,6 +1303,11 @@ projects:
         url: /showcase/cargoterra-service-pages/en/
         type: product
   - slug: ramayoga-storefront
+    media:
+      - type: image
+        src: /media/projects/ramayoga-storefront/editorial-cover.webp
+        alt: "Illustration: Restoring theme settings and navigation in RamaYoga"
+        featured: true
     name: Restoring theme settings and navigation in RamaYoga
     year: "01.2024"
     role: Web development and automation
@@ -1159,6 +1323,11 @@ projects:
         url: /showcase/ramayoga-storefront/en/
         type: product
   - slug: wordpress-db-rollback
+    media:
+      - type: image
+        src: /media/projects/wordpress-db-rollback/editorial-cover.webp
+        alt: "Illustration: WordPress: restoring pages from backup and clearing cache"
+        featured: true
     name: "WordPress: restoring pages and clearing cache"
     year: "01.2026"
     role: Web development and automation
@@ -1176,6 +1345,11 @@ projects:
         url: /showcase/wordpress-db-rollback/en/
         type: product
   - slug: wordpress-hosting-recovery
+    media:
+      - type: image
+        src: /media/projects/wordpress-hosting-recovery/editorial-cover.webp
+        alt: "Illustration: Recovering a WordPress site after a malware incident"
+        featured: true
     name: Recovering a WordPress site after a malware incident
     year: "07.2026"
     role: Web development and automation
@@ -1193,6 +1367,11 @@ projects:
         url: /showcase/wordpress-hosting-recovery/en/
         type: product
   - slug: regional-seo-metadata
+    media:
+      - type: image
+        src: /media/projects/regional-seo-metadata/editorial-cover.webp
+        alt: "Illustration: Resolving duplicate metadata across a regional catalog"
+        featured: true
     name: Resolving duplicate metadata across a regional catalog
     year: "03.2026"
     role: Web development and automation
@@ -1211,6 +1390,11 @@ projects:
         url: /showcase/regional-seo-metadata/en/
         type: product
   - slug: tajbazar-store-upgrade
+    media:
+      - type: image
+        src: /media/projects/tajbazar-store-upgrade/editorial-cover.webp
+        alt: "Illustration: Upgrading Taj Bazar while preserving its storefront design"
+        featured: true
     name: Upgrading Taj Bazar while preserving its storefront design
     year: "08.2026"
     role: Web development and automation
@@ -1228,6 +1412,11 @@ projects:
         url: /showcase/tajbazar-store-upgrade/en/
         type: product
   - slug: creatium-contact-widget
+    media:
+      - type: image
+        src: /media/projects/creatium-contact-widget/editorial-cover.webp
+        alt: "Illustration: Adding a contact widget to an existing Creatium site"
+        featured: true
     name: Adding a contact widget to an existing Creatium site
     year: "01.2026"
     role: Web development and automation
@@ -1243,6 +1432,11 @@ projects:
         url: /showcase/creatium-contact-widget/en/
         type: product
   - slug: vk-widget-metrica
+    media:
+      - type: image
+        src: /media/projects/vk-widget-metrica/editorial-cover.webp
+        alt: "Illustration: Embedding VK and removing duplicate Metrica integrations"
+        featured: true
     name: Embedding VK and removing duplicate Metrica integrations
     year: "09.2026"
     role: Web development and automation
@@ -1303,6 +1497,11 @@ projects:
         alt: Public Faeton homepage
         featured: true
   - slug: header-logo-and-search
+    media:
+      - type: image
+        src: /media/projects/header-logo-and-search/editorial-cover.webp
+        alt: "Illustration: Fixing logo navigation and replacing header search"
+        featured: true
     name: Fixing logo navigation and replacing header search
     year: "05.2026"
     role: Web development and automation
@@ -1318,6 +1517,11 @@ projects:
         url: /showcase/header-logo-and-search/en/
         type: product
   - slug: generator-catalog-variants
+    media:
+      - type: image
+        src: /media/projects/generator-catalog-variants/editorial-cover.webp
+        alt: "Illustration: Generator catalog from multiple supplier exports"
+        featured: true
     name: Generator catalog from multiple supplier exports
     year: "03.2026"
     role: Web development and automation
@@ -1335,6 +1539,11 @@ projects:
         url: /showcase/generator-catalog-variants/en/
         type: product
   - slug: plumbing-catalog-selection
+    media:
+      - type: image
+        src: /media/projects/plumbing-catalog-selection/editorial-cover.webp
+        alt: "Illustration: Selecting and importing a large plumbing catalog"
+        featured: true
     name: Selecting and importing a large plumbing catalog
     year: "05.2025"
     role: Web development and automation
@@ -1353,6 +1562,11 @@ projects:
         url: /showcase/plumbing-catalog-selection/en/
         type: product
   - slug: bitrix-staging-import
+    media:
+      - type: image
+        src: /media/projects/bitrix-staging-import/editorial-cover.webp
+        alt: "Illustration: Importing products from 1C-Bitrix into WooCommerce staging"
+        featured: true
     name: Importing products from 1C-Bitrix into WooCommerce staging
     year: "05.2025"
     role: Web development and automation
@@ -1370,6 +1584,11 @@ projects:
         url: /showcase/bitrix-staging-import/en/
         type: product
   - slug: filament-savoy-storefront
+    media:
+      - type: image
+        src: /media/projects/filament-savoy-storefront/editorial-cover.webp
+        alt: "Illustration: Filament Store: restoring storefront and SEO templates"
+        featured: true
     name: "Filament Store: restoring storefront and SEO templates"
     year: "03.2025"
     role: Web development and automation
@@ -1388,6 +1607,11 @@ projects:
         url: /showcase/filament-savoy-storefront/en/
         type: product
   - slug: ozon-pet-catalog
+    media:
+      - type: image
+        src: /media/projects/ozon-pet-catalog/editorial-cover.webp
+        alt: "Illustration: From Ozon exports to a pet product catalog"
+        featured: true
     name: From Ozon exports to a pet product catalog
     year: "11.2025"
     role: Web development and automation
@@ -1406,6 +1630,11 @@ projects:
         url: /showcase/ozon-pet-catalog/en/
         type: product
   - slug: batch-watermark-images
+    media:
+      - type: image
+        src: /media/projects/batch-watermark-images/editorial-cover.webp
+        alt: "Illustration: Batch watermarking of 914 product photographs"
+        featured: true
     name: Batch watermarking of 914 product photographs
     year: "02.2026"
     role: Web development and automation
@@ -1423,6 +1652,11 @@ projects:
         url: /showcase/batch-watermark-images/en/
         type: product
   - slug: gadget-store-mobile-cart
+    media:
+      - type: image
+        src: /media/projects/gadget-store-mobile-cart/editorial-cover.webp
+        alt: "Illustration: Mobile navigation and cart for a gadget store"
+        featured: true
     name: Mobile navigation and cart for a gadget store
     year: "07.2025"
     role: Web development and automation
@@ -1461,6 +1695,11 @@ projects:
         url: /showcase/promarko-astra-foundation/en/
         type: product
   - slug: diamond-grinding-products
+    media:
+      - type: image
+        src: /media/projects/diamond-grinding-products/editorial-cover.webp
+        alt: "Illustration: Preparing and importing diamond grinding products"
+        featured: true
     name: Preparing and importing diamond grinding products
     year: "08.2026"
     role: Web development and automation
@@ -1500,6 +1739,11 @@ projects:
         alt: Public Profi74 homepage
         featured: true
   - slug: messenger-widget-code-handoff
+    media:
+      - type: image
+        src: /media/projects/messenger-widget-code-handoff/widget-desktop-render.png
+        alt: "Open widget menu with six contact options at 1200×900"
+        featured: true
     name: Delivering an HTML CSS and JavaScript messenger widget
     year: "07.2026"
     role: Web development and automation
@@ -1518,6 +1762,11 @@ projects:
         url: /showcase/messenger-widget-code-handoff/en/
         type: product
   - slug: woocommerce-attribute-workflow
+    media:
+      - type: image
+        src: /media/projects/woocommerce-attribute-workflow/editorial-cover.webp
+        alt: "Illustration: Designing a bulk WooCommerce attribute editing workflow"
+        featured: true
     name: Designing a bulk WooCommerce attribute editing workflow
     year: "02.2024"
     role: Web development and automation
@@ -1536,6 +1785,11 @@ projects:
         url: /showcase/woocommerce-attribute-workflow/en/
         type: product
   - slug: wordpress-internal-https
+    media:
+      - type: image
+        src: /media/projects/wordpress-internal-https/editorial-cover.webp
+        alt: "Illustration: Fixing internal HTTP links on a WordPress site"
+        featured: true
     name: Fixing internal HTTP links on a WordPress site
     year: "09.2020"
     role: Web development and automation
@@ -1553,6 +1807,11 @@ projects:
         url: /showcase/wordpress-internal-https/en/
         type: product
   - slug: breez-api-catalog
+    media:
+      - type: image
+        src: /media/projects/breez-api-catalog/editorial-cover.webp
+        alt: "Illustration: Importing 2,744 Breez products via API into WooCommerce"
+        featured: true
     name: Importing 2,744 Breez products via API into WooCommerce
     year: "09.2025"
     role: Web development and automation
@@ -1571,6 +1830,11 @@ projects:
         url: /showcase/breez-api-catalog/en/
         type: product
   - slug: aurora-xml-price-stock
+    media:
+      - type: image
+        src: /media/projects/aurora-xml-price-stock/editorial-cover.webp
+        alt: "Illustration: Mapping bundle prices and stock from the Aurora XML feed"
+        featured: true
     name: Mapping bundle prices and stock from the Aurora XML feed
     year: "09.2025"
     role: Web development and automation
@@ -1589,6 +1853,11 @@ projects:
         url: /showcase/aurora-xml-price-stock/en/
         type: product
   - slug: vstrade-supplier-pricing
+    media:
+      - type: image
+        src: /media/projects/vstrade-supplier-pricing/editorial-cover.webp
+        alt: "Illustration: Importing VsTrade products and syncing prices and stock"
+        featured: true
     name: Importing VsTrade products and syncing prices and stock
     year: "07.2025"
     role: Web development and automation
@@ -1606,6 +1875,11 @@ projects:
         url: /showcase/vstrade-supplier-pricing/en/
         type: product
   - slug: astra-editable-homepage
+    media:
+      - type: image
+        src: /media/projects/astra-editable-homepage/editorial-cover.webp
+        alt: "Illustration: Building an editable Astra homepage from a client design"
+        featured: true
     name: Building an editable Astra homepage from a client design
     year: "10.2025"
     role: Web development and automation
@@ -1623,6 +1897,11 @@ projects:
         url: /showcase/astra-editable-homepage/en/
         type: product
   - slug: welding-supplier-import
+    media:
+      - type: image
+        src: /media/projects/welding-supplier-import/editorial-cover.webp
+        alt: "Illustration: Importing a welding equipment catalog into WooCommerce"
+        featured: true
     name: Importing a welding equipment catalog into WooCommerce
     year: "10.2025"
     role: Web development and automation
@@ -1662,6 +1941,11 @@ projects:
         alt: Public Faeton homepage
         featured: true
   - slug: php8-layout-repair
+    media:
+      - type: image
+        src: /media/projects/php8-layout-repair/editorial-cover.webp
+        alt: "Illustration: Upgrading WordPress to PHP 8 and repairing layout"
+        featured: true
     name: Upgrading WordPress to PHP 8 and repairing layout
     year: "06.2026"
     role: Web development and automation
@@ -1679,6 +1963,11 @@ projects:
         url: /showcase/php8-layout-repair/en/
         type: product
   - slug: aurora-storefront-availability
+    media:
+      - type: image
+        src: /media/projects/aurora-storefront-availability/editorial-cover.webp
+        alt: "Illustration: Displaying availability and lead times on the Aurora storefront"
+        featured: true
     name: Displaying availability and lead times on the Aurora storefront
     year: "09.2025"
     role: Web development and automation
@@ -1696,6 +1985,11 @@ projects:
         url: /showcase/aurora-storefront-availability/en/
         type: product
   - slug: checkout-contact-foundation
+    media:
+      - type: image
+        src: /media/projects/checkout-contact-foundation/editorial-cover.webp
+        alt: "Illustration: Improving WooCommerce checkout and contact flows"
+        featured: true
     name: Improving WooCommerce checkout and contact flows
     year: "03.2025"
     role: Web development and automation
@@ -1712,6 +2006,11 @@ projects:
         url: /showcase/checkout-contact-foundation/en/
         type: product
   - slug: animated-max-telegram-widget
+    media:
+      - type: image
+        src: /media/projects/animated-max-telegram-widget/editorial-cover.webp
+        alt: "Illustration: An animated MAX and Telegram contact widget"
+        featured: true
     name: An animated MAX and Telegram contact widget
     year: "02.2026"
     role: Web development and automation
@@ -1729,6 +2028,11 @@ projects:
         url: /showcase/animated-max-telegram-widget/en/
         type: product
   - slug: messenger-and-email-leads
+    media:
+      - type: image
+        src: /media/projects/messenger-and-email-leads/editorial-cover.webp
+        alt: "Illustration: Replacing a contact widget and restoring an inquiry form"
+        featured: true
     name: Replacing a contact widget and restoring an inquiry form
     year: "05.2026"
     role: Web development and automation
@@ -1747,6 +2051,11 @@ projects:
         url: /showcase/messenger-and-email-leads/en/
         type: product
   - slug: osmokot-product-page-repair
+    media:
+      - type: image
+        src: /media/projects/osmokot-product-page-repair/editorial-cover.webp
+        alt: "Illustration: Repairing an Osmokot product page and its template"
+        featured: true
     name: Repairing an Osmokot product page and its template
     year: "02.2024"
     role: Web development and automation
@@ -1763,6 +2072,11 @@ projects:
         url: /showcase/osmokot-product-page-repair/en/
         type: product
   - slug: woodmart-theme-rebuild
+    media:
+      - type: image
+        src: /media/projects/woodmart-theme-rebuild/editorial-cover.webp
+        alt: "Illustration: Updating WoodMart and rebuilding the header and footer"
+        featured: true
     name: Updating WoodMart and rebuilding the header and footer
     year: "04.2026"
     role: Web development and automation
@@ -1780,6 +2094,11 @@ projects:
         url: /showcase/woodmart-theme-rebuild/en/
         type: product
   - slug: woocommerce-cart-recovery
+    media:
+      - type: image
+        src: /media/projects/woocommerce-cart-recovery/editorial-cover.webp
+        alt: "Illustration: Restoring the cart and checkout in WooCommerce"
+        featured: true
     name: Restoring the cart and checkout in WooCommerce
     year: "02.2024"
     role: Web development and automation
@@ -1797,6 +2116,11 @@ projects:
         url: /showcase/woocommerce-cart-recovery/en/
         type: product
   - slug: dpd-woocommerce-setup
+    media:
+      - type: image
+        src: /media/projects/dpd-woocommerce-setup/editorial-cover.webp
+        alt: "Illustration: r-ferra.ru: DPD shipping setup in WooCommerce"
+        featured: true
     name: "r-ferra.ru: DPD setup in WooCommerce"
     year: "02.2024"
     role: Web development and automation
@@ -1814,6 +2138,11 @@ projects:
         url: /showcase/dpd-woocommerce-setup/en/
         type: product
   - slug: paypal-standard-checkout
+    media:
+      - type: image
+        src: /media/projects/paypal-standard-checkout/editorial-cover.webp
+        alt: "Illustration: Restoring PayPal compatibility in WooCommerce checkout"
+        featured: true
     name: Restoring PayPal compatibility in WooCommerce checkout
     year: "02.2024"
     role: Web development and automation
@@ -1830,6 +2159,11 @@ projects:
         url: /showcase/paypal-standard-checkout/en/
         type: product
   - slug: xlsx-large-catalog
+    media:
+      - type: image
+        src: /media/projects/xlsx-large-catalog/editorial-cover.webp
+        alt: "Illustration: Importing more than 15,000 WooCommerce items from XLSX"
+        featured: true
     name: Importing more than 15,000 WooCommerce items from XLSX
     year: "04.2025"
     role: Web development and automation
@@ -1848,6 +2182,11 @@ projects:
         url: /showcase/xlsx-large-catalog/en/
         type: product
   - slug: tub-store-mobile-layout
+    media:
+      - type: image
+        src: /media/projects/tub-store-mobile-layout/editorial-cover.webp
+        alt: "Illustration: Mobile layout and cart refinements for a soaking tub store"
+        featured: true
     name: Mobile layout and cart refinements for a soaking tub store
     year: "11.2024"
     role: Web development and automation
@@ -1887,6 +2226,11 @@ projects:
         url: /showcase/cosmetics-woodmart-migration/en/
         type: product
   - slug: daichi-two-stage-catalog
+    media:
+      - type: image
+        src: /media/projects/daichi-two-stage-catalog/editorial-cover.webp
+        alt: "Illustration: Importing the Daichi catalog through a two-part API"
+        featured: true
     name: Importing the Daichi catalog through a two-part API
     year: "04.2025"
     role: Web development and automation
@@ -1904,6 +2248,11 @@ projects:
         url: /showcase/daichi-two-stage-catalog/en/
         type: product
   - slug: champs-catalog-structure
+    media:
+      - type: image
+        src: /media/projects/champs-catalog-structure/editorial-cover.webp
+        alt: "Illustration: Catalog structure, filters and URLs for the Champs store"
+        featured: true
     name: Catalog structure, filters and URLs for the Champs store
     year: "10.2023"
     role: Web development and automation
@@ -1921,6 +2270,11 @@ projects:
         url: /showcase/champs-catalog-structure/en/
         type: product
   - slug: paypal-checkout-presentation
+    media:
+      - type: image
+        src: /media/projects/paypal-checkout-presentation/editorial-cover.webp
+        alt: "Illustration: Simplifying the checkout form after PayPal setup"
+        featured: true
     name: Simplifying the checkout form after PayPal setup
     year: "02.2024"
     role: Web development and automation
@@ -1960,6 +2314,11 @@ projects:
         alt: Public cleaning company homepage
         featured: true
   - slug: tub-store-guest-checkout
+    media:
+      - type: image
+        src: /media/projects/tub-store-guest-checkout/editorial-cover.webp
+        alt: "Illustration: Performance work and guest checkout for a soaking tub store"
+        featured: true
     name: Performance work and guest checkout for a soaking tub store
     year: "11.2024"
     role: Web development and automation
@@ -2001,6 +2360,11 @@ projects:
         alt: Public Circa Outlet homepage
         featured: true
   - slug: torin-fashion-import
+    media:
+      - type: image
+        src: /media/projects/torin-fashion-import/editorial-cover.webp
+        alt: "Illustration: Torin Fashion: migrating a clothing assortment"
+        featured: true
     name: "Torin Fashion: migrating a clothing assortment"
     year: "03.2026"
     role: Web development and automation
@@ -2018,6 +2382,11 @@ projects:
         url: /showcase/torin-fashion-import/en/
         type: product
   - slug: dollor-feed-pricing
+    media:
+      - type: image
+        src: /media/projects/dollor-feed-pricing/editorial-cover.webp
+        alt: "Illustration: DOLLOR: importing equipment and updating prices"
+        featured: true
     name: "DOLLOR: importing equipment and updating prices"
     year: "06.2026"
     role: Web development and automation
@@ -2034,6 +2403,11 @@ projects:
         url: /showcase/dollor-feed-pricing/en/
         type: product
   - slug: footwear-variation-import
+    media:
+      - type: image
+        src: /media/projects/footwear-variation-import/editorial-cover.webp
+        alt: "Illustration: Reusable import template for footwear variations"
+        featured: true
     name: Reusable import template for footwear variations
     year: "11.2024"
     role: Web development and automation
@@ -2051,6 +2425,11 @@ projects:
         url: /showcase/footwear-variation-import/en/
         type: product
   - slug: construction-catalog-variants
+    media:
+      - type: image
+        src: /media/projects/construction-catalog-variants/editorial-cover.webp
+        alt: "Illustration: Building supply catalog with variants, filters and search"
+        featured: true
     name: Building supply catalog with variants, filters and search
     year: "06.2024"
     role: Web development and automation
@@ -2069,6 +2448,11 @@ projects:
         url: /showcase/construction-catalog-variants/en/
         type: product
   - slug: xml-variable-catalog-refresh
+    media:
+      - type: image
+        src: /media/projects/xml-variable-catalog-refresh/editorial-cover.webp
+        alt: "Illustration: XML import of variable products with markup rules"
+        featured: true
     name: XML import of variable products with markup rules
     year: "12.2023"
     role: Web development and automation
@@ -2086,6 +2470,11 @@ projects:
         url: /showcase/xml-variable-catalog-refresh/en/
         type: product
   - slug: zipal-listings-schedule
+    media:
+      - type: image
+        src: /media/projects/zipal-listings-schedule/editorial-cover.webp
+        alt: "Illustration: Refreshing Zipal property listings every six hours"
+        featured: true
     name: Refreshing Zipal property listings every six hours
     year: "11.2018"
     role: Web development and automation
@@ -2103,6 +2492,11 @@ projects:
         url: /showcase/zipal-listings-schedule/en/
         type: product
   - slug: generator-storefront-rebuild
+    media:
+      - type: image
+        src: /media/projects/generator-storefront-rebuild/editorial-cover.webp
+        alt: "Illustration: Restoring a generator storefront and its product pages"
+        featured: true
     name: Restoring a generator storefront and its product pages
     year: "04.2026"
     role: Web development and automation
@@ -2120,6 +2514,11 @@ projects:
         url: /showcase/generator-storefront-rebuild/en/
         type: product
   - slug: megamarket-store-foundation
+    media:
+      - type: image
+        src: /media/projects/megamarket-store-foundation/editorial-cover.webp
+        alt: "Illustration: Preparing a WoodMart Megamarket store with SSL"
+        featured: true
     name: Preparing a WoodMart Megamarket store with SSL
     year: "09.2025"
     role: Web development and automation
@@ -2138,6 +2537,11 @@ projects:
         url: /showcase/megamarket-store-foundation/en/
         type: product
   - slug: automotive-catalog-photo-collection
+    media:
+      - type: image
+        src: /media/projects/automotive-catalog-photo-collection/editorial-cover.webp
+        alt: "Illustration: Automated photo collection from an automotive catalog"
+        featured: true
     name: Automated photo collection from an automotive catalog
     year: "05.2025"
     role: Web development and automation
@@ -2154,6 +2558,11 @@ projects:
         url: /showcase/automotive-catalog-photo-collection/en/
         type: product
   - slug: woocommerce-template-recovery
+    media:
+      - type: image
+        src: /media/projects/woocommerce-template-recovery/editorial-cover.webp
+        alt: "Illustration: Repairing WooCommerce categories and menus after an update"
+        featured: true
     name: Repairing WooCommerce categories and menus after an update
     year: "06.2025"
     role: Web development and automation
@@ -2172,6 +2581,11 @@ projects:
         url: /showcase/woocommerce-template-recovery/en/
         type: product
   - slug: prodamus-discount-repair
+    media:
+      - type: image
+        src: /media/projects/prodamus-discount-repair/editorial-cover.webp
+        alt: "Illustration: Fixing a WooCommerce discount for Prodamus checkout"
+        featured: true
     name: Fixing a WooCommerce discount for Prodamus checkout
     year: "02.2024"
     role: Web development and automation
@@ -2189,6 +2603,11 @@ projects:
         url: /showcase/prodamus-discount-repair/en/
         type: product
   - slug: mega-electronics-setup
+    media:
+      - type: image
+        src: /media/projects/mega-electronics-setup/editorial-cover.webp
+        alt: "Illustration: Configuring a WoodMart Mega Electronics storefront"
+        featured: true
     name: Configuring a WoodMart Mega Electronics storefront
     year: "02.2024"
     role: Web development and automation
@@ -2207,6 +2626,11 @@ projects:
         url: /showcase/mega-electronics-setup/en/
         type: product
   - slug: store-theme-reset
+    media:
+      - type: image
+        src: /media/projects/store-theme-reset/editorial-cover.webp
+        alt: "Illustration: Resetting a WordPress store after failed page edits"
+        featured: true
     name: Resetting a WordPress store after failed page edits
     year: "02.2024"
     role: Web development and automation
@@ -2225,6 +2649,11 @@ projects:
         url: /showcase/store-theme-reset/en/
         type: product
   - slug: dme-english-service-site
+    media:
+      - type: image
+        src: /media/projects/dme-english-service-site/editorial-cover.webp
+        alt: "Illustration: DME Repair Service: English website at dme.kz"
+        featured: true
     name: "DME Repair Service: English website at dme.kz"
     year: "03.2021"
     role: Web development and automation
@@ -2241,6 +2670,11 @@ projects:
         url: /showcase/dme-english-service-site/en/
         type: product
   - slug: hockey-insales-woodmart
+    media:
+      - type: image
+        src: /media/projects/hockey-insales-woodmart/editorial-cover.webp
+        alt: "Illustration: Migrating a hockey catalog from InSales to WoodMart"
+        featured: true
     name: Migrating a hockey catalog from InSales to WoodMart
     year: "02.2024"
     role: Web development and automation
@@ -2259,6 +2693,11 @@ projects:
         url: /showcase/hockey-insales-woodmart/en/
         type: product
   - slug: hockey-storefront-ux
+    media:
+      - type: image
+        src: /media/projects/hockey-storefront-ux/editorial-cover.webp
+        alt: "Illustration: Redesigning product cards and the mobile storefront"
+        featured: true
     name: Redesigning product cards and the mobile storefront
     year: "02.2024"
     role: Web development and automation
@@ -2299,6 +2738,11 @@ projects:
         alt: Public catalog of the Kaida fishing store
         featured: true
   - slug: two-store-category-repricing
+    media:
+      - type: image
+        src: /media/projects/two-store-category-repricing/editorial-cover.webp
+        alt: "Illustration: Repricing selected categories across two online stores"
+        featured: true
     name: Repricing selected categories across two online stores
     year: "02.2024"
     role: Web development and automation
@@ -2315,6 +2759,11 @@ projects:
         url: /showcase/two-store-category-repricing/en/
         type: product
   - slug: avangard-woodmart-foundation
+    media:
+      - type: image
+        src: /media/projects/avangard-woodmart-foundation/editorial-cover.webp
+        alt: "Illustration: Setting up an Avangard Plus store on WoodMart"
+        featured: true
     name: Setting up an Avangard Plus store on WoodMart
     year: "02.2024"
     role: Web development and automation
@@ -2356,6 +2805,11 @@ projects:
         alt: Public Russkiy Instrument store homepage
         featured: true
   - slug: cdek-address-and-parcel
+    media:
+      - type: image
+        src: /media/projects/cdek-address-and-parcel/editorial-cover.webp
+        alt: "Illustration: CDEK shipping quotes and address suggestions in checkout"
+        featured: true
     name: CDEK shipping quotes and address suggestions in checkout
     year: "04.2026"
     role: Web development and automation
@@ -2373,6 +2827,11 @@ projects:
         url: /showcase/cdek-address-and-parcel/en/
         type: product
   - slug: xml-sewing-equipment-catalog
+    media:
+      - type: image
+        src: /media/projects/xml-sewing-equipment-catalog/editorial-cover.webp
+        alt: "Illustration: Importing sewing equipment from a supplier XML feed"
+        featured: true
     name: Importing sewing equipment from a supplier XML feed
     year: "03.2026"
     role: Web development and automation
@@ -2390,6 +2849,11 @@ projects:
         url: /showcase/xml-sewing-equipment-catalog/en/
         type: product
   - slug: yandex-mail-signature-kit
+    media:
+      - type: image
+        src: /media/projects/yandex-mail-signature-kit/editorial-cover.webp
+        alt: "Illustration: Six corporate HTML signatures for Yandex Mail"
+        featured: true
     name: Six corporate HTML signatures for Yandex Mail
     year: "03.2026"
     role: Web development and automation
@@ -2407,6 +2871,11 @@ projects:
         url: /showcase/yandex-mail-signature-kit/en/
         type: product
   - slug: bowling-woodmart-launch
+    media:
+      - type: image
+        src: /media/projects/bowling-woodmart-launch/editorial-cover.webp
+        alt: "Illustration: Building the foundation for a bowling equipment store"
+        featured: true
     name: Building the foundation for a bowling equipment store
     year: "04.2024"
     role: Web development and automation
@@ -2424,6 +2893,11 @@ projects:
         url: /showcase/bowling-woodmart-launch/en/
         type: product
   - slug: fashion-data-preparation
+    media:
+      - type: image
+        src: /media/projects/fashion-data-preparation/editorial-cover.webp
+        alt: "Illustration: Collecting a fashion catalog and preparing import data"
+        featured: true
     name: Collecting a fashion catalog and preparing import data
     year: "02.2026"
     role: Web development and automation
@@ -2441,6 +2915,11 @@ projects:
         url: /showcase/fashion-data-preparation/en/
         type: product
   - slug: construction-services-site
+    media:
+      - type: image
+        src: /media/projects/construction-services-site/editorial-cover.webp
+        alt: "Illustration: Reworking service pages for a construction company"
+        featured: true
     name: Reworking service pages for a construction company
     year: "01.2018"
     role: Web development and automation
@@ -2459,6 +2938,11 @@ projects:
         url: /showcase/construction-services-site/en/
         type: product
   - slug: wordpress-editor-map-recovery
+    media:
+      - type: image
+        src: /media/projects/wordpress-editor-map-recovery/editorial-cover.webp
+        alt: "Illustration: Restoring edit saving in the WordPress editor"
+        featured: true
     name: Restoring edit saving in the WordPress editor
     year: "04.2026"
     role: Web development and automation
@@ -2475,6 +2959,11 @@ projects:
         url: /showcase/wordpress-editor-map-recovery/en/
         type: product
   - slug: child-theme-store-training
+    media:
+      - type: image
+        src: /media/projects/child-theme-store-training/editorial-cover.webp
+        alt: "Illustration: Repairing a store theme and training its owner"
+        featured: true
     name: Repairing a store theme and training its owner
     year: "02.2024"
     role: Web development and automation
@@ -2492,6 +2981,11 @@ projects:
         url: /showcase/child-theme-store-training/en/
         type: product
   - slug: taxi-vehicle-booking
+    media:
+      - type: image
+        src: /media/projects/taxi-vehicle-booking/editorial-cover.webp
+        alt: "Illustration: Vehicle selection form for Silver Park Taxi"
+        featured: true
     name: Vehicle selection form for Silver Park Taxi
     year: "02.2024"
     role: Web development and automation
@@ -2508,6 +3002,11 @@ projects:
         url: /showcase/taxi-vehicle-booking/en/
         type: product
   - slug: taxi-mobile-car-cards
+    media:
+      - type: image
+        src: /media/projects/taxi-mobile-car-cards/editorial-cover.webp
+        alt: "Illustration: Mobile car cards for Silver Park Taxi"
+        featured: true
     name: Mobile car cards for Silver Park Taxi
     year: "02.2024"
     role: Web development and automation
@@ -2526,6 +3025,11 @@ projects:
         url: /showcase/taxi-mobile-car-cards/en/
         type: product
   - slug: woodmart-equipment-store
+    media:
+      - type: image
+        src: /media/projects/woodmart-equipment-store/editorial-cover.webp
+        alt: "Illustration: Adapting WoodMart for an equipment store"
+        featured: true
     name: Adapting WoodMart for an equipment store
     year: "01.2024"
     role: Web development and automation
@@ -2543,6 +3047,11 @@ projects:
         url: /showcase/woodmart-equipment-store/en/
         type: product
   - slug: plant-store-variation-repair
+    media:
+      - type: image
+        src: /media/projects/plant-store-variation-repair/editorial-cover.webp
+        alt: "Illustration: Repairing product variations and signup in a plant store"
+        featured: true
     name: Repairing product variations and signup in a plant store
     year: "01.2024"
     role: Web development and automation
@@ -2561,6 +3070,11 @@ projects:
         url: /showcase/plant-store-variation-repair/en/
         type: product
   - slug: furniture-catalog-csv-migration
+    media:
+      - type: image
+        src: /media/projects/furniture-catalog-csv-migration/editorial-cover.webp
+        alt: "Illustration: Migrating a furniture catalog to WooCommerce"
+        featured: true
     name: Migrating a furniture catalog to WooCommerce
     year: "01.2019"
     role: Web development and automation
@@ -2579,6 +3093,11 @@ projects:
         url: /showcase/furniture-catalog-csv-migration/en/
         type: product
   - slug: woocommerce-layout-bulk-edit-advice
+    media:
+      - type: image
+        src: /media/projects/woocommerce-layout-bulk-edit-advice/editorial-cover.webp
+        alt: "Illustration: WooCommerce layout and catalog editing consultation"
+        featured: true
     name: WooCommerce layout and catalog editing consultation
     year: "04.2024"
     role: Web development and automation
@@ -2597,6 +3116,11 @@ projects:
         url: /showcase/woocommerce-layout-bulk-edit-advice/en/
         type: product
   - slug: auto-service-site-handoff
+    media:
+      - type: image
+        src: /media/projects/auto-service-site-handoff/editorial-cover.webp
+        alt: "Illustration: Auto repair website package and setup guide"
+        featured: true
     name: Auto repair website package and setup guide
     year: "07.2026"
     role: Web development and automation
@@ -2614,6 +3138,11 @@ projects:
         url: /showcase/auto-service-site-handoff/en/
         type: product
   - slug: food-delivery-city-selector
+    media:
+      - type: image
+        src: /media/projects/food-delivery-city-selector/editorial-cover.webp
+        alt: "Illustration: City selector for a food delivery website"
+        featured: true
     name: City selector for a food delivery website
     year: "11.2024"
     role: Web development and automation
@@ -2631,6 +3160,11 @@ projects:
         url: /showcase/food-delivery-city-selector/en/
         type: product
   - slug: hvac-store-index-audit
+    media:
+      - type: image
+        src: /media/projects/hvac-store-index-audit/editorial-cover.webp
+        alt: "Illustration: Technical SEO for an HVAC equipment store"
+        featured: true
     name: Technical SEO for an HVAC equipment store
     year: "11.2024"
     role: Web development and automation
@@ -2649,6 +3183,11 @@ projects:
         url: /showcase/hvac-store-index-audit/en/
         type: product
   - slug: spanish-portfolio-localization
+    media:
+      - type: image
+        src: /media/projects/spanish-portfolio-localization/editorial-cover.webp
+        alt: "Illustration: Spanish localization for a WordPress portfolio"
+        featured: true
     name: Spanish localization for a WordPress portfolio
     year: "06.2024"
     role: Web development and automation
@@ -2688,6 +3227,11 @@ projects:
         alt: Public lighting store homepage
         featured: true
   - slug: coffee-catalog-price-layout
+    media:
+      - type: image
+        src: /media/projects/coffee-catalog-price-layout/editorial-cover.webp
+        alt: "Illustration: WooCommerce coffee cards with pack-size options"
+        featured: true
     name: WooCommerce coffee cards with pack-size options
     year: "05.2024"
     role: Web development and automation
@@ -2705,6 +3249,11 @@ projects:
         url: /showcase/coffee-catalog-price-layout/en/
         type: product
   - slug: plumbing-catalog-data-handoff
+    media:
+      - type: image
+        src: /media/projects/plumbing-catalog-data-handoff/editorial-cover.webp
+        alt: "Illustration: Preparing plumbing catalog data for import"
+        featured: true
     name: Preparing plumbing catalog data for import
     year: "04.2024"
     role: Web development and automation
@@ -2723,6 +3272,11 @@ projects:
         url: /showcase/plumbing-catalog-data-handoff/en/
         type: product
   - slug: portuguese-responsive-site
+    media:
+      - type: image
+        src: /media/projects/portuguese-responsive-site/editorial-cover.webp
+        alt: "Illustration: Responsive Portuguese-language website from a reference"
+        featured: true
     name: Responsive Portuguese-language website from a reference
     year: "03.2024"
     role: Web development and automation
@@ -2807,6 +3361,11 @@ projects:
         alt: Public Master Grem store homepage
         featured: true
   - slug: roofing-store-seo
+    media:
+      - type: image
+        src: /media/projects/roofing-store-seo/editorial-cover.webp
+        alt: "Illustration: SEO metadata for a roofing materials store"
+        featured: true
     name: SEO metadata for a roofing materials store
     year: "07.2024"
     role: Web development and automation
@@ -2824,6 +3383,11 @@ projects:
         url: /showcase/roofing-store-seo/en/
         type: product
   - slug: prelaunch-wordpress-seo
+    media:
+      - type: image
+        src: /media/projects/prelaunch-wordpress-seo/editorial-cover.webp
+        alt: "Illustration: WordPress SEO preparation before launch"
+        featured: true
     name: WordPress SEO preparation before launch
     year: "04.2024"
     role: Web development and automation
@@ -2862,6 +3426,11 @@ projects:
         alt: Public DomKlimat homepage
         featured: true
   - slug: altr-storefront-adaptation
+    media:
+      - type: image
+        src: /media/projects/altr-storefront-adaptation/editorial-cover.webp
+        alt: "Illustration: Adapting an existing WooCommerce store to Altr"
+        featured: true
     name: Adapting an existing WooCommerce store to Altr
     year: "04.2024"
     role: Web development and automation
@@ -2903,6 +3472,11 @@ projects:
         url: /showcase/hyperstroy-tool-store/en/
         type: product
   - slug: real-estate-photo-import-repair
+    media:
+      - type: image
+        src: /media/projects/real-estate-photo-import-repair/editorial-cover.webp
+        alt: "Illustration: Repairing the import of property listings and photos"
+        featured: true
     name: Repairing the import of property listings and photos
     year: "11.2024"
     role: Web development and automation
@@ -2920,6 +3494,11 @@ projects:
         url: /showcase/real-estate-photo-import-repair/en/
         type: product
   - slug: yandex-delivery-pickup-setup
+    media:
+      - type: image
+        src: /media/projects/yandex-delivery-pickup-setup/editorial-cover.webp
+        alt: "Illustration: Setting up Yandex Delivery pickup in WooCommerce"
+        featured: true
     name: Setting up Yandex Delivery pickup in WooCommerce
     year: "08.2024"
     role: Web development and automation
@@ -2938,6 +3517,11 @@ projects:
         url: /showcase/yandex-delivery-pickup-setup/en/
         type: product
   - slug: product-consultation-and-filters
+    media:
+      - type: image
+        src: /media/projects/product-consultation-and-filters/editorial-cover.webp
+        alt: "Illustration: Product consultation form and filters in WooCommerce"
+        featured: true
     name: Product consultation form and filters in WooCommerce
     year: "08.2024"
     role: Web development and automation
@@ -2955,6 +3539,11 @@ projects:
         url: /showcase/product-consultation-and-filters/en/
         type: product
   - slug: hvac-category-filter-templates
+    media:
+      - type: image
+        src: /media/projects/hvac-category-filter-templates/editorial-cover.webp
+        alt: "Illustration: Filter templates for HVAC product categories"
+        featured: true
     name: Filter templates for HVAC product categories
     year: "04.2024"
     role: Web development and automation
@@ -2973,6 +3562,11 @@ projects:
         url: /showcase/hvac-category-filter-templates/en/
         type: product
   - slug: flooring-catalog-id-refresh
+    media:
+      - type: image
+        src: /media/projects/flooring-catalog-id-refresh/editorial-cover.webp
+        alt: "Illustration: Updating a flooring catalog by product ID"
+        featured: true
     name: Updating a flooring catalog by product ID
     year: "03.2024"
     role: Web development and automation
@@ -2989,6 +3583,11 @@ projects:
         url: /showcase/flooring-catalog-id-refresh/en/
         type: product
   - slug: acf-homepage-update-recovery
+    media:
+      - type: image
+        src: /media/projects/acf-homepage-update-recovery/editorial-cover.webp
+        alt: "Illustration: Restoring a WordPress homepage backed by ACF"
+        featured: true
     name: Restoring a WordPress homepage backed by ACF
     year: "04.2024"
     role: Web development and automation
@@ -3026,6 +3625,11 @@ projects:
         alt: Public SilBet Trade catalog homepage
         featured: true
   - slug: yandex-crawl-parameter-cleanup
+    media:
+      - type: image
+        src: /media/projects/yandex-crawl-parameter-cleanup/editorial-cover.webp
+        alt: "Illustration: Cleaning up redundant URLs in Yandex Webmaster"
+        featured: true
     name: Cleaning up redundant URLs in Yandex Webmaster
     year: "04.2024"
     role: Web development and automation
@@ -3044,6 +3648,11 @@ projects:
         url: /showcase/yandex-crawl-parameter-cleanup/en/
         type: product
   - slug: lighting-catalog-staged-import
+    media:
+      - type: image
+        src: /media/projects/lighting-catalog-staged-import/editorial-cover.webp
+        alt: "Illustration: Staged import of a large lighting catalog"
+        featured: true
     name: Staged import of a large lighting catalog
     year: "04.2024"
     role: Web development and automation
@@ -3062,6 +3671,11 @@ projects:
         url: /showcase/lighting-catalog-staged-import/en/
         type: product
   - slug: lighting-catalog-navigation
+    media:
+      - type: image
+        src: /media/projects/lighting-catalog-navigation/editorial-cover.webp
+        alt: "Illustration: Navigation and filters for a large lighting catalog"
+        featured: true
     name: Navigation and filters for a large lighting catalog
     year: "05.2024"
     role: Web development and automation
@@ -3079,6 +3693,11 @@ projects:
         url: /showcase/lighting-catalog-navigation/en/
         type: product
   - slug: fastener-specification-display
+    media:
+      - type: image
+        src: /media/projects/fastener-specification-display/editorial-cover.webp
+        alt: "Illustration: Restoring fastener specifications in WooCommerce"
+        featured: true
     name: Restoring fastener specifications in WooCommerce
     year: "06.2024"
     role: Web development and automation
@@ -3097,6 +3716,11 @@ projects:
         url: /showcase/fastener-specification-display/en/
         type: product
   - slug: fastener-catalog-attribute-filters
+    media:
+      - type: image
+        src: /media/projects/fastener-catalog-attribute-filters/editorial-cover.webp
+        alt: "Illustration: Attribute filters for a fastener catalog"
+        featured: true
     name: Attribute filters for a fastener catalog
     year: "06.2024"
     role: Web development and automation
@@ -3114,6 +3738,11 @@ projects:
         url: /showcase/fastener-catalog-attribute-filters/en/
         type: product
   - slug: transport-site-media-repair
+    media:
+      - type: image
+        src: /media/projects/transport-site-media-repair/editorial-cover.webp
+        alt: "Illustration: Responsive video and navigation on a transport website"
+        featured: true
     name: Responsive video and navigation on a transport website
     year: "04.2024"
     role: Web development and automation
@@ -3130,6 +3759,11 @@ projects:
         url: /showcase/transport-site-media-repair/en/
         type: product
   - slug: bgtgroup-technical-seo-performance
+    media:
+      - type: image
+        src: /media/projects/bgtgroup-technical-seo-performance/editorial-cover.webp
+        alt: "Illustration: BGT Group: technical SEO and site performance"
+        featured: true
     name: "BGT Group: technical SEO and site performance"
     year: "02.2024"
     role: Web development and automation
@@ -3148,6 +3782,11 @@ projects:
         url: /showcase/bgtgroup-technical-seo-performance/en/
         type: product
   - slug: edible-bouquet-catalog-data
+    media:
+      - type: image
+        src: /media/projects/edible-bouquet-catalog-data/editorial-cover.webp
+        alt: "Illustration: Preparing edible bouquet products for WooCommerce"
+        featured: true
     name: Preparing edible bouquet products for WooCommerce
     year: "01.2024"
     role: Web development and automation
@@ -3165,6 +3804,11 @@ projects:
         url: /showcase/edible-bouquet-catalog-data/en/
         type: product
   - slug: woocommerce-product-template-training
+    media:
+      - type: image
+        src: /media/projects/woocommerce-product-template-training/editorial-cover.webp
+        alt: "Illustration: WooCommerce product templates: setup and handover"
+        featured: true
     name: "WooCommerce product templates: setup and handover"
     year: "01.2024"
     role: Web development and automation
@@ -3184,6 +3828,11 @@ projects:
         url: /showcase/woocommerce-product-template-training/en/
         type: product
   - slug: woocommerce-native-order-statuses
+    media:
+      - type: image
+        src: /media/projects/woocommerce-native-order-statuses/editorial-cover.webp
+        alt: "Illustration: Restoring native WooCommerce order statuses"
+        featured: true
     name: Restoring native WooCommerce order statuses
     year: "01.2024"
     role: Web development and automation
@@ -3200,6 +3849,11 @@ projects:
         url: /showcase/woocommerce-native-order-statuses/en/
         type: product
   - slug: woocommerce-admin-email-items
+    media:
+      - type: image
+        src: /media/projects/woocommerce-admin-email-items/editorial-cover.webp
+        alt: "Illustration: Restoring order items in WooCommerce admin emails"
+        featured: true
     name: Restoring order items in WooCommerce admin emails
     year: "01.2024"
     role: Web development and automation
@@ -3215,6 +3869,11 @@ projects:
         url: /showcase/woocommerce-admin-email-items/en/
         type: product
   - slug: booking-form-email-recovery
+    media:
+      - type: image
+        src: /media/projects/booking-form-email-recovery/editorial-cover.webp
+        alt: "Illustration: Restoring email from website booking forms"
+        featured: true
     name: Restoring email from website booking forms
     year: "01.2024"
     role: Web development and automation
@@ -3232,6 +3891,11 @@ projects:
         url: /showcase/booking-form-email-recovery/en/
         type: product
   - slug: cart-gift-thresholds
+    media:
+      - type: image
+        src: /media/projects/cart-gift-thresholds/editorial-cover.webp
+        alt: "Illustration: WooCommerce: changing gift thresholds in a delivery store cart"
+        featured: true
     name: "WooCommerce: changing gift thresholds in a cart"
     year: "01.2024"
     role: Web development and automation
@@ -3250,6 +3914,11 @@ projects:
         url: /showcase/cart-gift-thresholds/en/
         type: product
   - slug: door-catalog-variation-import
+    media:
+      - type: image
+        src: /media/projects/door-catalog-variation-import/editorial-cover.webp
+        alt: "Illustration: Importing a door catalog with color and size options"
+        featured: true
     name: Importing a door catalog with color and size options
     year: "12.2023"
     role: Web development and automation
@@ -3267,6 +3936,11 @@ projects:
         url: /showcase/door-catalog-variation-import/en/
         type: product
   - slug: tilda-yml-specifications
+    media:
+      - type: image
+        src: /media/projects/tilda-yml-specifications/editorial-cover.webp
+        alt: "Illustration: Refining a Tilda YML product feed for Yandex"
+        featured: true
     name: Refining a Tilda YML product feed for Yandex
     year: "10.2023"
     role: Web development and automation
@@ -3285,6 +3959,11 @@ projects:
         url: /showcase/tilda-yml-specifications/en/
         type: product
   - slug: yookassa-webhook-recovery
+    media:
+      - type: image
+        src: /media/projects/yookassa-webhook-recovery/editorial-cover.webp
+        alt: "Illustration: YooKassa + WooCommerce: restoring payment statuses and emails"
+        featured: true
     name: "YooKassa + WooCommerce: restoring payment status and emails"
     year: "10.2023"
     role: Web development and automation
@@ -3327,6 +4006,11 @@ projects:
         url: /showcase/garland-catalog-import-training/en/
         type: product
   - slug: estate-renovation-astra-site
+    media:
+      - type: image
+        src: /media/projects/estate-renovation-astra-site/pomesste-historical-desktop.webp
+        alt: "Desktop Astra website layout for Pomestye; contact details redacted in public copy"
+        featured: true
     name: Astra website for the Pomestye renovation company
     year: "10.2023"
     role: Web development and automation
@@ -3367,6 +4051,11 @@ projects:
         url: /showcase/car-buyback-site-with-blog/en/
         type: product
   - slug: related-articles-product-tabs
+    media:
+      - type: image
+        src: /media/projects/related-articles-product-tabs/editorial-cover.webp
+        alt: "Illustration: Related articles in WooCommerce product tabs"
+        featured: true
     name: Related articles in WooCommerce product tabs
     year: "12.2023"
     role: Web development and automation
@@ -3383,6 +4072,11 @@ projects:
         url: /showcase/related-articles-product-tabs/en/
         type: product
   - slug: metrica-ecommerce-purchase-goals
+    media:
+      - type: image
+        src: /media/projects/metrica-ecommerce-purchase-goals/editorial-cover.webp
+        alt: "Illustration: Yandex Metrica e-commerce and purchase goals"
+        featured: true
     name: Yandex Metrica e-commerce and purchase goals
     year: "09.2023"
     role: Web development and automation
@@ -3399,6 +4093,11 @@ projects:
         url: /showcase/metrica-ecommerce-purchase-goals/en/
         type: product
   - slug: wordpress-webp-image-workflow
+    media:
+      - type: image
+        src: /media/projects/wordpress-webp-image-workflow/editorial-cover.webp
+        alt: "Illustration: WordPress image optimization and WebP delivery"
+        featured: true
     name: WordPress image optimization and WebP delivery
     year: "09.2023"
     role: Web development and automation
@@ -3417,6 +4116,11 @@ projects:
         url: /showcase/wordpress-webp-image-workflow/en/
         type: product
   - slug: academy-opt-one-page-checkout
+    media:
+      - type: image
+        src: /media/projects/academy-opt-one-page-checkout/editorial-cover.webp
+        alt: "Illustration: One-page course checkout with Tinkoff payment"
+        featured: true
     name: One-page course checkout with Tinkoff payment
     year: "09.2023"
     role: Web development and automation
@@ -3435,6 +4139,11 @@ projects:
         url: /showcase/academy-opt-one-page-checkout/en/
         type: product
   - slug: cdek-pickup-without-rating
+    media:
+      - type: image
+        src: /media/projects/cdek-pickup-without-rating/editorial-cover.webp
+        alt: "Illustration: CDEK pickup point selection without rate calculation"
+        featured: true
     name: CDEK pickup point selection without rate calculation
     year: "08.2023"
     role: Web development and automation
@@ -3453,6 +4162,11 @@ projects:
         url: /showcase/cdek-pickup-without-rating/en/
         type: product
   - slug: woocommerce-taplink-export
+    media:
+      - type: image
+        src: /media/projects/woocommerce-taplink-export/editorial-cover.webp
+        alt: "Illustration: Exporting a WooCommerce catalog for Taplink"
+        featured: true
     name: Exporting a WooCommerce catalog for Taplink
     year: "08.2023"
     role: Web development and automation
@@ -3470,6 +4184,11 @@ projects:
         url: /showcase/woocommerce-taplink-export/en/
         type: product
   - slug: industrial-image-ai-upscale
+    media:
+      - type: image
+        src: /media/projects/industrial-image-ai-upscale/editorial-cover.webp
+        alt: "Illustration: AI-assisted upscaling for bridge railing images"
+        featured: true
     name: AI-assisted upscaling for bridge railing images
     year: "07.2023"
     role: Web development and automation
@@ -3487,6 +4206,11 @@ projects:
         url: /showcase/industrial-image-ai-upscale/en/
         type: product
   - slug: florist-scheduled-yml-feed
+    media:
+      - type: image
+        src: /media/projects/florist-scheduled-yml-feed/editorial-cover.webp
+        alt: "Illustration: Automatically refreshed YML feed for a florist"
+        featured: true
     name: Automatically refreshed YML feed for a florist
     year: "07.2023"
     role: Web development and automation
@@ -3527,6 +4251,11 @@ projects:
         url: /showcase/inegolhome-furniture-store/en/
         type: product
   - slug: gauss-image-link-export
+    media:
+      - type: image
+        src: /media/projects/gauss-image-link-export/editorial-cover.webp
+        alt: "Illustration: Exporting Gauss SKUs and photo links to Excel"
+        featured: true
     name: Exporting Gauss SKUs and photo links to Excel
     year: "06.2023"
     role: Web development and automation
@@ -3545,6 +4274,11 @@ projects:
         url: /showcase/gauss-image-link-export/en/
         type: product
   - slug: coffee-machine-yml-model-tag
+    media:
+      - type: image
+        src: /media/projects/coffee-machine-yml-model-tag/editorial-cover.webp
+        alt: "Illustration: Adding a model element to a coffee machine YML feed"
+        featured: true
     name: Adding a model element to a coffee machine YML feed
     year: "06.2023"
     role: Web development and automation
@@ -3586,6 +4320,11 @@ projects:
         url: /showcase/bite-news-wordpress-launch/en/
         type: product
   - slug: anta-preorder-variant-import
+    media:
+      - type: image
+        src: /media/projects/anta-preorder-variant-import/editorial-cover.webp
+        alt: "Illustration: Importing ANTA preorder variants from three spreadsheets"
+        featured: true
     name: Importing ANTA preorder variants from three spreadsheets
     year: "05.2023"
     role: Web development and automation
@@ -3604,6 +4343,11 @@ projects:
         url: /showcase/anta-preorder-variant-import/en/
         type: product
   - slug: spare-parts-enquiry-catalog
+    media:
+      - type: image
+        src: /media/projects/spare-parts-enquiry-catalog/editorial-cover.webp
+        alt: "Illustration: Spare parts catalog without online checkout"
+        featured: true
     name: Spare parts catalog without online checkout
     year: "05.2023"
     role: Web development and automation
@@ -3622,6 +4366,11 @@ projects:
         url: /showcase/spare-parts-enquiry-catalog/en/
         type: product
   - slug: watchdivision-home-megamenu
+    media:
+      - type: image
+        src: /media/projects/watchdivision-home-megamenu/editorial-cover.webp
+        alt: "Illustration: WatchDivision homepage and mega menu redesign"
+        featured: true
     name: WatchDivision homepage and mega menu redesign
     year: "03.2023"
     role: Web development and automation
@@ -3640,6 +4389,11 @@ projects:
         url: /showcase/watchdivision-home-megamenu/en/
         type: product
   - slug: english-affiliate-storefront
+    media:
+      - type: image
+        src: /media/projects/english-affiliate-storefront/editorial-cover.webp
+        alt: "Illustration: English-language affiliate storefront on WoodMart"
+        featured: true
     name: English-language affiliate storefront on WoodMart
     year: "05.2023"
     role: Web development and automation
@@ -3679,6 +4433,11 @@ projects:
         url: /showcase/industrial-builder-landing/en/
         type: product
   - slug: lingfast-language-site-foundation
+    media:
+      - type: image
+        src: /media/projects/lingfast-language-site-foundation/editorial-cover.webp
+        alt: "Illustration: Lingfast: website foundation for a language project"
+        featured: true
     name: "Lingfast: website foundation for a language project"
     year: "11.2022"
     role: Web development and automation
@@ -3697,6 +4456,11 @@ projects:
         url: /showcase/lingfast-language-site-foundation/en/
         type: product
   - slug: blinds-conditional-enquiry-fields
+    media:
+      - type: image
+        src: /media/projects/blinds-conditional-enquiry-fields/editorial-cover.webp
+        alt: "Illustration: Conditional enquiry fields for a blinds website"
+        featured: true
     name: Conditional enquiry fields for a blinds website
     year: "12.2022"
     role: Web development and automation
@@ -3714,6 +4478,11 @@ projects:
         url: /showcase/blinds-conditional-enquiry-fields/en/
         type: product
   - slug: creatium-to-elementor-header
+    media:
+      - type: image
+        src: /media/projects/creatium-to-elementor-header/editorial-cover.webp
+        alt: "Illustration: Rebuilding a Creatium header in WordPress"
+        featured: true
     name: Rebuilding a Creatium header in WordPress
     year: "12.2022"
     role: Web development and automation
@@ -3731,6 +4500,11 @@ projects:
         url: /showcase/creatium-to-elementor-header/en/
         type: product
   - slug: three-sites-dns-ssl-migration
+    media:
+      - type: image
+        src: /media/projects/three-sites-dns-ssl-migration/editorial-cover.webp
+        alt: "Illustration: Coordinating a three-site migration, DNS and TLS"
+        featured: true
     name: Coordinating a three-site migration, DNS and TLS
     year: "10.2022"
     role: Web development and automation
@@ -3749,6 +4523,11 @@ projects:
         url: /showcase/three-sites-dns-ssl-migration/en/
         type: product
   - slug: per-product-quantity-discounts
+    media:
+      - type: image
+        src: /media/projects/per-product-quantity-discounts/editorial-cover.webp
+        alt: "Illustration: Per-product quantity discounts in WooCommerce"
+        featured: true
     name: Per-product quantity discounts in WooCommerce
     year: "03.2023"
     role: Web development and automation
@@ -3766,6 +4545,11 @@ projects:
         url: /showcase/per-product-quantity-discounts/en/
         type: product
   - slug: generatepress-editorial-blog
+    media:
+      - type: image
+        src: /media/projects/generatepress-editorial-blog/editorial-cover.webp
+        alt: "Illustration: GeneratePress blog: article layout and auto contents"
+        featured: true
     name: "GeneratePress blog: structured articles and table of contents"
     year: "01.2023"
     role: Web development and automation
@@ -3784,6 +4568,11 @@ projects:
         url: /showcase/generatepress-editorial-blog/en/
         type: product
   - slug: saferoute-shipping-migration
+    media:
+      - type: image
+        src: /media/projects/saferoute-shipping-migration/editorial-cover.webp
+        alt: "Illustration: Replacing Shiptor with SafeRoute in WooCommerce"
+        featured: true
     name: Replacing Shiptor with SafeRoute in WooCommerce
     year: "01.2023"
     role: Web development and automation
@@ -3801,6 +4590,11 @@ projects:
         url: /showcase/saferoute-shipping-migration/en/
         type: product
   - slug: titanfox-catalog-hosting-migration
+    media:
+      - type: image
+        src: /media/projects/titanfox-catalog-hosting-migration/editorial-cover.webp
+        alt: "Illustration: Titanfox catalog navigation and hosting migration"
+        featured: true
     name: Titanfox catalog navigation and hosting migration
     year: "03.2023"
     role: Web development and automation
@@ -3819,6 +4613,11 @@ projects:
         url: /showcase/titanfox-catalog-hosting-migration/en/
         type: product
   - slug: grundfos-pump-catalog-import
+    media:
+      - type: image
+        src: /media/projects/grundfos-pump-catalog-import/editorial-cover.webp
+        alt: "Illustration: Configuring a pump catalog import in WooCommerce"
+        featured: true
     name: Configuring a pump catalog import in WooCommerce
     year: "03.2023"
     role: Web development and automation
@@ -3836,6 +4635,11 @@ projects:
         url: /showcase/grundfos-pump-catalog-import/en/
         type: product
   - slug: bobst-catalog-accordion
+    media:
+      - type: image
+        src: /media/projects/bobst-catalog-accordion/editorial-cover.webp
+        alt: "Illustration: BOB-ST catalog tiles and accordion navigation"
+        featured: true
     name: BOB-ST catalog tiles and accordion navigation
     year: "12.2022"
     role: Web development and automation
@@ -3853,6 +4657,11 @@ projects:
         url: /showcase/bobst-catalog-accordion/en/
         type: product
   - slug: engineering-store-media-regeneration
+    media:
+      - type: image
+        src: /media/projects/engineering-store-media-regeneration/editorial-cover.webp
+        alt: "Illustration: Media optimization for an engineering equipment store"
+        featured: true
     name: Media optimization for an engineering equipment store
     year: "11.2022"
     role: Web development and automation
@@ -3871,6 +4680,11 @@ projects:
         url: /showcase/engineering-store-media-regeneration/en/
         type: product
   - slug: marketlace-woodmart-transition
+    media:
+      - type: image
+        src: /media/projects/marketlace-woodmart-transition/editorial-cover.webp
+        alt: "Illustration: Marketlace theme migration from Astra to WoodMart"
+        featured: true
     name: Marketlace theme migration from Astra to WoodMart
     year: "10.2022"
     role: Web development and automation
@@ -3889,6 +4703,11 @@ projects:
         url: /showcase/marketlace-woodmart-transition/en/
         type: product
   - slug: belarus-aggregator-yml-feed
+    media:
+      - type: image
+        src: /media/projects/belarus-aggregator-yml-feed/editorial-cover.webp
+        alt: "Illustration: telek.by: WooCommerce YML feeds for Shop.by and Onliner.by"
+        featured: true
     name: "telek.by: WooCommerce feeds for Shop.by and Onliner.by"
     year: "09.2022"
     role: Web development and automation
@@ -3907,6 +4726,11 @@ projects:
         url: /showcase/belarus-aggregator-yml-feed/en/
         type: product
   - slug: textili-header-import-diagnostics
+    media:
+      - type: image
+        src: /media/projects/textili-header-import-diagnostics/editorial-cover.webp
+        alt: "Illustration: Textili header update and import diagnostics"
+        featured: true
     name: Textili header update and import diagnostics
     year: "12.2022"
     role: Web development and automation
@@ -3924,6 +4748,11 @@ projects:
         url: /showcase/textili-header-import-diagnostics/en/
         type: product
   - slug: zooforsale-sber-launch-stage
+    media:
+      - type: image
+        src: /media/projects/zooforsale-sber-launch-stage/editorial-cover.webp
+        alt: "Illustration: Zooforsale setup and Sber test payments"
+        featured: true
     name: Zooforsale setup and Sber test payments
     year: "12.2022"
     role: Web development and automation
@@ -3941,6 +4770,11 @@ projects:
         url: /showcase/zooforsale-sber-launch-stage/en/
         type: product
   - slug: osama-market-store-launch
+    media:
+      - type: image
+        src: /media/projects/osama-market-store-launch/editorial-cover.webp
+        alt: "Illustration: Osama Market storefront launch and catalog import"
+        featured: true
     name: Osama Market storefront launch and catalog import
     year: "08.2022"
     role: Web development and automation
@@ -3959,6 +4793,11 @@ projects:
         url: /showcase/osama-market-store-launch/en/
         type: product
   - slug: grandkrovlya-import-slugs
+    media:
+      - type: image
+        src: /media/projects/grandkrovlya-import-slugs/editorial-cover.webp
+        alt: "Illustration: Grandkrovlya: restoring imports and product URLs"
+        featured: true
     name: "Grandkrovlya: restoring imports and product URLs"
     year: "08.2022"
     role: Web development and automation
@@ -3975,6 +4814,11 @@ projects:
         url: /showcase/grandkrovlya-import-slugs/en/
         type: product
   - slug: astola-guest-cache-layout
+    media:
+      - type: image
+        src: /media/projects/astola-guest-cache-layout/editorial-cover.webp
+        alt: "Illustration: Astola: repairing the logged-out layout"
+        featured: true
     name: "Astola: repairing the logged-out layout"
     year: "07.2022"
     role: Web development and automation
@@ -3993,6 +4837,11 @@ projects:
         url: /showcase/astola-guest-cache-layout/en/
         type: product
   - slug: dommebeli-instoria-catalog-rebrand
+    media:
+      - type: image
+        src: /media/projects/dommebeli-instoria-catalog-rebrand/editorial-cover.webp
+        alt: "Illustration: Furniture catalog updates and rebranding imagery"
+        featured: true
     name: Furniture catalog updates and rebranding imagery
     year: "07.2022"
     role: Web development and automation
@@ -4011,6 +4860,11 @@ projects:
         url: /showcase/dommebeli-instoria-catalog-rebrand/en/
         type: product
   - slug: pariscoiff-mobile-onpage-seo
+    media:
+      - type: image
+        src: /media/projects/pariscoiff-mobile-onpage-seo/editorial-cover.webp
+        alt: "Illustration: Pariscoiff on-page SEO and mobile refinements"
+        featured: true
     name: Pariscoiff on-page SEO and mobile refinements
     year: "07.2022"
     role: Web development and automation
@@ -4031,6 +4885,11 @@ projects:
         url: /showcase/pariscoiff-mobile-onpage-seo/en/
         type: product
   - slug: automotive-firmware-digital-store
+    media:
+      - type: image
+        src: /media/projects/automotive-firmware-digital-store/editorial-cover.webp
+        alt: "Illustration: Automotive firmware store with YooKassa payments"
+        featured: true
     name: Automotive firmware store with YooKassa payments
     year: "07.2022"
     role: Web development and automation
@@ -4049,6 +4908,11 @@ projects:
         url: /showcase/automotive-firmware-digital-store/en/
         type: product
   - slug: sushi-panda-payment-recovery
+    media:
+      - type: image
+        src: /media/projects/sushi-panda-payment-recovery/editorial-cover.webp
+        alt: "Illustration: Sushi Panda website and payment recovery"
+        featured: true
     name: Sushi Panda website and payment recovery
     year: "05.2022"
     role: Web development and automation
@@ -4066,6 +4930,11 @@ projects:
         url: /showcase/sushi-panda-payment-recovery/en/
         type: product
   - slug: wordpress-editable-profile-directory
+    media:
+      - type: image
+        src: /media/projects/wordpress-editable-profile-directory/editorial-cover.webp
+        alt: "Illustration: Editable WordPress profile directory"
+        featured: true
     name: Editable WordPress profile directory
     year: "05.2022"
     role: Web development and automation
@@ -4105,6 +4974,11 @@ projects:
         url: /showcase/vector-dobra-social-services/en/
         type: product
   - slug: nazim-multilingual-catalog
+    media:
+      - type: image
+        src: /media/projects/nazim-multilingual-catalog/editorial-cover.webp
+        alt: "Illustration: Nazim 1001: a three-language WooCommerce catalog"
+        featured: true
     name: "Nazim 1001: a three-language WooCommerce catalog"
     year: "12.2021"
     role: Web development and automation
@@ -4122,6 +4996,11 @@ projects:
         url: /showcase/nazim-multilingual-catalog/en/
         type: product
   - slug: sugarlips-supplier-csv-import
+    media:
+      - type: image
+        src: /media/projects/sugarlips-supplier-csv-import/editorial-cover.webp
+        alt: "Illustration: Sugarlips supplier catalog import and updates"
+        featured: true
     name: Sugarlips supplier catalog import and updates
     year: "12.2021"
     role: Web development and automation
@@ -4138,6 +5017,11 @@ projects:
         url: /showcase/sugarlips-supplier-csv-import/en/
         type: product
   - slug: salt-switch-order-recovery
+    media:
+      - type: image
+        src: /media/projects/salt-switch-order-recovery/editorial-cover.webp
+        alt: "Illustration: SALT SWITCH order and email recovery"
+        featured: true
     name: SALT SWITCH order and email recovery
     year: "11.2021"
     role: Web development and automation
@@ -4158,6 +5042,11 @@ projects:
         url: /showcase/salt-switch-order-recovery/en/
         type: product
   - slug: salt-switch-editorial-blog
+    media:
+      - type: image
+        src: /media/projects/salt-switch-editorial-blog/editorial-cover.webp
+        alt: "Illustration: SALT SWITCH: English blog and article publishing"
+        featured: true
     name: "SALT SWITCH: English blog and article publishing"
     year: "12.2021"
     role: Web development and automation
@@ -4176,6 +5065,11 @@ projects:
         url: /showcase/salt-switch-editorial-blog/en/
         type: product
   - slug: fireknife-catalog-facets-import
+    media:
+      - type: image
+        src: /media/projects/fireknife-catalog-facets-import/editorial-cover.webp
+        alt: "Illustration: Fireknife knife catalog migration and filter data"
+        featured: true
     name: Fireknife knife catalog migration and filter data
     year: "11.2021"
     role: Web development and automation
@@ -4194,6 +5088,11 @@ projects:
         url: /showcase/fireknife-catalog-facets-import/en/
         type: product
   - slug: randewoo-perfume-data-extract
+    media:
+      - type: image
+        src: /media/projects/randewoo-perfume-data-extract/editorial-cover.webp
+        alt: "Illustration: Randewoo perfume catalog data extraction"
+        featured: true
     name: Randewoo perfume catalog data extraction
     year: "05.2021"
     role: Web development and automation
@@ -4210,6 +5109,11 @@ projects:
         url: /showcase/randewoo-perfume-data-extract/en/
         type: product
   - slug: metakredits-wordpress-domain-recovery
+    media:
+      - type: image
+        src: /media/projects/metakredits-wordpress-domain-recovery/editorial-cover.webp
+        alt: "Illustration: Metakredits WordPress recovery on a new domain"
+        featured: true
     name: Metakredits WordPress recovery on a new domain
     year: "12.2021"
     role: Web development and automation
@@ -4251,6 +5155,11 @@ projects:
         url: /showcase/foodsfact-equipment-catalog/en/
         type: product
   - slug: murmansk-culture-palace-site
+    media:
+      - type: image
+        src: /media/projects/murmansk-culture-palace-site/editorial-cover.webp
+        alt: "Illustration: Murmansk regional palace of culture website"
+        featured: true
     name: Murmansk regional palace of culture website
     year: "03.2020"
     role: Web development and automation
@@ -4269,6 +5178,11 @@ projects:
         url: /showcase/murmansk-culture-palace-site/en/
         type: product
   - slug: vyvoz24-service-site-technical-seo
+    media:
+      - type: image
+        src: /media/projects/vyvoz24-service-site-technical-seo/editorial-cover.webp
+        alt: "Illustration: Vyvoz24: technical SEO for a service website"
+        featured: true
     name: "Vyvoz24: technical SEO for a service website"
     year: "03.2020"
     role: Web development and automation
@@ -4285,6 +5199,11 @@ projects:
         url: /showcase/vyvoz24-service-site-technical-seo/en/
         type: product
   - slug: antique-store-media-regression
+    media:
+      - type: image
+        src: /media/projects/antique-store-media-regression/editorial-cover.webp
+        alt: "Illustration: Media optimization for an antiques store"
+        featured: true
     name: Media optimization for an antiques store
     year: "07.2020"
     role: Web development and automation
@@ -4303,6 +5222,11 @@ projects:
         url: /showcase/antique-store-media-regression/en/
         type: product
   - slug: wordpress-posts-to-woocommerce-catalog
+    media:
+      - type: image
+        src: /media/projects/wordpress-posts-to-woocommerce-catalog/editorial-cover.webp
+        alt: "Illustration: Moving a WordPress post catalog to WooCommerce"
+        featured: true
     name: Moving a WordPress post catalog to WooCommerce
     year: "03.2020"
     role: Web development and automation
@@ -4321,6 +5245,11 @@ projects:
         url: /showcase/wordpress-posts-to-woocommerce-catalog/en/
         type: product
   - slug: cosmetics-catalog-localization-data
+    media:
+      - type: image
+        src: /media/projects/cosmetics-catalog-localization-data/editorial-cover.webp
+        alt: "Illustration: Cosmetics catalog spreadsheet for Italian localization"
+        featured: true
     name: Cosmetics catalog spreadsheet for Italian localization
     year: "02.2020"
     role: Web development and automation
@@ -4361,6 +5290,11 @@ projects:
         url: /showcase/ibike-scooter-rental-website/en/
         type: product
   - slug: video-surveillance-catalog-migration
+    media:
+      - type: image
+        src: /media/projects/video-surveillance-catalog-migration/editorial-cover.webp
+        alt: "Illustration: Migrating a video surveillance equipment catalog"
+        featured: true
     name: Migrating a video surveillance equipment catalog
     year: "11.2018"
     role: Web development and automation
@@ -4379,6 +5313,11 @@ projects:
         url: /showcase/video-surveillance-catalog-migration/en/
         type: product
   - slug: woocommerce-stock-waitlist-localization
+    media:
+      - type: image
+        src: /media/projects/woocommerce-stock-waitlist-localization/editorial-cover.webp
+        alt: "Illustration: WooCommerce waitlist and Russian email localization"
+        featured: true
     name: WooCommerce waitlist and Russian email localization
     year: "02.2020"
     role: Web development and automation
@@ -4396,6 +5335,11 @@ projects:
         url: /showcase/woocommerce-stock-waitlist-localization/en/
         type: product
   - slug: regional-sports-directory-extract
+    media:
+      - type: image
+        src: /media/projects/regional-sports-directory-extract/editorial-cover.webp
+        alt: "Illustration: Extracting a regional sports organization directory"
+        featured: true
     name: Extracting a regional sports organization directory
     year: "11.2018"
     role: Web development and automation
@@ -4413,6 +5357,11 @@ projects:
         url: /showcase/regional-sports-directory-extract/en/
         type: product
   - slug: lab-order-dashboard-css
+    media:
+      - type: image
+        src: /media/projects/lab-order-dashboard-css/editorial-cover.webp
+        alt: "Illustration: Interface styling for a lab order dashboard"
+        featured: true
     name: Interface styling for a lab order dashboard
     year: "12.2019"
     role: Web development and automation
@@ -4430,6 +5379,11 @@ projects:
         url: /showcase/lab-order-dashboard-css/en/
         type: product
   - slug: aravia-postcode-delivery-checkout
+    media:
+      - type: image
+        src: /media/projects/aravia-postcode-delivery-checkout/editorial-cover.webp
+        alt: "Illustration: Postcode delivery and pickup for Aravia"
+        featured: true
     name: Postcode delivery and pickup for Aravia
     year: "04.2021"
     role: Web development and automation
@@ -4447,6 +5401,11 @@ projects:
         url: /showcase/aravia-postcode-delivery-checkout/en/
         type: product
   - slug: dependent-category-filters-repair
+    media:
+      - type: image
+        src: /media/projects/dependent-category-filters-repair/editorial-cover.webp
+        alt: "Illustration: Repairing dependent WooCommerce catalog filters"
+        featured: true
     name: Repairing dependent WooCommerce catalog filters
     year: "04.2021"
     role: Web development and automation
@@ -4465,6 +5424,11 @@ projects:
         url: /showcase/dependent-category-filters-repair/en/
         type: product
   - slug: electronics-catalog-price-list-assets
+    media:
+      - type: image
+        src: /media/projects/electronics-catalog-price-list-assets/editorial-cover.webp
+        alt: "Illustration: Building an electronics catalog from a price list"
+        featured: true
     name: Building an electronics catalog from a price list
     year: "09.2020"
     role: Web development and automation
@@ -4483,6 +5447,11 @@ projects:
         url: /showcase/electronics-catalog-price-list-assets/en/
         type: product
   - slug: kontel-woocommerce-breadcrumbs
+    media:
+      - type: image
+        src: /media/projects/kontel-woocommerce-breadcrumbs/editorial-cover.webp
+        alt: "Illustration: Adding WooCommerce breadcrumbs to site templates"
+        featured: true
     name: Adding WooCommerce breadcrumbs to site templates
     year: "03.2020"
     role: Web development and automation
@@ -4500,6 +5469,11 @@ projects:
         url: /showcase/kontel-woocommerce-breadcrumbs/en/
         type: product
   - slug: b2b-woocommerce-order-request
+    media:
+      - type: image
+        src: /media/projects/b2b-woocommerce-order-request/editorial-cover.webp
+        alt: "Illustration: WooCommerce B2B checkout for order enquiries"
+        featured: true
     name: WooCommerce B2B checkout for order enquiries
     year: "01.2020"
     role: Web development and automation
@@ -4517,6 +5491,11 @@ projects:
         url: /showcase/b2b-woocommerce-order-request/en/
         type: product
   - slug: schmidt-studio-migration-performance
+    media:
+      - type: image
+        src: /media/projects/schmidt-studio-migration-performance/editorial-cover.webp
+        alt: "Illustration: Schmidt Studio: WordPress migration and optimization"
+        featured: true
     name: "Schmidt Studio: WordPress migration and optimization"
     year: "11.2018"
     role: Web development and automation
@@ -4535,6 +5514,11 @@ projects:
         url: /showcase/schmidt-studio-migration-performance/en/
         type: product
   - slug: woocommerce-excerpt-import-repair
+    media:
+      - type: image
+        src: /media/projects/woocommerce-excerpt-import-repair/editorial-cover.webp
+        alt: "Illustration: Restoring short descriptions in a WooCommerce import"
+        featured: true
     name: Restoring short descriptions in a WooCommerce import
     year: "02.2020"
     role: Web development and automation
@@ -4553,6 +5537,11 @@ projects:
         url: /showcase/woocommerce-excerpt-import-repair/en/
         type: product
   - slug: avada-furniture-store-foundation
+    media:
+      - type: image
+        src: /media/projects/avada-furniture-store-foundation/editorial-cover.webp
+        alt: "Illustration: Avada foundation for a furniture store"
+        featured: true
     name: Avada foundation for a furniture store
     year: "02.2020"
     role: Web development and automation
@@ -4569,6 +5558,11 @@ projects:
         url: /showcase/avada-furniture-store-foundation/en/
         type: product
   - slug: woocommerce-draft-products-visibility
+    media:
+      - type: image
+        src: /media/projects/woocommerce-draft-products-visibility/editorial-cover.webp
+        alt: "Illustration: Restoring the WooCommerce gallery shop in Romanovo"
+        featured: true
     name: Restoring the WooCommerce gallery shop in Romanovo
     year: "02.2020"
     role: Web development and automation
@@ -4586,6 +5580,11 @@ projects:
         url: /showcase/woocommerce-draft-products-visibility/en/
         type: product
   - slug: medical-equipment-catalog-layout
+    media:
+      - type: image
+        src: /media/projects/medical-equipment-catalog-layout/editorial-cover.webp
+        alt: "Illustration: Medical equipment catalog layout and dimensions"
+        featured: true
     name: Medical equipment catalog layout and dimensions
     year: "09.2020"
     role: Web development and automation
@@ -4603,6 +5602,11 @@ projects:
         url: /showcase/medical-equipment-catalog-layout/en/
         type: product
   - slug: woocommerce-quick-view-cart-refinement
+    media:
+      - type: image
+        src: /media/projects/woocommerce-quick-view-cart-refinement/editorial-cover.webp
+        alt: "Illustration: WooCommerce product page, quick view and cart refinements"
+        featured: true
     name: WooCommerce product page, quick view and cart refinements
     year: "04.2021"
     role: Web development and automation
@@ -4620,6 +5624,11 @@ projects:
         url: /showcase/woocommerce-quick-view-cart-refinement/en/
         type: product
   - slug: course-price-list-for-business
+    media:
+      - type: image
+        src: /media/projects/course-price-list-for-business/editorial-cover.webp
+        alt: "Illustration: Course pricing updates and a business price list"
+        featured: true
     name: Course pricing updates and a business price list
     year: "02.2020"
     role: Web development and automation
@@ -4637,6 +5646,11 @@ projects:
         url: /showcase/course-price-list-for-business/en/
         type: product
   - slug: ecu-files-table-filter
+    media:
+      - type: image
+        src: /media/projects/ecu-files-table-filter/editorial-cover.webp
+        alt: "Illustration: ECU file catalog with a horizontal filter"
+        featured: true
     name: ECU file catalog with a horizontal filter
     year: "06.2020"
     role: Web development and automation
@@ -4654,6 +5668,11 @@ projects:
         url: /showcase/ecu-files-table-filter/en/
         type: product
   - slug: confectionery-woocommerce-foundation
+    media:
+      - type: image
+        src: /media/projects/confectionery-woocommerce-foundation/editorial-cover.webp
+        alt: "Illustration: Setting up a confectionery store on WoodMart"
+        featured: true
     name: Setting up a confectionery store on WoodMart
     year: "04.2021"
     role: Web development and automation
@@ -4672,6 +5691,11 @@ projects:
         url: /showcase/confectionery-woocommerce-foundation/en/
         type: product
   - slug: furniture-home-city-selection
+    media:
+      - type: image
+        src: /media/projects/furniture-home-city-selection/editorial-cover.webp
+        alt: "Illustration: Furniture storefront homepage and city selection"
+        featured: true
     name: Furniture storefront homepage and city selection
     year: "05.2021"
     role: Web development and automation
@@ -4690,6 +5714,11 @@ projects:
         url: /showcase/furniture-home-city-selection/en/
         type: product
   - slug: furniture-product-options-and-media
+    media:
+      - type: image
+        src: /media/projects/furniture-product-options-and-media/editorial-cover.webp
+        alt: "Illustration: Furniture product pages: options, photos and enquiries"
+        featured: true
     name: "Furniture product pages: options, photos and enquiries"
     year: "08.2021"
     role: Web development and automation
@@ -4708,6 +5737,11 @@ projects:
         url: /showcase/furniture-product-options-and-media/en/
         type: product
   - slug: skyruss-news-site-foundation
+    media:
+      - type: image
+        src: /media/projects/skyruss-news-site-foundation/editorial-cover.webp
+        alt: "Illustration: Skyruss: moving a news site from Bitrix24 to WordPress"
+        featured: true
     name: "Skyruss: moving from Bitrix24 to WordPress"
     year: "12.2022"
     role: Web development and automation
@@ -4725,6 +5759,11 @@ projects:
         url: /showcase/skyruss-news-site-foundation/en/
         type: product
   - slug: volvoparts-woodmart-demo
+    media:
+      - type: image
+        src: /media/projects/volvoparts-woodmart-demo/editorial-cover.webp
+        alt: "Illustration: Volvoparts starter storefront on WoodMart"
+        featured: true
     name: Volvoparts starter storefront on WoodMart
     year: "07.2022"
     role: Web development and automation
@@ -4743,6 +5782,11 @@ projects:
         url: /showcase/volvoparts-woodmart-demo/en/
         type: product
   - slug: wordpress-menu-editor-recovery
+    media:
+      - type: image
+        src: /media/projects/wordpress-menu-editor-recovery/editorial-cover.webp
+        alt: "Illustration: Restoring the WordPress menu editor"
+        featured: true
     name: Restoring the WordPress menu editor
     year: "05.2022"
     role: Web development and automation
@@ -4760,6 +5804,11 @@ projects:
         url: /showcase/wordpress-menu-editor-recovery/en/
         type: product
   - slug: langformula-digital-cart-flow
+    media:
+      - type: image
+        src: /media/projects/langformula-digital-cart-flow/editorial-cover.webp
+        alt: "Illustration: Langformula digital product cart flow"
+        featured: true
     name: Langformula digital product cart flow
     year: "08.2022"
     role: Web development and automation
@@ -4779,6 +5828,11 @@ projects:
         url: /showcase/langformula-digital-cart-flow/en/
         type: product
   - slug: evrosumka-checkout-footer
+    media:
+      - type: image
+        src: /media/projects/evrosumka-checkout-footer/editorial-cover.webp
+        alt: "Illustration: Simplifying checkout for the Evrosumka store"
+        featured: true
     name: Simplifying checkout for the Evrosumka store
     year: "10.2022"
     role: Web development and automation
@@ -4798,6 +5852,11 @@ projects:
         url: /showcase/evrosumka-checkout-footer/en/
         type: product
   - slug: medcors-joomla-transition-design
+    media:
+      - type: image
+        src: /media/projects/medcors-joomla-transition-design/editorial-cover.webp
+        alt: "Illustration: Medcors website design ahead of a CMS migration"
+        featured: true
     name: Medcors website design ahead of a CMS migration
     year: "12.2022"
     role: Web development and automation
@@ -4816,6 +5875,11 @@ projects:
         url: /showcase/medcors-joomla-transition-design/en/
         type: product
   - slug: goa-tours-stripe-setup
+    media:
+      - type: image
+        src: /media/projects/goa-tours-stripe-setup/editorial-cover.webp
+        alt: "Illustration: Stripe setup for the Goa Tours storefront"
+        featured: true
     name: Stripe setup for the Goa Tours storefront
     year: "12.2021"
     role: Web development and automation
@@ -4833,6 +5897,11 @@ projects:
         url: /showcase/goa-tours-stripe-setup/en/
         type: product
   - slug: woocommerce-alongside-digiseller
+    media:
+      - type: image
+        src: /media/projects/woocommerce-alongside-digiseller/editorial-cover.webp
+        alt: "Illustration: Setting up WooCommerce alongside Digiseller"
+        featured: true
     name: Setting up WooCommerce alongside Digiseller
     year: "11.2018"
     role: Web development and automation
@@ -4851,6 +5920,11 @@ projects:
         url: /showcase/woocommerce-alongside-digiseller/en/
         type: product
   - slug: pelicula-staging-demo-handoff
+    media:
+      - type: image
+        src: /media/projects/pelicula-staging-demo-handoff/editorial-cover.webp
+        alt: "Illustration: Pelicula staging setup and website archive handoff"
+        featured: true
     name: Pelicula staging setup and website archive handoff
     year: "12.2021"
     role: Web development and automation
@@ -4868,6 +5942,11 @@ projects:
         url: /showcase/pelicula-staging-demo-handoff/en/
         type: product
   - slug: woocommerce-invoice-approval
+    media:
+      - type: image
+        src: /media/projects/woocommerce-invoice-approval/editorial-cover.webp
+        alt: "Illustration: Automatic WooCommerce invoices and order approval"
+        featured: true
     name: Automatic WooCommerce invoices and order approval
     year: "11.2023"
     role: Web development and automation
@@ -4886,6 +5965,11 @@ projects:
         url: /showcase/woocommerce-invoice-approval/en/
         type: product
   - slug: cdek-express-checkout-notifications
+    media:
+      - type: image
+        src: /media/projects/cdek-express-checkout-notifications/editorial-cover.webp
+        alt: "Illustration: CDEK express shipping and checkout notifications"
+        featured: true
     name: CDEK express shipping and checkout notifications
     year: "06.2023"
     role: Web development and automation
@@ -4904,6 +5988,11 @@ projects:
         url: /showcase/cdek-express-checkout-notifications/en/
         type: product
   - slug: keytering-domain-cutover
+    media:
+      - type: image
+        src: /media/projects/keytering-domain-cutover/editorial-cover.webp
+        alt: "Illustration: Keytering domain move and homepage update"
+        featured: true
     name: Keytering domain move and homepage update
     year: "05.2022"
     role: Web development and automation
@@ -4922,6 +6011,11 @@ projects:
         url: /showcase/keytering-domain-cutover/en/
         type: product
   - slug: outlook-interactive-signature-redesign
+    media:
+      - type: image
+        src: /media/projects/outlook-interactive-signature-redesign/editorial-cover.webp
+        alt: "Illustration: Interactive Outlook HTML signature replacing a static business card"
+        featured: true
     name: "Outlook HTML signature: a two-stage design project"
     year: 08–09.2023
     role: Web development and automation
@@ -4940,6 +6034,11 @@ projects:
         url: /showcase/outlook-interactive-signature-redesign/en/
         type: product
   - slug: digital-database-stores-checkout
+    media:
+      - type: image
+        src: /media/projects/digital-database-stores-checkout/editorial-cover.webp
+        alt: "Illustration: Digital database storefront and payment setup"
+        featured: true
     name: Digital database storefront and payment setup
     year: "09.2023"
     role: Web development and automation
@@ -4958,6 +6057,11 @@ projects:
         url: /showcase/digital-database-stores-checkout/en/
         type: product
   - slug: woocommerce-document-pack-product-page
+    media:
+      - type: image
+        src: /media/projects/woocommerce-document-pack-product-page/editorial-cover.webp
+        alt: "Illustration: WooCommerce product page for a document bundle"
+        featured: true
     name: WooCommerce product page for a document bundle
     year: "09.2023"
     role: Web development and automation
@@ -4975,6 +6079,11 @@ projects:
         url: /showcase/woocommerce-document-pack-product-page/en/
         type: product
   - slug: delovye-linii-classic-cart
+    media:
+      - type: image
+        src: /media/projects/delovye-linii-classic-cart/editorial-cover.webp
+        alt: "Illustration: Delovye Linii shipping and WooCommerce cart diagnosis"
+        featured: true
     name: Delovye Linii shipping and WooCommerce cart diagnosis
     year: "08.2022"
     role: Web development and automation
@@ -4993,6 +6102,11 @@ projects:
         url: /showcase/delovye-linii-classic-cart/en/
         type: product
   - slug: wordpress-guest-comments-recovery
+    media:
+      - type: image
+        src: /media/projects/wordpress-guest-comments-recovery/editorial-cover.webp
+        alt: "Illustration: Restoring WordPress comments for logged-out visitors"
+        featured: true
     name: Restoring WordPress comments for logged-out visitors
     year: "01.2024"
     role: Web development and automation
@@ -5011,6 +6125,11 @@ projects:
         url: /showcase/wordpress-guest-comments-recovery/en/
         type: product
   - slug: presnya-tea-captcha-cdek
+    media:
+      - type: image
+        src: /media/projects/presnya-tea-captcha-cdek/editorial-cover.webp
+        alt: "Illustration: Presnya Tea: CAPTCHA and delivery setup"
+        featured: true
     name: "Presnya Tea: CAPTCHA and delivery setup"
     year: "05.2022"
     role: Web development and automation
@@ -5028,6 +6147,11 @@ projects:
         url: /showcase/presnya-tea-captcha-cdek/en/
         type: product
   - slug: airmania-selective-product-feed
+    media:
+      - type: image
+        src: /media/projects/airmania-selective-product-feed/editorial-cover.webp
+        alt: "Illustration: Airmania selective product feed and model field"
+        featured: true
     name: Airmania selective product feed and model field
     year: "08.2022"
     role: Web development and automation
@@ -5045,6 +6169,11 @@ projects:
         url: /showcase/airmania-selective-product-feed/en/
         type: product
   - slug: sugarlips-boxberry-city-mapping
+    media:
+      - type: image
+        src: /media/projects/sugarlips-boxberry-city-mapping/editorial-cover.webp
+        alt: "Illustration: Sugarlips: restoring Boxberry at checkout"
+        featured: true
     name: "Sugarlips: restoring Boxberry at checkout"
     year: "11.2021"
     role: Web development and automation
@@ -5063,6 +6192,11 @@ projects:
         url: /showcase/sugarlips-boxberry-city-mapping/en/
         type: product
   - slug: sugarlips-category-navigation
+    media:
+      - type: image
+        src: /media/projects/sugarlips-category-navigation/editorial-cover.webp
+        alt: "Illustration: Sugarlips navigation using real product categories"
+        featured: true
     name: Sugarlips navigation using real product categories
     year: "12.2021"
     role: Web development and automation
@@ -5080,6 +6214,11 @@ projects:
         url: /showcase/sugarlips-category-navigation/en/
         type: product
   - slug: bgtgroup-pl-multilingual-redirects
+    media:
+      - type: image
+        src: /media/projects/bgtgroup-pl-multilingual-redirects/editorial-cover.webp
+        alt: "Illustration: Redirects and broken links on a three-language site"
+        featured: true
     name: Redirects and broken links on a three-language site
     year: "01.2024"
     role: Web development and automation
@@ -5098,6 +6237,11 @@ projects:
         url: /showcase/bgtgroup-pl-multilingual-redirects/en/
         type: product
   - slug: eclect-furniture-attribute-cleanup
+    media:
+      - type: image
+        src: /media/projects/eclect-furniture-attribute-cleanup/editorial-cover.webp
+        alt: "Illustration: Eclect furniture import and attribute cleanup"
+        featured: true
     name: Eclect furniture import and attribute cleanup
     year: "02.2019"
     role: Web development and automation
@@ -5115,6 +6259,11 @@ projects:
         url: /showcase/eclect-furniture-attribute-cleanup/en/
         type: product
   - slug: troubleshooter-wordpress-business-card
+    media:
+      - type: image
+        src: /media/projects/troubleshooter-wordpress-business-card/editorial-cover.webp
+        alt: "Illustration: Troubleshooter business website on WordPress"
+        featured: true
     name: Troubleshooter business website on WordPress
     year: "04.2023"
     role: Web development and automation
@@ -5133,6 +6282,11 @@ projects:
         url: /showcase/troubleshooter-wordpress-business-card/en/
         type: product
   - slug: woocommerce-cart-cdek-pickup-recovery
+    media:
+      - type: image
+        src: /media/projects/woocommerce-cart-cdek-pickup-recovery/editorial-cover.webp
+        alt: "Illustration: WooCommerce cart recovery and CDEK pickup setup"
+        featured: true
     name: WooCommerce cart recovery and CDEK pickup setup
     year: "12.2022"
     role: Web development and automation
@@ -5151,6 +6305,11 @@ projects:
         url: /showcase/woocommerce-cart-cdek-pickup-recovery/en/
         type: product
   - slug: woocommerce-pdf-invoice-branding
+    media:
+      - type: image
+        src: /media/projects/woocommerce-pdf-invoice-branding/editorial-cover.webp
+        alt: "Illustration: Refining a WooCommerce PDF invoice for B2B"
+        featured: true
     name: Refining a WooCommerce PDF invoice for B2B
     year: "05.2023"
     role: Web development and automation
@@ -5169,6 +6328,11 @@ projects:
         url: /showcase/woocommerce-pdf-invoice-branding/en/
         type: product
   - slug: rpm9000-site-content-ssl-check
+    media:
+      - type: image
+        src: /media/projects/rpm9000-site-content-ssl-check/editorial-cover.webp
+        alt: "Illustration: 9000 RPM website updates and TLS verification"
+        featured: true
     name: 9000 RPM website updates and TLS verification
     year: "11.2022"
     role: Web development and automation
@@ -5187,6 +6351,11 @@ projects:
         url: /showcase/rpm9000-site-content-ssl-check/en/
         type: product
   - slug: fabric-catalog-webp-compression
+    media:
+      - type: image
+        src: /media/projects/fabric-catalog-webp-compression/editorial-cover.webp
+        alt: "Illustration: WebP image preparation for fabric and leather catalogs"
+        featured: true
     name: WebP image preparation for fabric and leather catalogs
     year: "01.2023"
     role: Web development and automation
@@ -5205,6 +6374,11 @@ projects:
         url: /showcase/fabric-catalog-webp-compression/en/
         type: product
   - slug: woocommerce-mobile-grid-regression
+    media:
+      - type: image
+        src: /media/projects/woocommerce-mobile-grid-regression/editorial-cover.webp
+        alt: "Illustration: Repairing a WooCommerce mobile catalog grid"
+        featured: true
     name: Repairing a WooCommerce mobile catalog grid
     year: "01.2023"
     role: Web development and automation
@@ -5223,6 +6397,11 @@ projects:
         url: /showcase/woocommerce-mobile-grid-regression/en/
         type: product
   - slug: farkop-service-catalog-facets
+    media:
+      - type: image
+        src: /media/projects/farkop-service-catalog-facets/editorial-cover.webp
+        alt: "Illustration: Farkop Service catalog and vehicle-brand filter"
+        featured: true
     name: Farkop Service catalog and vehicle-brand filter
     year: "02.2023"
     role: Web development and automation
@@ -5240,6 +6419,11 @@ projects:
         url: /showcase/farkop-service-catalog-facets/en/
         type: product
   - slug: aravia-mobile-catalog-bulk-editor
+    media:
+      - type: image
+        src: /media/projects/aravia-mobile-catalog-bulk-editor/editorial-cover.webp
+        alt: "Illustration: Aravia mobile catalog and bulk product editing"
+        featured: true
     name: Aravia mobile catalog and bulk product editing
     year: "05.2021"
     role: Web development and automation
@@ -5258,6 +6442,11 @@ projects:
         url: /showcase/aravia-mobile-catalog-bulk-editor/en/
         type: product
   - slug: yookassa-merchant-checkout-handoff
+    media:
+      - type: image
+        src: /media/projects/yookassa-merchant-checkout-handoff/editorial-cover.webp
+        alt: "Illustration: YooKassa + WooCommerce: gateway setup and checkout test"
+        featured: true
     name: "YooKassa + WooCommerce: gateway setup and checkout test"
     year: "06.2023"
     role: Web development and automation
@@ -5277,6 +6466,11 @@ projects:
         url: /showcase/yookassa-merchant-checkout-handoff/en/
         type: product
   - slug: goa-tours-interface-copy
+    media:
+      - type: image
+        src: /media/projects/goa-tours-interface-copy/editorial-cover.webp
+        alt: "Illustration: Goa Tours search and empty cart copy"
+        featured: true
     name: Goa Tours search and empty cart copy
     year: "07.2022"
     role: Web development and automation
@@ -5296,6 +6490,11 @@ projects:
         url: /showcase/goa-tours-interface-copy/en/
         type: product
   - slug: salt-switch-cross-border-checkout
+    media:
+      - type: image
+        src: /media/projects/salt-switch-cross-border-checkout/editorial-cover.webp
+        alt: "Illustration: SALT SWITCH shipping and invoices across two stores"
+        featured: true
     name: SALT SWITCH shipping and invoices across two stores
     year: "11.2021"
     role: Web development and automation
@@ -5314,6 +6513,11 @@ projects:
         url: /showcase/salt-switch-cross-border-checkout/en/
         type: product
   - slug: blaskos-yandex-market-category-feed
+    media:
+      - type: image
+        src: /media/projects/blaskos-yandex-market-category-feed/editorial-cover.webp
+        alt: "Illustration: Exporting selected categories to Yandex Market"
+        featured: true
     name: Exporting selected categories to Yandex Market
     year: "11.2018"
     role: Web development and automation
@@ -5331,6 +6535,11 @@ projects:
         url: /showcase/blaskos-yandex-market-category-feed/en/
         type: product
   - slug: woocommerce-variant-selector-placement
+    media:
+      - type: image
+        src: /media/projects/woocommerce-variant-selector-placement/editorial-cover.webp
+        alt: "Illustration: Placing the WooCommerce variant selector below the price"
+        featured: true
     name: Placing the WooCommerce variant selector below the price
     year: "04.2023"
     role: Web development and automation
@@ -5349,6 +6558,11 @@ projects:
         url: /showcase/woocommerce-variant-selector-placement/en/
         type: product
   - slug: lossless-product-media-batch
+    media:
+      - type: image
+        src: /media/projects/lossless-product-media-batch/editorial-cover.webp
+        alt: "Illustration: Lossless batch optimization of catalog images"
+        featured: true
     name: Lossless batch optimization of catalog images
     year: "11.2022"
     role: Web development and automation
@@ -5367,6 +6581,11 @@ projects:
         url: /showcase/lossless-product-media-batch/en/
         type: product
   - slug: shulpinchik-checkout-styles
+    media:
+      - type: image
+        src: /media/projects/shulpinchik-checkout-styles/editorial-cover.webp
+        alt: "Illustration: Styling WooCommerce cart and checkout controls"
+        featured: true
     name: Styling WooCommerce cart and checkout controls
     year: "01.2024"
     role: Web development and automation
@@ -5385,6 +6604,11 @@ projects:
         url: /showcase/shulpinchik-checkout-styles/en/
         type: product
   - slug: woocommerce-compact-cart-cross-sells
+    media:
+      - type: image
+        src: /media/projects/woocommerce-compact-cart-cross-sells/editorial-cover.webp
+        alt: "Illustration: Compact WooCommerce cart and related product layouts"
+        featured: true
     name: Compact WooCommerce cart and related product layouts
     year: "05.2022"
     role: Web development and automation
@@ -5403,6 +6627,11 @@ projects:
         url: /showcase/woocommerce-compact-cart-cross-sells/en/
         type: product
   - slug: le-fontan-multivendor-foundation
+    media:
+      - type: image
+        src: /media/projects/le-fontan-multivendor-foundation/editorial-cover.webp
+        alt: "Illustration: Le Fontan multivendor store foundation"
+        featured: true
     name: Le Fontan multivendor store foundation
     year: "12.2022"
     role: Web development and automation
@@ -5421,6 +6650,11 @@ projects:
         url: /showcase/le-fontan-multivendor-foundation/en/
         type: product
   - slug: woocommerce-delivery-hidden-fields-conflict
+    media:
+      - type: image
+        src: /media/projects/woocommerce-delivery-hidden-fields-conflict/editorial-cover.webp
+        alt: "Illustration: Diagnosing missing delivery options in WooCommerce"
+        featured: true
     name: Diagnosing missing delivery options in WooCommerce
     year: "03.2023"
     role: Web development and automation
@@ -5439,6 +6673,11 @@ projects:
         url: /showcase/woocommerce-delivery-hidden-fields-conflict/en/
         type: product
   - slug: woocommerce-checkout-in-stock-recommendations
+    media:
+      - type: image
+        src: /media/projects/woocommerce-checkout-in-stock-recommendations/editorial-cover.webp
+        alt: "Illustration: Simpler checkout and in-stock product recommendations"
+        featured: true
     name: Simpler checkout and in-stock product recommendations
     year: "05.2022"
     role: Web development and automation
@@ -5481,6 +6720,11 @@ projects:
         url: /showcase/kabanchik-restaurant-website/en/
         type: product
   - slug: kabanchik-menu-data
+    media:
+      - type: image
+        src: /media/projects/kabanchik-menu-data/editorial-cover.webp
+        alt: "Illustration: Kabanchik: 212 menu items extracted from DOCX and TXT"
+        featured: true
     name: "Kabanchik: 212 menu items extracted from DOCX and TXT"
     year: "06.2026"
     role: Web development and automation
@@ -5551,6 +6795,11 @@ projects:
         alt: DiskPrices storefront homepage
         featured: true
   - slug: ramprices-memory-offer-normalization
+    media:
+      - type: image
+        src: /media/projects/ramprices-memory-offer-normalization/editorial-cover.webp
+        alt: "Illustration: RamPrices: memory catalog and offer matching"
+        featured: true
     name: "RamPrices: memory catalog and offer matching"
     year: "2026"
     role: Web development and automation
@@ -5571,6 +6820,11 @@ projects:
         url: /showcase/ramprices-memory-offer-normalization/en/
         type: product
   - slug: klimat-profi-server-storage
+    media:
+      - type: image
+        src: /media/projects/klimat-profi-server-storage/editorial-cover.webp
+        alt: "Illustration: Klimat Profi: recovering server storage capacity"
+        featured: true
     name: "Klimat Profi: recovering server storage capacity"
     year: "11.2026"
     role: Web development and automation
@@ -5590,6 +6844,11 @@ projects:
         url: /showcase/klimat-profi-server-storage/en/
         type: product
   - slug: klimat-profi-backup-automation
+    media:
+      - type: image
+        src: /media/projects/klimat-profi-backup-automation/editorial-cover.webp
+        alt: "Illustration: Klimat Profi: automated website and database backups"
+        featured: true
     name: "Klimat Profi: automated website and database backups"
     year: "11.2026"
     role: Web development and automation
@@ -5609,6 +6868,11 @@ projects:
         url: /showcase/klimat-profi-backup-automation/en/
         type: product
   - slug: codex-marketing-skills-workflow
+    media:
+      - type: image
+        src: /media/projects/codex-marketing-skills-workflow/editorial-cover.webp
+        alt: "Illustration: Local Codex skills for marketing workflows"
+        featured: true
     name: Local Codex skills for marketing workflows
     year: "10.2026"
     role: Web development and automation
@@ -5780,6 +7044,11 @@ projects:
         url: /showcase/wellland-editorial-ai-production/en/
         type: product
   - slug: wellland-native-catalog-pagination
+    media:
+      - type: image
+        src: /media/projects/wellland-native-catalog-pagination/pagination-control.webp
+        alt: "Native WooCommerce pagination on mobile Wellland"
+        featured: true
     name: "Wellland: mobile pagination for a WooCommerce catalog"
     year: "10.2026"
     role: Web development and automation
@@ -5800,6 +7069,11 @@ projects:
         url: /showcase/wellland-native-catalog-pagination/en/
         type: product
   - slug: megawatt-service-template-migration
+    media:
+      - type: image
+        src: /media/projects/megawatt-service-template-migration/editorial-cover.webp
+        alt: "Illustration: Megawatt: migrating 136 commercial WordPress pages"
+        featured: true
     name: "Megawatt: moving 136 service entries to a new template"
     year: "10.2026"
     role: Web development and automation
@@ -5819,6 +7093,11 @@ projects:
         url: /showcase/megawatt-service-template-migration/en/
         type: product
   - slug: promkraska-regional-multisite-audit
+    media:
+      - type: image
+        src: /media/projects/promkraska-regional-multisite-audit/editorial-cover.webp
+        alt: "Illustration: Promkraska: SEO audit of four regional subdomains"
+        featured: true
     name: "Promkraska: SEO audit of four regional subdomains"
     year: "08.2026"
     role: Web development and automation
@@ -5864,6 +7143,11 @@ projects:
         url: /showcase/arenda-pm-catalog-indexability/en/
         type: product
   - slug: arenda-pm-legacy-js-cleanup
+    media:
+      - type: image
+        src: /media/projects/arenda-pm-legacy-js-cleanup/editorial-cover.webp
+        alt: "Illustration: Arenda-PM: fixing JavaScript without disrupting analytics"
+        featured: true
     name: "Arenda-PM: fixing JavaScript without disrupting analytics"
     year: "10.2026"
     role: Web development and automation
@@ -5883,6 +7167,11 @@ projects:
         url: /showcase/arenda-pm-legacy-js-cleanup/en/
         type: product
   - slug: psy343-gutenberg-site-redesign
+    media:
+      - type: image
+        src: /media/projects/psy343-gutenberg-site-redesign/editorial-cover.webp
+        alt: "Illustration: Redesigning a psychologist’s website with Gutenberg"
+        featured: true
     name: Redesigning a psychologist’s website with Gutenberg
     year: "09.2026"
     role: Web development and automation
@@ -5904,6 +7193,11 @@ projects:
         url: /showcase/psy343-gutenberg-site-redesign/en/
         type: product
   - slug: psy343-seo-redirect-mapping
+    media:
+      - type: image
+        src: /media/projects/psy343-seo-redirect-mapping/editorial-cover.webp
+        alt: "Illustration: Redirect mapping for a psychologist’s site redesign"
+        featured: true
     name: Redirect mapping for a psychologist’s site redesign
     year: "09.2026"
     role: Web development and automation
@@ -5923,6 +7217,11 @@ projects:
         url: /showcase/psy343-seo-redirect-mapping/en/
         type: product
   - slug: tara-bergman-gallery-batches
+    media:
+      - type: image
+        src: /media/projects/tara-bergman-gallery-batches/editorial-cover.webp
+        alt: "Illustration: Tara Bergman: faster photo galleries with batch loading"
+        featured: true
     name: "Tara Bergman: faster photo galleries with batch loading"
     year: "07.2026"
     role: Web development and automation
@@ -5943,6 +7242,11 @@ projects:
         url: /showcase/tara-bergman-gallery-batches/en/
         type: product
   - slug: tara-bergman-hreflang-page-mapping
+    media:
+      - type: image
+        src: /media/projects/tara-bergman-hreflang-page-mapping/editorial-cover.webp
+        alt: "Illustration: Tara Bergman: fixing hreflang on localized pages"
+        featured: true
     name: "Tara Bergman: fixing hreflang on localized pages"
     year: "07.2026"
     role: Web development and automation
@@ -5988,6 +7292,11 @@ projects:
         url: /showcase/nomad-spain-landing-figma/en/
         type: product
   - slug: nomad-english-megamenu-localization
+    media:
+      - type: image
+        src: /media/projects/nomad-english-megamenu-localization/archive-menu.webp
+        alt: "English Digital Nomad megamenu with five columns"
+        featured: true
     name: "Digital Nomad: fixing the English megamenu layout"
     year: "10.2026"
     role: Web development and automation
@@ -6007,6 +7316,11 @@ projects:
         url: /showcase/nomad-english-megamenu-localization/en/
         type: product
   - slug: medimarket-image-fallback-recovery
+    media:
+      - type: image
+        src: /media/projects/medimarket-image-fallback-recovery/editorial-cover.webp
+        alt: "Illustration: MediMarket24: restoring 120 catalog images"
+        featured: true
     name: "MediMarket24: restoring 120 catalog images"
     year: "10.2026"
     role: Web development and automation
@@ -6028,6 +7342,11 @@ projects:
         url: /showcase/medimarket-image-fallback-recovery/en/
         type: product
   - slug: medimarket-affiliate-click-attribution
+    media:
+      - type: image
+        src: /media/projects/medimarket-affiliate-click-attribution/editorial-cover.webp
+        alt: "Illustration: MediMarket24: affiliate click attribution"
+        featured: true
     name: "MediMarket24: affiliate click attribution"
     year: "10.2026"
     role: Web development and automation
@@ -6049,6 +7368,11 @@ projects:
         url: /showcase/medimarket-affiliate-click-attribution/en/
         type: product
   - slug: affiliate-feed-readiness-audit
+    media:
+      - type: image
+        src: /media/projects/affiliate-feed-readiness-audit/editorial-cover.webp
+        alt: "Illustration: Feed readiness audit across three affiliate networks"
+        featured: true
     name: Feed readiness audit across three affiliate networks
     year: "09.2026"
     role: Web development and automation
@@ -6069,6 +7393,11 @@ projects:
         url: /showcase/affiliate-feed-readiness-audit/en/
         type: product
   - slug: medimarket-ci-recrawl-resilience
+    media:
+      - type: image
+        src: /media/projects/medimarket-ci-recrawl-resilience/editorial-cover.webp
+        alt: "Illustration: MediMarket24: keeping releases running through API outages"
+        featured: true
     name: "MediMarket24: keeping releases running through API outages"
     year: "10.2026"
     role: Web development and automation
@@ -6090,6 +7419,11 @@ projects:
         url: /showcase/medimarket-ci-recrawl-resilience/en/
         type: product
   - slug: medimarket-source-content-validation
+    media:
+      - type: image
+        src: /media/projects/medimarket-source-content-validation/editorial-cover.webp
+        alt: "Illustration: MediMarket24: restoring source data for 140 listings"
+        featured: true
     name: "MediMarket24: restoring source data for 140 listings"
     year: "10.2026"
     role: Web development and automation
@@ -6133,6 +7467,11 @@ projects:
         url: /showcase/solomon-responsive-conversion-audit/en/
         type: product
   - slug: admitad-order-click-reconciliation
+    media:
+      - type: image
+        src: /media/projects/admitad-order-click-reconciliation/editorial-cover.webp
+        alt: "Illustration: Matching affiliate orders to their originating clicks"
+        featured: true
     name: Matching affiliate orders to their originating clicks
     year: "09.2026"
     role: Web development and automation
@@ -6154,6 +7493,11 @@ projects:
         url: /showcase/admitad-order-click-reconciliation/en/
         type: product
   - slug: trends-search-demand-history
+    media:
+      - type: image
+        src: /media/projects/trends-search-demand-history/editorial-cover.webp
+        alt: "Illustration: Search demand dashboard with Google Trends history"
+        featured: true
     name: Search demand dashboard with Google Trends history
     year: "09.2026"
     role: Web development and automation
@@ -6174,6 +7518,11 @@ projects:
         url: /showcase/trends-search-demand-history/en/
         type: product
   - slug: svl-avto-woocommerce-catalog
+    media:
+      - type: image
+        src: /media/projects/svl-avto-woocommerce-catalog/editorial-cover.webp
+        alt: "Illustration: SVL-AVTO: moving an equipment store from Joomla to WooCommerce"
+        featured: true
     name: "SVL-AVTO: moving an equipment store from Joomla to WooCommerce"
     year: 07–08.2025
     role: Web development and automation
@@ -6336,6 +7685,11 @@ projects:
         url: /showcase/potoc-heater-selection-prototype/en/
         type: product
   - slug: sport-affiliate-broken-link-audit
+    media:
+      - type: image
+        src: /media/projects/sport-affiliate-broken-link-audit/editorial-cover.webp
+        alt: "Illustration: Sport-man: broken affiliate link investigation"
+        featured: true
     name: "Sport-man: broken affiliate link investigation"
     description: Two discontinued campaigns still appeared in Admitad. Audited
       WooCommerce records, import settings and 324 files without changing the
@@ -6350,7 +7704,6 @@ projects:
     order: 342
     featured: false
     theme: cyan
-    media: []
     links:
       - label: Read case study
         url: /showcase/sport-affiliate-broken-link-audit/en/
@@ -6379,6 +7732,11 @@ projects:
         url: /showcase/paloma-roja-ticket-embed/en/
         type: product
   - slug: professional-chemistry-xlsx
+    media:
+      - type: image
+        src: /media/projects/professional-chemistry-xlsx/editorial-cover.webp
+        alt: "Illustration: Professional cleaning products: catalog extraction and cleanup"
+        featured: true
     name: "Professional cleaning products: catalog extraction and cleanup"
     description: Identified 253 preliminary product records among more than 900
       URLs, reviewed duplicates and checked the price list, then delivered a
@@ -6392,7 +7750,6 @@ projects:
     order: 344
     featured: false
     theme: cyan
-    media: []
     links:
       - label: Read case study
         url: /showcase/professional-chemistry-xlsx/en/
@@ -6421,6 +7778,11 @@ projects:
         url: /showcase/paseka-rodina-wordpress/en/
         type: product
   - slug: fish-spa-wordpress-site
+    media:
+      - type: image
+        src: /media/projects/fish-spa-wordpress-site/editorial-cover.webp
+        alt: "Illustration: Fish Spa: service website and owner handover"
+        featured: true
     name: "Fish Spa: service website and owner handover"
     description: Prepared and revised the design based on feedback, installed a
       testimonials plugin and handed over illustrated instructions; the client
@@ -6434,12 +7796,16 @@ projects:
     order: 346
     featured: false
     theme: blue
-    media: []
     links:
       - label: Read case study
         url: /showcase/fish-spa-wordpress-site/en/
         type: product
   - slug: fisher-fish-catalog-import
+    media:
+      - type: image
+        src: /media/projects/fisher-fish-catalog-import/editorial-cover.webp
+        alt: "Illustration: Fisher Fish: fishing catalog and category import"
+        featured: true
     name: "Fisher Fish: fishing catalog and category import"
     description: "Prepared a CSV import of selected products from four brands, filtering 2,105 source rows to exclude entries without a price or image. Agreed on separate color listings within model subcategories instead of variable products. The stage report records 1,941 imported products and 147 updated subcategories; the client accepted the work. Counts are from the historical log, not an independent recount."
     year: "02.2018"
@@ -6451,12 +7817,16 @@ projects:
     order: 347
     featured: false
     theme: cyan
-    media: []
     links:
       - label: Read case study
         url: /showcase/fisher-fish-catalog-import/en/
         type: product
   - slug: glamur-dog-product-import
+    media:
+      - type: image
+        src: /media/projects/glamur-dog-product-import/editorial-cover.webp
+        alt: "Illustration: Glamur Dog: bulk product and image import"
+        featured: true
     name: "Glamur Dog: bulk product and image import"
     description: Ran bulk WooCommerce catalog imports with large batches of renamed images, then reprocessed data in response to missing-photo and SKU feedback. When resource and disk limits were reached, the client increased available capacity; after further checks, they accepted the stage and praised the turnaround and responsiveness. The archive contains no final count proving complete import coverage.
     year: "07.2018"
@@ -6468,12 +7838,16 @@ projects:
     order: 348
     featured: false
     theme: emerald
-    media: []
     links:
       - label: Read case study
         url: /showcase/glamur-dog-product-import/en/
         type: product
   - slug: fashion-affiliate-storefront-launch
+    media:
+      - type: image
+        src: /media/projects/fashion-affiliate-storefront-launch/editorial-cover.webp
+        alt: "Illustration: Fashion affiliate storefront: WordPress and product feeds"
+        featured: true
     name: "Fashion affiliate storefront: WordPress and product feeds"
     description: Prepared the storefront, moved it to another host after import
       limits, refined the design and created a YML feed; the client accepted the
@@ -6488,12 +7862,16 @@ projects:
     order: 349
     featured: false
     theme: blue
-    media: []
     links:
       - label: Read case study
         url: /showcase/fashion-affiliate-storefront-launch/en/
         type: product
   - slug: motoband-manual-catalog-import
+    media:
+      - type: image
+        src: /media/projects/motoband-manual-catalog-import/editorial-cover.webp
+        alt: "Illustration: Motoband: motorcycle catalog import and manual refresh"
+        featured: true
     name: "Motoband: motorcycle catalog import and manual refresh"
     description: "Configured a motorcycle catalog import into WooCommerce with WP All Import and agreed on repeat-run rules: refresh prices and stock, add new listings and move supplier-discontinued products to drafts. The owner chose a manual run about once a week; I handed over the run steps and Import Complete check. Cron and subsequent updates were not verified."
     year: "07.2018"
@@ -6505,12 +7883,16 @@ projects:
     order: 350
     featured: false
     theme: cyan
-    media: []
     links:
       - label: Read case study
         url: /showcase/motoband-manual-catalog-import/en/
         type: product
   - slug: crypt-media-widget-import
+    media:
+      - type: image
+        src: /media/projects/crypt-media-widget-import/editorial-cover.webp
+        alt: "Illustration: Crypt Media: page import with SEO metadata and widgets"
+        featured: true
     name: "Crypt Media: page import with SEO metadata and widgets"
     description: "Imported client-prepared cryptocurrency SEO pages from CSV into WordPress. Tested an initial batch of 100, found data-currency values that did not match ticker symbols, waited for corrected widget codes from the client's team, then ran the full ready.csv import after approval. The order was accepted; the final page count and every widget were not independently audited."
     year: "02.2018"
@@ -6523,12 +7905,16 @@ projects:
     order: 351
     featured: false
     theme: emerald
-    media: []
     links:
       - label: Read case study
         url: /showcase/crypt-media-widget-import/en/
         type: product
   - slug: drivejet-woocommerce-homepage
+    media:
+      - type: image
+        src: /media/projects/drivejet-woocommerce-homepage/editorial-cover.webp
+        alt: "Illustration: DriveJet: homepage and URLs for an existing store"
+        featured: true
     name: "DriveJet: homepage and URLs for an existing store"
     description: Improved an existing WooCommerce store by refining product URL structure and transliteration, price presentation and a homepage product section. Explained how owner-added listings would appear in the selection. The store had one product at the start; this was an extension of an existing site, not a ground-up build. The stage was accepted.
     year: "07.2018"
@@ -6540,12 +7926,16 @@ projects:
     order: 352
     featured: false
     theme: blue
-    media: []
     links:
       - label: Read case study
         url: /showcase/drivejet-woocommerce-homepage/en/
         type: product
   - slug: evko-sober-furniture-store
+    media:
+      - type: image
+        src: /media/projects/evko-sober-furniture-store/editorial-cover.webp
+        alt: "Illustration: Evko Store: Sober furniture storefront setup"
+        featured: true
     name: "Evko Store: Sober furniture storefront setup"
     description: Agreed on Sober 06 and five setup items, handed over the result and
       received client acceptance and positive feedback.
@@ -6558,12 +7948,16 @@ projects:
     order: 353
     featured: false
     theme: cyan
-    media: []
     links:
       - label: Read case study
         url: /showcase/evko-sober-furniture-store/en/
         type: product
   - slug: dvoretskiy-construction-wordpress
+    media:
+      - type: image
+        src: /media/projects/dvoretskiy-construction-wordpress/editorial-cover.webp
+        alt: "Illustration: Dvoretskiy: multipage construction company website"
+        featured: true
     name: "Dvoretskiy: multipage construction company website"
     description: "Built the WordPress foundation for a multipage construction
       company site from a visual reference: configured the domain and revised
@@ -6579,12 +7973,16 @@ projects:
     order: 354
     featured: false
     theme: emerald
-    media: []
     links:
       - label: Read case study
         url: /showcase/dvoretskiy-construction-wordpress/en/
         type: product
   - slug: corporate-training-responsive-ui
+    media:
+      - type: image
+        src: /media/projects/corporate-training-responsive-ui/editorial-cover.webp
+        alt: "Illustration: Corporate training site: header, team and enquiry form"
+        featured: true
     name: "Corporate training site: header, team and enquiry form"
     description: Enlarged contact details, corrected mobile spacing and form
       overlap, added team captions and revised the enquiry section.
@@ -6597,12 +7995,16 @@ projects:
     order: 355
     featured: false
     theme: blue
-    media: []
     links:
       - label: Read case study
         url: /showcase/corporate-training-responsive-ui/en/
         type: product
   - slug: autoazart-wholesale-request
+    media:
+      - type: image
+        src: /media/projects/autoazart-wholesale-request/editorial-cover.webp
+        alt: "Illustration: Autoazart: wholesale enquiries instead of a cart"
+        featured: true
     name: "Autoazart: wholesale enquiries instead of a cart"
     description: "Turned a WooCommerce test copy into a B2B storefront: visitors could open a product and choose between requesting wholesale terms through a form or continuing to the main site to purchase. Removed the cart from the header and refined button styling; the client accepted the stage. Form email delivery was not independently verified."
     year: "02.2018"
@@ -6614,12 +8016,16 @@ projects:
     order: 356
     featured: false
     theme: cyan
-    media: []
     links:
       - label: Read case study
         url: /showcase/autoazart-wholesale-request/en/
         type: product
   - slug: wisespace-optics-affiliate-import
+    media:
+      - type: image
+        src: /media/projects/wisespace-optics-affiliate-import/editorial-cover.webp
+        alt: "Illustration: WiseSpace: affiliate optics catalog import"
+        featured: true
     name: "WiseSpace: affiliate optics catalog import"
     description: "Selected a workable YML source for a WordPress telescope and binocular catalog, rejecting the initial feed of roughly 9,000 listings because it included unrelated categories, an unsuitable currency and thin descriptions. Agreed on the client-supplied 4glaza.ru feed and affiliate code, ran the import and reported 1,634 products; the client accepted the stage. The count comes from the handoff; cron updates and revenue were not verified."
     year: "02.2018"
@@ -6631,12 +8037,16 @@ projects:
     order: 357
     featured: false
     theme: emerald
-    media: []
     links:
       - label: Read case study
         url: /showcase/wisespace-optics-affiliate-import/en/
         type: product
   - slug: fisher-fish-knife-catalog
+    media:
+      - type: image
+        src: /media/projects/fisher-fish-knife-catalog/editorial-cover.webp
+        alt: "Illustration: Fisher Fish: knife catalog import and price corrections"
+        featured: true
     name: "Fisher Fish: knife catalog import and price corrections"
     description: After importing the WooCommerce knife catalog, corrected
       attributes and stock fields, regenerated images, added category photos
@@ -6653,12 +8063,16 @@ projects:
     order: 358
     featured: false
     theme: blue
-    media: []
     links:
       - label: Read case study
         url: /showcase/fisher-fish-knife-catalog/en/
         type: product
   - slug: medical-catalog-mobile-thumbnails
+    media:
+      - type: image
+        src: /media/projects/medical-catalog-mobile-thumbnails/editorial-cover.webp
+        alt: "Illustration: Medical equipment catalog: import and mobile thumbnails"
+        featured: true
     name: "Medical equipment catalog: import and mobile thumbnails"
     description: "Imported the supplied medical equipment catalog and reported 3,325 products. Then corrected oversized thumbnails with sizing settings and CSS for screens up to 991 px; the carousel was hidden in that range. The client chose to build the category hierarchy separately. They confirmed the mobile fix and accepted the stage; the product count comes from the handoff and was not independently reconciled."
     year: "03.2018"
@@ -6670,7 +8084,6 @@ projects:
     order: 359
     featured: false
     theme: cyan
-    media: []
     links:
       - label: Read case study
         url: /showcase/medical-catalog-mobile-thumbnails/en/
@@ -6700,6 +8113,11 @@ projects:
       url: /showcase/xone-accessories-catalog-update/en/
       type: product
   - slug: vysota-tepla-prototype
+    media:
+      - type: image
+        src: /media/projects/vysota-tepla-prototype/editorial-cover.webp
+        alt: "Illustration: VysotaTepla service website prototype with a price estimator"
+        featured: true
     name: VysotaTepla service website prototype with a price estimator
     year: "2026"
     role: Web development and automation
@@ -6722,6 +8140,11 @@ projects:
         type: product
     featured: false
   - slug: education-store-crawl-audit
+    media:
+      - type: image
+        src: /media/projects/education-store-crawl-audit/editorial-cover.webp
+        alt: "Illustration: Technical SEO audit of an educational materials catalog"
+        featured: true
     name: Technical SEO audit of an educational materials catalog
     year: "06.2026"
     role: Technical SEO audit
@@ -6742,6 +8165,11 @@ projects:
         type: product
     featured: false
   - slug: whois-domain-availability-tool
+    media:
+      - type: image
+        src: /media/projects/whois-domain-availability-tool/editorial-cover.webp
+        alt: "Illustration: Local WHOIS domain status checker"
+        featured: true
     name: Local WHOIS domain status checker
     year: "07.2026"
     role: Web development and automation
@@ -6788,6 +8216,11 @@ projects:
         url: /showcase/goodwin-shop-php83-recovery/en/
         type: product
   - slug: football-club-outlook-signature
+    media:
+      - type: image
+        src: /media/projects/football-club-outlook-signature/editorial-cover.webp
+        alt: "Illustration: Outlook HTML signature for a football club"
+        featured: true
     name: Outlook HTML signature for a football club
     description: Built an HTML email signature from the client’s logo and sketch,
       prepared icons from supplied artwork and delivered an Outlook version.
@@ -6805,6 +8238,11 @@ projects:
         url: /showcase/football-club-outlook-signature/en/
         type: product
   - slug: prolog-outlook-signature-template
+    media:
+      - type: image
+        src: /media/projects/prolog-outlook-signature-template/editorial-cover.webp
+        alt: "Illustration: ProLog editable Outlook signature template"
+        featured: true
     name: ProLog editable Outlook signature template
     description: Delivered a reusable corporate HTML signature with editable staff
       details, PNG icons and installation and editing instructions.
@@ -6822,6 +8260,11 @@ projects:
         url: /showcase/prolog-outlook-signature-template/en/
         type: product
   - slug: outlook-2010-signature-installation
+    media:
+      - type: image
+        src: /media/projects/outlook-2010-signature-installation/editorial-cover.webp
+        alt: "Illustration: HTML signature and Outlook 2010 installation support"
+        featured: true
     name: HTML signature and Outlook 2010 installation support
     description: Built an editable signature from a reference and helped the client
       install it in Outlook 2010 when the hidden AppData folder made the signature
@@ -6840,6 +8283,11 @@ projects:
         url: /showcase/outlook-2010-signature-installation/en/
         type: product
   - slug: corporate-email-signatures-47
+    media:
+      - type: image
+        src: /media/projects/corporate-email-signatures-47/editorial-cover.webp
+        alt: "Illustration: Corporate HTML signatures for 47 employees"
+        featured: true
     name: Corporate HTML signatures for 47 employees
     description: Prepared personalized signatures from the client’s design and
       delivered a revised set of 47 HTML files after feedback on the Outlook
@@ -6904,6 +8352,11 @@ projects:
         alt: Full-page capture of the X-ONE accessories storefront
         featured: true
   - slug: prikhodko-content-metadata-export
+    media:
+      - type: image
+        src: /media/projects/prikhodko-content-metadata-export/editorial-cover.webp
+        alt: "Illustration: Prikhodko website text and metadata export"
+        featured: true
     name: Prikhodko website text and metadata export
     description: Collected Prikhodko page text and metadata in a file. The client
       accepted the export as a separate task without a new-site import.
@@ -6921,6 +8374,11 @@ projects:
         url: /showcase/prikhodko-content-metadata-export/en/
         type: product
   - slug: smartworld-xls-repeat-import
+    media:
+      - type: image
+        src: /media/projects/smartworld-xls-repeat-import/editorial-cover.webp
+        alt: "Illustration: Smartworld: repeat WooCommerce imports from XLS"
+        featured: true
     name: "Smartworld: repeat WooCommerce imports from XLS"
     description: Configured XLS imports, corrected retail price mapping and
       investigated duplicates after the client ran a refresh.
@@ -6938,6 +8396,11 @@ projects:
         url: /showcase/smartworld-xls-repeat-import/en/
         type: product
   - slug: videonadzor-import-theme-diagnosis
+    media:
+      - type: image
+        src: /media/projects/videonadzor-import-theme-diagnosis/editorial-cover.webp
+        alt: "Illustration: WooCommerce catalog import and theme diagnosis"
+        featured: true
     name: WooCommerce catalog import and theme diagnosis
     description: Imported the catalog into an existing video surveillance store and
       investigated why prices and the cart were missing in the original theme.
@@ -6955,6 +8418,11 @@ projects:
         url: /showcase/videonadzor-import-theme-diagnosis/en/
         type: product
   - slug: docx-to-html-email-signature
+    media:
+      - type: image
+        src: /media/projects/docx-to-html-email-signature/editorial-cover.webp
+        alt: "Illustration: Converting a DOCX email signature to HTML"
+        featured: true
     name: Converting a DOCX email signature to HTML
     description: Converted one DOCX signature to HTML. After the first file failed
       on the client side, I sent a revision that the client accepted.
@@ -6971,6 +8439,11 @@ projects:
         url: /showcase/docx-to-html-email-signature/en/
         type: product
   - slug: don-roof-wordpress-blog-migration
+    media:
+      - type: image
+        src: /media/projects/don-roof-wordpress-blog-migration/editorial-cover.webp
+        alt: "Illustration: Don Roof: WordPress migration of 22 articles"
+        featured: true
     name: "Don Roof: WordPress migration of 22 articles"
     description: Moved 22 WordPress pages to posts, assigned categories and
       configured eight permanent redirects. A later check showed that the original
@@ -7015,6 +8488,11 @@ projects:
         type: product
     featured: false
   - slug: sewing-shop-brand-product-pages
+    media:
+      - type: image
+        src: /media/projects/sewing-shop-brand-product-pages/editorial-cover.webp
+        alt: "Illustration: Sewing store: WooCommerce brands, comparison and wishlists"
+        featured: true
     name: "Sewing store: WooCommerce brands, comparison and wishlists"
     year: "11.2025"
     role: Web development and automation
@@ -7034,6 +8512,11 @@ projects:
         type: product
     featured: false
   - slug: promexpert-multi-supplier-catalog
+    media:
+      - type: image
+        src: /media/projects/promexpert-multi-supplier-catalog/editorial-cover.webp
+        alt: "Illustration: Promexpert: importing 2,217 products into WooCommerce"
+        featured: true
     name: "Promexpert: importing 2,217 products into WooCommerce"
     year: "11.2025"
     role: Web development and automation
@@ -7053,6 +8536,11 @@ projects:
         type: product
     featured: false
   - slug: sewing-shop-sku-search-filters
+    media:
+      - type: image
+        src: /media/projects/sewing-shop-sku-search-filters/editorial-cover.webp
+        alt: "Illustration: SKU search and filters for a sewing-equipment store"
+        featured: true
     name: SKU search and filters for a sewing-equipment store
     year: "12.2025"
     role: Web development and automation
@@ -7072,6 +8560,11 @@ projects:
         type: product
     featured: false
   - slug: smd-wix-wordpress-service-site
+    media:
+      - type: image
+        src: /media/projects/smd-wix-wordpress-service-site/editorial-cover.webp
+        alt: "Illustration: SMD: a WordPress service site built from Wix content"
+        featured: true
     name: "SMD: a WordPress service site built from Wix content"
     year: "03.2021"
     role: Web development and automation
@@ -7091,6 +8584,11 @@ projects:
         type: product
     featured: false
   - slug: dme-tech-download-store-preparation
+    media:
+      - type: image
+        src: /media/projects/dme-tech-download-store-preparation/editorial-cover.webp
+        alt: "Illustration: DME Tech: preparing a digital download store"
+        featured: true
     name: "DME Tech: preparing a digital download store"
     year: "08.2020"
     role: Web development and automation
@@ -7110,6 +8608,11 @@ projects:
         type: product
     featured: false
   - slug: dme-tech-yandex-checkout-downloads
+    media:
+      - type: image
+        src: /media/projects/dme-tech-yandex-checkout-downloads/editorial-cover.webp
+        alt: "Illustration: DME Tech: WooCommerce payments and file downloads"
+        featured: true
     name: "DME Tech: WooCommerce payments and file downloads"
     year: "08.2020"
     role: Web development and automation
@@ -7129,6 +8632,11 @@ projects:
         type: product
     featured: false
   - slug: dme-tech-payment-buttons-mobile
+    media:
+      - type: image
+        src: /media/projects/dme-tech-payment-buttons-mobile/editorial-cover.webp
+        alt: "Illustration: DME Tech: mobile storefront and payment buttons"
+        featured: true
     name: "DME Tech: mobile storefront and payment buttons"
     year: "09.2020"
     role: Web development and automation
@@ -7173,6 +8681,11 @@ projects:
         type: product
     featured: false
   - slug: werdum-woocommerce-order-email-recovery
+    media:
+      - type: image
+        src: /media/projects/werdum-woocommerce-order-email-recovery/editorial-cover.webp
+        alt: "Illustration: Werdum: restoring WooCommerce order emails"
+        featured: true
     name: "Werdum: restoring WooCommerce order emails"
     year: "08.2023"
     role: Web development and automation
@@ -7192,6 +8705,11 @@ projects:
         type: product
     featured: false
   - slug: bragutsa-woocommerce-order-email-recovery
+    media:
+      - type: image
+        src: /media/projects/bragutsa-woocommerce-order-email-recovery/editorial-cover.webp
+        alt: "Illustration: Bragutsa: restoring new-order emails for store staff"
+        featured: true
     name: "Bragutsa: restoring new-order emails for store staff"
     year: "04.2023"
     role: Web development and automation
@@ -7210,6 +8728,11 @@ projects:
         type: product
     featured: false
   - slug: service-site-max-contact-links
+    media:
+      - type: image
+        src: /media/projects/service-site-max-contact-links/editorial-cover.webp
+        alt: "Illustration: Service website: replacing WhatsApp with MAX across contact links"
+        featured: true
     name: "Service website: replacing WhatsApp with MAX across contact links"
     year: "04.2026"
     role: Web development and automation
@@ -7229,6 +8752,11 @@ projects:
         type: product
     featured: false
   - slug: modx-messenger-widget-handoff
+    media:
+      - type: image
+        src: /media/projects/modx-messenger-widget-handoff/editorial-cover.webp
+        alt: "Illustration: MODX messenger widget: code and setup instructions for the client team"
+        featured: true
     name: "MODX messenger widget: code and setup instructions for the client team"
     year: "03.2026"
     role: Web development and automation
@@ -7247,6 +8775,11 @@ projects:
         type: product
     featured: false
   - slug: dvoretskiy-wordpress-backup-migration
+    media:
+      - type: image
+        src: /media/projects/dvoretskiy-wordpress-backup-migration/editorial-cover.webp
+        alt: "Illustration: Dvoretskiy: moving a construction site from a WordPress backup"
+        featured: true
     name: "Dvoretskiy: moving a construction site from a WordPress backup"
     year: "01.2018"
     role: Web development and automation
@@ -7266,6 +8799,11 @@ projects:
         type: product
     featured: false
   - slug: forsage-wordpress-domain-handoff
+    media:
+      - type: image
+        src: /media/projects/forsage-wordpress-domain-handoff/editorial-cover.webp
+        alt: "Illustration: Forsage: moving a ready-made WordPress site to a new domain"
+        featured: true
     name: "Forsage: moving a ready-made WordPress site to a new domain"
     year: "08.2023"
     role: Web development and automation
@@ -7285,6 +8823,11 @@ projects:
         type: product
     featured: false
   - slug: robokassa-woocommerce-payment-acceptance
+    media:
+      - type: image
+        src: /media/projects/robokassa-woocommerce-payment-acceptance/editorial-cover.webp
+        alt: "Illustration: Robokassa for WooCommerce: test payment and refund request"
+        featured: true
     name: "Robokassa for WooCommerce: test payment and refund request"
     year: "12.2025"
     role: Web development and automation
@@ -7304,6 +8847,11 @@ projects:
         type: product
     featured: false
   - slug: bgtgroup-wordpress-form-antispam
+    media:
+      - type: image
+        src: /media/projects/bgtgroup-wordpress-form-antispam/editorial-cover.webp
+        alt: "Illustration: BGT Group: spam protection for WordPress forms"
+        featured: true
     name: "BGT Group: spam protection for WordPress forms"
     year: "03.2024"
     role: Web development and automation
@@ -7323,6 +8871,11 @@ projects:
         type: product
     featured: false
   - slug: wordpress-callback-form-setup
+    media:
+      - type: image
+        src: /media/projects/wordpress-callback-form-setup/editorial-cover.webp
+        alt: "Illustration: WordPress callback form: launch button and configuration"
+        featured: true
     name: "WordPress callback form: launch button and configuration"
     year: "01.2018"
     role: Web development and automation
@@ -7366,6 +8919,11 @@ projects:
         type: product
     featured: false
   - slug: wordpress-mobile-video-measurement-form
+    media:
+      - type: image
+        src: /media/projects/wordpress-mobile-video-measurement-form/editorial-cover.webp
+        alt: "Illustration: WordPress: mobile video and a measurement request form"
+        featured: true
     name: "WordPress: mobile video and a measurement request form"
     year: "07.2024"
     role: Web development and automation
@@ -7385,6 +8943,11 @@ projects:
         type: product
     featured: false
   - slug: voblachke-woocommerce-consultation-buttons
+    media:
+      - type: image
+        src: /media/projects/voblachke-woocommerce-consultation-buttons/editorial-cover.webp
+        alt: "Illustration: V Oblachke: product enquiries and delivery information"
+        featured: true
     name: "V Oblachke: product enquiries and delivery information"
     year: "12.2023"
     role: Web development and automation
@@ -7404,6 +8967,11 @@ projects:
         type: product
     featured: false
   - slug: airmania-product-feed-regeneration
+    media:
+      - type: image
+        src: /media/projects/airmania-product-feed-regeneration/editorial-cover.webp
+        alt: "Illustration: Airmania: regenerating a stalled product feed"
+        featured: true
     name: "Airmania: regenerating a stalled product feed"
     year: "02.2023"
     role: Web development and automation
@@ -7423,6 +8991,11 @@ projects:
         type: product
     featured: false
   - slug: yandex-webmaster-trailer-feed-sets
+    media:
+      - type: image
+        src: /media/projects/yandex-webmaster-trailer-feed-sets/editorial-cover.webp
+        alt: "Illustration: Trailer YML feed: repairing product sets for Yandex Webmaster"
+        featured: true
     name: "Trailer YML feed: repairing product sets for Yandex Webmaster"
     year: "03.2026"
     role: Web development and automation
@@ -7442,6 +9015,11 @@ projects:
         type: product
     featured: false
   - slug: kubachi-silver-shop-yml-feed
+    media:
+      - type: image
+        src: /media/projects/kubachi-silver-shop-yml-feed/editorial-cover.webp
+        alt: "Illustration: Kubachi Silver Shop: a YML product feed"
+        featured: true
     name: "Kubachi Silver Shop: a YML product feed"
     year: "09.2022"
     role: Web development and automation
@@ -7459,6 +9037,11 @@ projects:
         type: product
     featured: false
   - slug: alcotester-brand-attribute-recovery
+    media:
+      - type: image
+        src: /media/projects/alcotester-brand-attribute-recovery/editorial-cover.webp
+        alt: "Illustration: Adding a brand attribute to an existing WooCommerce catalog"
+        featured: true
     name: Adding a brand attribute to an existing WooCommerce catalog
     year: "07.2018"
     role: Web development and automation
@@ -7478,6 +9061,11 @@ projects:
         type: product
     featured: false
   - slug: ecomyaso-free-shipping-weight-and-value
+    media:
+      - type: image
+        src: /media/projects/ecomyaso-free-shipping-weight-and-value/editorial-cover.webp
+        alt: "Illustration: EcoMeat: free shipping by order value and weight"
+        featured: true
     name: "EcoMeat: free shipping by order value and weight"
     year: "12.2023"
     role: Web development and automation
@@ -7497,6 +9085,11 @@ projects:
         type: product
     featured: false
   - slug: malinaskin-cdek-russian-post-setup
+    media:
+      - type: image
+        src: /media/projects/malinaskin-cdek-russian-post-setup/editorial-cover.webp
+        alt: "Illustration: Malinaskin: CDEK and Russian Post integration"
+        featured: true
     name: "Malinaskin: CDEK and Russian Post integration"
     year: "06.2023"
     role: Web development and automation
@@ -7515,6 +9108,11 @@ projects:
         type: product
     featured: false
   - slug: yml-local-delivery-availability-advice
+    media:
+      - type: image
+        src: /media/projects/yml-local-delivery-availability-advice/editorial-cover.webp
+        alt: "Illustration: YML advice for communicating a local delivery limit"
+        featured: true
     name: YML advice for communicating a local delivery limit
     year: "08.2022"
     role: Web development and automation
@@ -7534,6 +9132,11 @@ projects:
         type: product
     featured: false
   - slug: lightproof-elementor-catalog-filters
+    media:
+      - type: image
+        src: /media/projects/lightproof-elementor-catalog-filters/editorial-cover.webp
+        alt: "Illustration: Lightproof: configuring and repairing an Elementor filter"
+        featured: true
     name: "Lightproof: configuring and repairing an Elementor filter"
     year: "07.2023"
     role: Web development and automation
@@ -7554,6 +9157,11 @@ projects:
         type: product
     featured: false
   - slug: woocommerce-contextual-attribute-checkboxes
+    media:
+      - type: image
+        src: /media/projects/woocommerce-contextual-attribute-checkboxes/editorial-cover.webp
+        alt: "Illustration: WooCommerce category filters with attribute checkboxes"
+        featured: true
     name: WooCommerce category filters with attribute checkboxes
     year: "06.2024"
     role: Web development and automation
@@ -7573,6 +9181,11 @@ projects:
         type: product
     featured: false
   - slug: corporate-signature-embedded-images
+    media:
+      - type: image
+        src: /media/projects/corporate-signature-embedded-images/editorial-cover.webp
+        alt: "Illustration: Corporate HTML signature without external images"
+        featured: true
     name: Corporate HTML signature without external images
     year: "02.2026"
     role: Web development and automation
@@ -7593,6 +9206,11 @@ projects:
         type: product
     featured: false
   - slug: congress-ticket-checkout-yookassa
+    media:
+      - type: image
+        src: /media/projects/congress-ticket-checkout-yookassa/editorial-cover.webp
+        alt: "Illustration: WooCommerce checkout for congress tickets"
+        featured: true
     name: WooCommerce checkout for congress tickets
     year: "03.2025"
     role: Web development and automation
@@ -7612,6 +9230,11 @@ projects:
         type: product
     featured: false
   - slug: dme-tech-product-cart-recovery
+    media:
+      - type: image
+        src: /media/projects/dme-tech-product-cart-recovery/editorial-cover.webp
+        alt: "Illustration: DME Tech: restoring product pages and add-to-cart"
+        featured: true
     name: "DME Tech: restoring product pages and add-to-cart"
     year: "01.2022"
     role: Web development and automation
@@ -7631,6 +9254,11 @@ projects:
         type: product
     featured: false
   - slug: portfolio-responsive-image-optimization
+    media:
+      - type: image
+        src: /media/projects/portfolio-responsive-image-optimization/editorial-cover.webp
+        alt: "Illustration: Reducing heavy portfolio screenshot downloads"
+        featured: true
     name: Reducing heavy portfolio screenshot downloads
     year: "11.2026"
     role: Web development and automation

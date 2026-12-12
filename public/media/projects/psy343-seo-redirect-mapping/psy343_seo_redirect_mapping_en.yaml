@@ -11,6 +11,10 @@ stack:
   - 301 redirects
   - Technical SEO
 blocks:
+  - type: image
+    src: /media/projects/psy343-seo-redirect-mapping/editorial-cover.webp
+    alt: "Illustration: Redirect mapping for a psychologist’s site redesign"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The redesign changed legacy URLs with Cyrillic slugs, dates and old

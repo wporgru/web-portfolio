@@ -8,6 +8,10 @@ stack:
   - WooCommerce
   - Mobile layout
 blocks:
+  - type: image
+    src: /media/projects/tub-store-mobile-layout/editorial-cover.webp
+    alt: "Illustration: Mobile layout and cart refinements for a soaking tub store"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The store needed mobile page refinements and agreed cart changes. After

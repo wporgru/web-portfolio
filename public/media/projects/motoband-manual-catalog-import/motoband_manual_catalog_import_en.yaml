@@ -8,6 +8,10 @@ stack:
   - WP All Import
   - Product feeds
 blocks:
+  - type: image
+    src: /media/projects/motoband-manual-catalog-import/editorial-cover.webp
+    alt: "Illustration: Motoband: motorcycle catalog import and manual refresh"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief
     body: Import motorcycle products into WooCommerce and give the owner control

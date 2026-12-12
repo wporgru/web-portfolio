@@ -9,6 +9,10 @@ stack:
   - Astra
   - Responsive layout
 blocks:
+  - type: image
+    src: /media/projects/astra-editable-homepage/editorial-cover.webp
+    alt: "Illustration: Building an editable Astra homepage from a client design"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The client needed a selected design implemented in WordPress while

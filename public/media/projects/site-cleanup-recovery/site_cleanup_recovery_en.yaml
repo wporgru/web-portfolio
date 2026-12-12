@@ -8,6 +8,10 @@ stack:
   - PHP
   - Incident recovery
 blocks:
+  - type: image
+    src: /media/projects/site-cleanup-recovery/editorial-cover.webp
+    alt: "Illustration: RumbaStock: WordPress cleanup and blog/promotions recovery"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Site sections were still broken after malware cleanup
     body: "In April 2026, rumbastock.ru needed WordPress incident recovery and the

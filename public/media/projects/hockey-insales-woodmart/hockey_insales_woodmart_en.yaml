@@ -10,6 +10,10 @@ stack:
   - WoodMart
   - Product variants
 blocks:
+  - type: image
+    src: /media/projects/hockey-insales-woodmart/editorial-cover.webp
+    alt: "Illustration: Migrating a hockey catalog from InSales to WoodMart"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: "The platform migration needed to preserve the attributes buyers use to

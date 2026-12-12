@@ -11,6 +11,10 @@ stack:
   - Media optimization
   - VPS
 blocks:
+  - type: image
+    src: /media/projects/klimat-profi-server-storage/editorial-cover.webp
+    alt: "Illustration: Klimat Profi: recovering server storage capacity"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The store VPS had only 8.3 GB free. It needed enough room for backups and

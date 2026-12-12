@@ -9,6 +9,10 @@ stack:
   - Theme updates
   - ElementsKit
 blocks:
+  - type: image
+    src: /media/projects/wordpress-footer-update/editorial-cover.webp
+    alt: "Illustration: WordPress component updates and footer recovery"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Updates on a live site exposed footer and mobile menu problems. The goal

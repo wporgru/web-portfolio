@@ -12,6 +12,10 @@ stack:
   - Yandex Webmaster
   - CI/CD
 blocks:
+  - type: image
+    src: /media/projects/medimarket-ci-recrawl-resilience/editorial-cover.webp
+    alt: "Иллюстрация: MediMarket24: релизы без блокировки при сбое API"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: Ежедневное обновление каталога на GitHub Actions показывало ошибку, хотя
@@ -36,3 +40,6 @@ blocks:
     links:
       - label: "Основа проекта: сборка каталога из фидов"
         url: /showcase/medimarket-catalog/
+  - type: text
+    title: "Индексация сайта: что проверить"
+    body: "При недоступности API проверьте отдельно публикацию сайта и очередь повторной отправки URL. Успех релиза не подтверждает переобход."

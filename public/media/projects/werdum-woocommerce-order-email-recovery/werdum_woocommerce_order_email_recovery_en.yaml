@@ -9,6 +9,10 @@ stack:
   - Order notifications
   - Email troubleshooting
 blocks:
+  - type: image
+    src: /media/projects/werdum-woocommerce-order-email-recovery/editorial-cover.webp
+    alt: "Illustration: Werdum: restoring WooCommerce order emails"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Neither the customer nor the store owner received an email after checkout.

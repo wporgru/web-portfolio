@@ -11,6 +11,10 @@ stack:
   - Checkout
   - Digital downloads
 blocks:
+  - type: image
+    src: /media/projects/dme-tech-download-store-preparation/editorial-cover.webp
+    alt: "Иллюстрация: DME Tech: подготовка магазина цифровых файлов"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: Подготовить существующий магазин файлов к подключению онлайн-оплаты. На
@@ -34,3 +38,6 @@ blocks:
     links:
       - label: "Следующий этап: оплата и письмо со скачиванием"
         url: /showcase/dme-tech-yandex-checkout-downloads/
+  - type: text
+    title: "Цифровые товары: что проверить"
+    body: "Проверьте соответствие цифровых файлов DME Tech карточкам на тестовой копии. Подготовка ассортимента не подтверждает подключение платежей."

@@ -10,6 +10,10 @@ stack:
   - Cross-sells
   - Storefront layout
 blocks:
+  - type: image
+    src: /media/projects/woocommerce-compact-cart-cross-sells/editorial-cover.webp
+    alt: "Illustration: Compact WooCommerce cart and related product layouts"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Made the cart and related product areas more compact. Long names and

@@ -8,6 +8,10 @@ stack:
   - Quantity discounts
   - Cart rules
 blocks:
+  - type: image
+    src: /media/projects/per-product-quantity-discounts/editorial-cover.webp
+    alt: "Illustration: Per-product quantity discounts in WooCommerce"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: "A WooCommerce orthotics store needed quantity-based wholesale tiers for each product: 2.5% at 15 pairs, 5% at 50 and 10% at 100. Different models could not be combined to reach a threshold; in a mixed cart, each line item needed its own applicable tier."

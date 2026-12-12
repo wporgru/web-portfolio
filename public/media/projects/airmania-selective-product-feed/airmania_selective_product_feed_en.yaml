@@ -9,6 +9,10 @@ stack:
   - Product feeds
   - Merchandising
 blocks:
+  - type: image
+    src: /media/projects/airmania-selective-product-feed/editorial-cover.webp
+    alt: "Illustration: Airmania selective product feed and model field"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Prepared an export for an agreed marketing selection rather than the

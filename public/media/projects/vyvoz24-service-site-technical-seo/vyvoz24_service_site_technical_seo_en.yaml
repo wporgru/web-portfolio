@@ -9,6 +9,10 @@ stack:
   - Structured data
   - Technical SEO
 blocks:
+  - type: image
+    src: /media/projects/vyvoz24-service-site-technical-seo/editorial-cover.webp
+    alt: "Illustration: Vyvoz24: technical SEO for a service website"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Implemented a technical SEO brief covering headings and metadata,

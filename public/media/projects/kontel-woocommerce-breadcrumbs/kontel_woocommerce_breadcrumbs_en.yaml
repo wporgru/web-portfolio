@@ -9,6 +9,10 @@ stack:
   - Yoast SEO
   - Templates
 blocks:
+  - type: image
+    src: /media/projects/kontel-woocommerce-breadcrumbs/editorial-cover.webp
+    alt: "Illustration: Adding WooCommerce breadcrumbs to site templates"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Added breadcrumb navigation to internal pages while retaining the main

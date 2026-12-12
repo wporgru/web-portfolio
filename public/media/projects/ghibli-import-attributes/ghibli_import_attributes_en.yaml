@@ -9,6 +9,10 @@ stack:
   - CSV
   - Product attributes
 blocks:
+  - type: image
+    src: /media/projects/ghibli-import-attributes/editorial-cover.webp
+    alt: "Illustration: Importing Ghibli & Wirbel and fixing missing specifications"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: A CSV needed to become a cleaning equipment catalog. Products appeared

@@ -9,6 +9,10 @@ stack:
   - PHP
   - CDEK
 blocks:
+  - type: image
+    src: /media/projects/tajbazar-store-upgrade/editorial-cover.webp
+    alt: "Illustration: Upgrading Taj Bazar while preserving its storefront design"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Update the store’s technical foundation and address shipping and

@@ -9,6 +9,10 @@ stack:
 - Product variations
 - Taxonomy
 blocks:
+- type: image
+  src: /media/projects/door-catalog-variation-import/editorial-cover.webp
+  alt: "Illustration: Importing a door catalog with color and size options"
+  caption: Editorial illustration, not a website screenshot.
 - type: text
   title: A catalog with product variants
   body: The client wanted selected supplier doors, arches and portals imported into WooCommerce,

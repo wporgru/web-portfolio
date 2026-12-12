@@ -9,6 +9,10 @@ stack:
   - CSV
   - WebP
 blocks:
+  - type: image
+    src: /media/projects/autopartner-import/editorial-cover.webp
+    alt: "Illustration: Autopartner: catalog update package"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: "Prepare a WooCommerce import package for new parts: separate products,

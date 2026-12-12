@@ -9,6 +9,10 @@ stack:
   - Price list
   - B2B
 blocks:
+  - type: image
+    src: /media/projects/course-price-list-for-business/editorial-cover.webp
+    alt: "Illustration: Course pricing updates and a business price list"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Updated course prices and prepared a separate price list for business

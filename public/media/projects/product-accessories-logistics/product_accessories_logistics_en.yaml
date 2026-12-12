@@ -8,6 +8,10 @@ stack:
   - eShopLogistic
   - Data import
 blocks:
+  - type: image
+    src: /media/projects/product-accessories-logistics/editorial-cover.webp
+    alt: "Illustration: Compatible accessories and shipping in WooCommerce"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Equipment pages needed to show compatible accessories, and checkout needed

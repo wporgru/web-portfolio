@@ -9,6 +9,10 @@ stack:
   - Product taxonomy
   - Navigation
 blocks:
+  - type: image
+    src: /media/projects/sugarlips-category-navigation/editorial-cover.webp
+    alt: "Illustration: Sugarlips navigation using real product categories"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: After the catalog import, updated navigation so menu items opened product

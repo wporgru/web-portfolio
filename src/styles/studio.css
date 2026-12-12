@@ -14,11 +14,11 @@
 .studio .byline span,.studio .meta span{color:#77827d;margin:0 7px}
 .studio .lead{font-size:19px;margin-top:24px;max-width:52ch;line-height:1.55}
 .studio .actions{display:flex;align-items:center;gap:26px;flex-wrap:wrap;margin-top:32px}
-.studio .primary{background:var(--accent);color:#112012;border-radius:8px;padding:15px 22px;font-size:17px;display:inline-flex;align-items:center;gap:18px;font-weight:650}
-.studio .primary:hover{background:#e0ffab;text-decoration:none}
+.studio .primary{background:var(--accent);color:#fff;border-radius:8px;padding:15px 22px;font-size:17px;display:inline-flex;align-items:center;gap:18px;font-weight:650}
+.studio .primary:hover{background:#842816;text-decoration:none}
 .studio .textlink{font-weight:550;white-space:nowrap}
 .studio .spotlight{overflow:hidden}
-.studio .compare{display:flex;flex-direction:column;align-items:center;background:#283e38;border-radius:16px;position:relative;padding:6% 6% 4%;gap:18px}
+.studio .compare{display:flex;flex-direction:column;align-items:center;background:#d6e0e5;border-radius:4px;position:relative;padding:6% 6% 4%;gap:18px}
 .studio .browser{width:100%;border-radius:7px;overflow:hidden;box-shadow:0 14px 28px #091c1670;aspect-ratio:1.72;position:relative;background:#fff}
 .studio .browserbar{display:flex;align-items:center;justify-content:center;height:26px;background:#e7ebe7;color:#4e5651;font-size:11px;position:relative;z-index:1}
 .studio .browserbar b{position:absolute;left:11px;width:6px;height:6px;background:#9ca8a1;border-radius:50%;box-shadow:10px 0 #9ca8a1,20px 0 #9ca8a1}
@@ -45,7 +45,7 @@
 .studio .heading{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:32px}
 .studio .heading a,.studio .directory a,.studio .steps a,.studio blockquote a{color:var(--accent)}
 .studio .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
-.studio .shot{border-radius:10px;overflow:hidden;aspect-ratio:1.62;background:#222827}
+.studio .shot{border-radius:3px;overflow:hidden;aspect-ratio:1.62;background:#222827}
 .studio .shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
 .studio .meta{margin:20px 0 9px}
 .studio .piece p,.studio .steps p{margin-top:13px}
@@ -71,7 +71,7 @@
 .studio .steps{margin:35px 0 42px}
 .studio .steps a{display:inline-block;margin-top:12px}
 .studio .num{margin-bottom:12px;font-size:18px}
-.studio .contact{display:grid;grid-template-columns:1.7fr 1fr;gap:9%;padding:55px;background:#1a2722;border-radius:16px;margin-block:46px}
+.studio .contact{display:grid;grid-template-columns:1.7fr 1fr;gap:9%;padding:55px;background:#efe9e0;border-radius:4px;margin-block:46px}
 .studio .contact h2{margin-bottom:17px}
 .studio .channels{display:grid;grid-template-columns:1fr;gap:8px;align-content:center;justify-items:start}
 .studio .card--downloads{background:none;border:0;padding:0;display:flex;align-items:center;flex-wrap:wrap;gap:14px}

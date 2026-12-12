@@ -470,13 +470,14 @@ for(const [canonical,alternates] of pages){
   if(isDetail&&!breadcrumbTargets.has(canonical))fail(canonical,'missing visible breadcrumbs');
   const locale = canonical===alternates.get('ru')?'ru':'en';
   const sharingUrl=new URL(sharingCards.get(canonical));
-  const expectedCard=relative.startsWith('showcase/78-dosok/')?'78-dosok':'portfolio';
-  if(sharingUrl.origin!==new URL(canonical).origin||sharingUrl.pathname!==base+'media/sharing/'+expectedCard+'-'+locale+'.png')fail(canonical,'sharing image locale or route mismatch');
-  const caseSlug = /^showcase\/([a-z0-9-]+)\/(?:en\/)?$/.exec(relative)?.[1];
-  const prefix = base+'media/projects/'+caseSlug+'/';
+  const caseSlug = /^showcase\/(?!en\/)([a-z0-9-]+)\/(?:en\/)?$/.exec(relative)?.[1];
+  const expectedCard = !caseSlug ? 'sharing/portfolio' : caseSlug==='78-dosok' ? 'sharing/78-dosok' : 'previews/share-'+caseSlug;
+  if(sharingUrl.origin!==new URL(canonical).origin||sharingUrl.pathname!==base+'media/'+expectedCard+'-'+locale+'.png')fail(canonical,'sharing image locale or route mismatch');
+  const prefix = base+'media/projects/';
   const expectedImages = new Set((caseSlug ? originalImages.get(canonical) : [])
-    .filter(src=>src.startsWith(prefix) && /^[a-z0-9_.-]+\.(?:png|jpe?g|webp|gif|avif)$/i.test(src.slice(prefix.length)))
+    .filter(src=>src.startsWith(prefix) && /^[a-z0-9-]+\/[a-z0-9_.-]+\.(?:png|jpe?g|webp|gif|avif)$/i.test(src.slice(prefix.length)))
     .map(src=>new URL(src,canonical).href));
+  if (caseSlug && !expectedImages.size) fail(canonical,'missing visible case image');
   const listedImages = sitemapEntries.get(canonical);
   if (listedImages.length!==expectedImages.size || new Set(listedImages).size!==expectedImages.size ||
       listedImages.some(src=>!expectedImages.has(src) || !exists(new URL(src).pathname.slice(base.length)))) {

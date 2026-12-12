@@ -10,6 +10,10 @@ stack:
   - Astra
   - WoodMart
 blocks:
+  - type: image
+    src: /media/projects/marketlace-woodmart-transition/editorial-cover.webp
+    alt: "Illustration: Marketlace theme migration from Astra to WoodMart"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Moved an existing sewing supplies store to WoodMart without commissioning

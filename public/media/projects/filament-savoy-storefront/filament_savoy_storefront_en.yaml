@@ -10,6 +10,10 @@ stack:
   - Yoast SEO
   - CSS
 blocks:
+  - type: image
+    src: /media/projects/filament-savoy-storefront/editorial-cover.webp
+    alt: "Illustration: Filament Store: restoring storefront and SEO templates"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Following an update, catalog, header and navigation elements shifted. The

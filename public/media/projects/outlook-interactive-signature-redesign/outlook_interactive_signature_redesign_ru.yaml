@@ -10,6 +10,10 @@ stack:
   - Email design
   - Brand assets
 blocks:
+  - type: image
+    src: /media/projects/outlook-interactive-signature-redesign/editorial-cover.webp
+    alt: "Иллюстрация: Интерактивная HTML-подпись Outlook вместо статичной визитки"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: Требовалось заменить статичную картинку-визитку на редактируемую
@@ -40,3 +44,6 @@ blocks:
         url: https://kwork.ru/track?id=38095535
       - label: Открыть запись доработки на Kwork
         url: https://kwork.ru/track?id=38180926
+  - type: text
+    title: "Как проверить подпись в Outlook до согласования дизайна?"
+    body: "До согласования графики отправьте HTML-подпись настоящим письмом Outlook. Особенно важно проверить активные ссылки и переносы в ответной переписке."

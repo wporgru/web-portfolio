@@ -9,6 +9,10 @@ stack:
   - Excel
   - Product data
 blocks:
+  - type: image
+    src: /media/projects/diamond-grinding-products/editorial-cover.webp
+    alt: "Illustration: Preparing and importing diamond grinding products"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: A manufacturer needed to expand a specific catalog category. The import

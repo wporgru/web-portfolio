@@ -44,19 +44,20 @@ function addContentMetadata(item) {
   const file = path.posix.join(projectDir,`${slug.replaceAll('-','_')}_${locale}.yaml`);
   if (!statSync(file,{throwIfNoEntry:false})?.isFile()) return item;
   const project = parse(readFileSync(file,'utf8'));
-  const prefix = `/media/projects/${slug}/`;
+  // Different jobs on the same site may share a capture.
+  const prefix = '/media/projects/';
   const images = new Set();
   const sourcePaths=[file];
   for (const block of project?.blocks ?? []) {
     const src = block?.src;
     if (block?.type !== 'image' || typeof src !== 'string' || !src.startsWith(prefix)) continue;
     const basename = src.slice(prefix.length);
-    if (!/^[a-z0-9_.-]+\.(?:png|jpe?g|webp|gif|avif)$/i.test(basename)) continue;
-    if (!statSync(path.join(projectDir,basename),{throwIfNoEntry:false})?.isFile()) {
+    if (!/^[a-z0-9-]+\/[a-z0-9_.-]+\.(?:png|jpe?g|webp|gif|avif)$/i.test(basename)) continue;
+    if (!statSync(path.join('public','media','projects',basename),{throwIfNoEntry:false})?.isFile()) {
       throw new Error('Missing project image: '+src);
     }
     images.add(new URL(mount+src,url).href);
-    sourcePaths.push(path.posix.join(projectDir,basename));
+    sourcePaths.push(path.posix.join('public','media','projects',basename));
   }
   const lastmod=latestContentRevision(revisions,sourcePaths);
   return {

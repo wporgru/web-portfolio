@@ -9,6 +9,10 @@ stack:
   - Pricing
   - Product variants
 blocks:
+  - type: image
+    src: /media/projects/xml-variable-catalog-refresh/editorial-cover.webp
+    alt: "Иллюстрация: XML-импорт вариативных товаров с наценкой"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Не перепутать карточки и вариации
     body: "Поставщик передавал вариативный ассортимент в XML. Оценка примерно
@@ -39,3 +43,6 @@ blocks:
         url: /services/catalog-automation/
       - label: Что проверить, если импорт зависает
         url: /guides/woocommerce-import-timeout/
+  - type: text
+    title: "Импорт товаров из XML: что проверить"
+    body: "Запустите повторную обработку одной и той же строки XML. Наценка должна рассчитываться от исходной цены, а не от предыдущего результата."

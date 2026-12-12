@@ -10,6 +10,10 @@ stack:
   - Guest QA
   - Mobile QA
 blocks:
+  - type: image
+    src: /media/projects/wordpress-guest-comments-recovery/editorial-cover.webp
+    alt: "Illustration: Restoring WordPress comments for logged-out visitors"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Restored the comments section for logged-out readers. The issue first

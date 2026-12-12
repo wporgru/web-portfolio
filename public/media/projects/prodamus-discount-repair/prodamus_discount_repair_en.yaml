@@ -9,6 +9,10 @@ stack:
   - Prodamus
   - Checkout
 blocks:
+  - type: image
+    src: /media/projects/prodamus-discount-repair/editorial-cover.webp
+    alt: "Illustration: Fixing a WooCommerce discount for Prodamus checkout"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: A custom discount interfered with the intended payment flow. The pricing

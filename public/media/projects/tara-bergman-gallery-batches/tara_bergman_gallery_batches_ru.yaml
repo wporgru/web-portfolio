@@ -12,6 +12,10 @@ stack:
   - Image loading
   - Playwright
 blocks:
+  - type: image
+    src: /media/projects/tara-bergman-gallery-batches/editorial-cover.webp
+    alt: "Иллюстрация: Tara Bergman: ускорение фотогалереи порциями"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: На странице портфолио почти три сотни фотографий уже имели lazy loading,
@@ -37,3 +41,6 @@ blocks:
     links:
       - label: "Связанная работа: языковые адреса фотосайта"
         url: /showcase/tara-bergman-hreflang-page-mapping/
+  - type: text
+    title: "Изображения на сайте: что проверить"
+    body: "При последовательной загрузке галереи Tara Bergman проверьте границу двух порций и порядок снимков после возврата из просмотра."

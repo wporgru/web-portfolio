@@ -8,6 +8,10 @@ stack:
 - Transactional email
 - Order management
 blocks:
+- type: image
+  src: /media/projects/woocommerce-admin-email-items/editorial-cover.webp
+  alt: "Illustration: Restoring order items in WooCommerce admin emails"
+  caption: Editorial illustration, not a website screenshot.
 - type: text
   title: The store’s problem
   body: An administrative order email did not show staff the product names, quantities and prices.

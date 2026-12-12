@@ -9,6 +9,10 @@ stack:
   - WooCommerce
   - Sober theme
 blocks:
+  - type: image
+    src: /media/projects/evko-sober-furniture-store/editorial-cover.webp
+    alt: "Illustration: Evko Store: Sober furniture storefront setup"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief
     body: Configure an existing store using the chosen demo, align categories across

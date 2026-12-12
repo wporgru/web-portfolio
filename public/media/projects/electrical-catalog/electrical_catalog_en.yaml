@@ -8,6 +8,10 @@ stack:
 - Web scraping
 - Data import
 blocks:
+- type: image
+  src: /media/projects/electrical-catalog/editorial-cover.webp
+  alt: "Illustration: Electrical equipment scraping and catalog restructuring"
+  caption: Editorial illustration, not a website screenshot.
 - type: text
   title: Supplier data and catalog structure
   body: The assignment was to continue scraping and importing an electrical-equipment catalog

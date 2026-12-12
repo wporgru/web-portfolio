@@ -9,6 +9,10 @@ stack:
   - Waitlist
   - Localization
 blocks:
+  - type: image
+    src: /media/projects/woocommerce-stock-waitlist-localization/editorial-cover.webp
+    alt: "Иллюстрация: Лист ожидания и русификация писем WooCommerce"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: Настроил подписку на отсутствующий товар и доработал письма магазина,
@@ -29,3 +33,6 @@ blocks:
     links:
       - label: "Предыдущий этап: импорт атрибутов и описаний"
         url: /showcase/woocommerce-excerpt-import-repair/
+  - type: text
+    title: "Наличие товара: что проверить"
+    body: "Проверьте письмо о поступлении товара на русском языке, включая тему, название варианта и ссылку возврата в магазин."

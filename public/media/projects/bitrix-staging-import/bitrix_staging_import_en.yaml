@@ -8,6 +8,10 @@ stack:
 - WooCommerce
 - CSV
 blocks:
+- type: image
+  src: /media/projects/bitrix-staging-import/editorial-cover.webp
+  alt: "Illustration: Importing products from 1C-Bitrix into WooCommerce staging"
+  caption: Editorial illustration, not a website screenshot.
 - type: text
   title: The starting brief
   body: The client supplied a 1C-Bitrix catalog CSV and a test WordPress/WooCommerce environment.

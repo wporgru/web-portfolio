@@ -13,6 +13,10 @@ stack:
   - Attribution
   - Automated tests
 blocks:
+  - type: image
+    src: /media/projects/admitad-order-click-reconciliation/editorial-cover.webp
+    alt: "Иллюстрация: Сверка партнёрских заказов с исходным кликом"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: В партнёрском отчёте видна покупка, но не всегда понятно, с какой страницы
@@ -37,3 +41,6 @@ blocks:
     links:
       - label: "Связанная работа: основной SEO-дашборд"
         url: /showcase/seo-dashboard/
+  - type: text
+    title: "Партнёрская витрина: что проверить"
+    body: "Сопоставьте заказ с исходным идентификатором клика и учтите задержку подтверждения. Не объединяйте заказы только по близкому времени."

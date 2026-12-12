@@ -11,6 +11,10 @@ stack:
   - TCP sockets
   - Windows automation
 blocks:
+  - type: image
+    src: /media/projects/whois-domain-availability-tool/editorial-cover.webp
+    alt: "Illustration: Local WHOIS domain status checker"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: A small Windows utility in the Antigravity workspace checks a batch of

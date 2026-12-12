@@ -9,6 +9,10 @@ stack:
   - UX writing
   - Локализация интерфейса
 blocks:
+  - type: image
+    src: /media/projects/goa-tours-interface-copy/editorial-cover.webp
+    alt: "Иллюстрация: Goa Tours: тексты поиска и пустой корзины"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Убрал расхождение между магазином и услугой
     body: >-
@@ -44,3 +48,6 @@ blocks:
     links:
       - label: "Другой этап Goa Tours: настройка Stripe"
         url: /showcase/goa-tours-stripe-setup/
+  - type: text
+    title: "Доработка сайта: что проверить"
+    body: "Введите в Goa Tours запрос без результатов. Подсказка к следующему действию должна отличаться от сообщения пустой корзины."

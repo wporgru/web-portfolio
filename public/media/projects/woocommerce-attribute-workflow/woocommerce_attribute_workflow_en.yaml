@@ -10,6 +10,10 @@ stack:
   - WP All Import
   - WP All Export
 blocks:
+  - type: image
+    src: /media/projects/woocommerce-attribute-workflow/editorial-cover.webp
+    alt: "Illustration: Designing a bulk WooCommerce attribute editing workflow"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: After a store restore, the client needed a safe way to consolidate product

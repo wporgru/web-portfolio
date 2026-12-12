@@ -34,3 +34,6 @@ blocks:
     links:
       - label: Объединение товарных таблиц CWZ и Artred
         url: /showcase/two-brand-catalog-merge/
+  - type: text
+    title: "Обработка данных: что проверить"
+    body: "Проверьте в WordPress строку Google Таблиц, где в ячейке есть переносы и ссылки. Убедитесь, что текст не разбился на несколько публикаций."

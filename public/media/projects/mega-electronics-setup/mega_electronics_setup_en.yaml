@@ -10,6 +10,10 @@ stack:
   - Elementor
   - Storefront
 blocks:
+  - type: image
+    src: /media/projects/mega-electronics-setup/editorial-cover.webp
+    alt: "Illustration: Configuring a WoodMart Mega Electronics storefront"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The client needed a configurable electronics storefront with navigation in

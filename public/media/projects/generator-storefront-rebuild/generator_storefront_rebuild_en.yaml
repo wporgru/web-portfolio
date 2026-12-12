@@ -9,6 +9,10 @@ stack:
   - Catalog filters
   - Storefront design
 blocks:
+  - type: image
+    src: /media/projects/generator-storefront-rebuild/editorial-cover.webp
+    alt: "Illustration: Restoring a generator storefront and its product pages"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The store needed its catalog page restored and a usable interface for

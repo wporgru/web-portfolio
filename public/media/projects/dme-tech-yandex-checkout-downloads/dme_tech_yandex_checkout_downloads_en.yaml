@@ -10,6 +10,10 @@ stack:
   - Digital downloads
   - Checkout
 blocks:
+  - type: image
+    src: /media/projects/dme-tech-yandex-checkout-downloads/editorial-cover.webp
+    alt: "Illustration: DME Tech: WooCommerce payments and file downloads"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Customers needed to order a digital file without creating an account, pay

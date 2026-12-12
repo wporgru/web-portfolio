@@ -9,6 +9,10 @@ stack:
   - Web scraping
   - Catalog import
 blocks:
+  - type: image
+    src: /media/projects/torin-fashion-import/editorial-cover.webp
+    alt: "Illustration: Torin Fashion: migrating a clothing assortment"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The new store needed a selected clothing assortment collected and loaded

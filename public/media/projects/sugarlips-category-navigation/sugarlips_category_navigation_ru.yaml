@@ -9,6 +9,10 @@ stack:
   - Product taxonomy
   - Navigation
 blocks:
+  - type: image
+    src: /media/projects/sugarlips-category-navigation/editorial-cover.webp
+    alt: "Иллюстрация: Sugarlips: меню на основе товарных категорий"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: После импорта ассортимента настроил меню так, чтобы пункты открывали
@@ -28,3 +32,6 @@ blocks:
     links:
       - label: "Предыдущий этап: импорт CSV поставщика"
         url: /showcase/sugarlips-supplier-csv-import/
+  - type: text
+    title: "Категории товаров: что проверить"
+    body: "Переместите тестовую категорию Sugarlips на другой уровень. Проверьте, отражается ли новое положение в меню автоматически."

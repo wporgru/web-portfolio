@@ -10,6 +10,10 @@ stack:
   - PHP
   - ChatGPT
 blocks:
+  - type: image
+    src: /media/projects/woodmart-category-tools/editorial-cover.webp
+    alt: "Illustration: Configuring a tool store and automating its categories"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: "A prepared product export needed a usable tool-store storefront:

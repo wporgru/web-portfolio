@@ -10,6 +10,10 @@ stack:
   - Yandex Metrica
   - SiteAnalyzer
 blocks:
+  - type: image
+    src: /media/projects/antique-store-media-regression/editorial-cover.webp
+    alt: "Illustration: Media optimization for an antiques store"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Improved oversized images and problematic storefront elements without

@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import sharp from 'sharp';
+import {buildCaseSharing} from './build-case-sharing.mjs';
 
 const root = 'public/media/projects';
 const output = 'public/media/previews';
@@ -45,6 +46,7 @@ for (const dir of (await fs.readdir(root, {withFileTypes:true})).filter(entry=>e
     manifest[src] = {width,height,cover:cover.url,variants,...(display?{display}:{})};
   }
 }
+await buildCaseSharing(manifest);
 await fs.mkdir('.astro', {recursive:true});
 await fs.writeFile('.astro/project-images.json',JSON.stringify(manifest));
 console.log(`Prepared portfolio covers and responsive images for ${Object.keys(manifest).length} originals.`);

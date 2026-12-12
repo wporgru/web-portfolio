@@ -8,6 +8,10 @@ stack:
   - Meta description
   - Content export
 blocks:
+  - type: image
+    src: /media/projects/prikhodko-content-metadata-export/editorial-cover.webp
+    alt: "Illustration: Prikhodko website text and metadata export"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief
     body: "The client needed page text and two distinct search metadata fields:

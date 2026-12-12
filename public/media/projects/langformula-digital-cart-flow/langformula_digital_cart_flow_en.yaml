@@ -11,6 +11,10 @@ stack:
   - PHP
   - CSS
 blocks:
+  - type: image
+    src: /media/projects/langformula-digital-cart-flow/editorial-cover.webp
+    alt: "Illustration: Langformula digital product cart flow"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Made the cart transition clearer for a digital product bought one copy at

@@ -9,6 +9,10 @@ stack:
   - Pickup points
   - Transactional email
 blocks:
+  - type: image
+    src: /media/projects/woocommerce-cart-cdek-pickup-recovery/editorial-cover.webp
+    alt: "Illustration: WooCommerce cart recovery and CDEK pickup setup"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: "Restored shopping in an existing store: adding a product had to work

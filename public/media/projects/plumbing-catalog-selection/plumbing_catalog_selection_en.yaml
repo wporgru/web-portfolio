@@ -10,6 +10,10 @@ stack:
   - Web scraping
   - Taxonomy
 blocks:
+  - type: image
+    src: /media/projects/plumbing-catalog-selection/editorial-cover.webp
+    alt: "Illustration: Selecting and importing a large plumbing catalog"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The store needed a selected assortment, not a copy of the entire supplier

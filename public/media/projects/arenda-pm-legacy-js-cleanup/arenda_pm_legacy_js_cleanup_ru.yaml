@@ -11,6 +11,10 @@ stack:
   - Contact Form 7
   - Playwright
 blocks:
+  - type: image
+    src: /media/projects/arenda-pm-legacy-js-cleanup/editorial-cover.webp
+    alt: "Иллюстрация: Аренда-ПМ: устранение ошибки JavaScript без потери аналитики"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Контекст и задача
     body: "На страницах сайта после взаимодействия появлялась ошибка JavaScript:
@@ -55,3 +59,6 @@ blocks:
     links:
       - label: "Связанный этап: ускорение мобильной главной"
         url: /showcase/arenda-pm-home-performance/
+  - type: text
+    title: "Как проверить события после исправления JavaScript?"
+    body: "После исправления JavaScript сделайте одно целевое действие. Проверьте, что Метрика по-прежнему получает событие ровно один раз."

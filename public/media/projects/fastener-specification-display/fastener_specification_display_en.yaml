@@ -10,6 +10,10 @@ stack:
   - WP All Import
   - Product attributes
 blocks:
+  - type: image
+    src: /media/projects/fastener-specification-display/editorial-cover.webp
+    alt: "Illustration: Restoring fastener specifications in WooCommerce"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Specifications were already present in the store admin but missing from

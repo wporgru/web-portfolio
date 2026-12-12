@@ -9,6 +9,10 @@ stack:
   - Catalog filters
   - WPBakery
 blocks:
+  - type: image
+    src: /media/projects/farkop-service-catalog-facets/editorial-cover.webp
+    alt: "Illustration: Farkop Service catalog and vehicle-brand filter"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Refined a towbar storefront by compacting subcategories, adjusting

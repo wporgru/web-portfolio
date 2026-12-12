@@ -10,6 +10,10 @@ stack:
   - XML
   - Product feeds
 blocks:
+  - type: image
+    src: /media/projects/tilda-yml-specifications/editorial-cover.webp
+    alt: "Illustration: Refining a Tilda YML product feed for Yandex"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: "Prepared a Tilda feed for upload to Yandex: the export contained product

@@ -8,6 +8,10 @@ stack:
 - Transactional email
 - Order management
 blocks:
+- type: image
+  src: /media/projects/woocommerce-admin-email-items/editorial-cover.webp
+  alt: "Иллюстрация: Состав заказа в письмах менеджеру WooCommerce"
+  caption: Иллюстрация к задаче, не снимок сайта.
 - type: text
   title: Задача магазина
   body: Административное уведомление о заказе не показывало менеджерам названия товаров, количества
@@ -32,3 +36,6 @@ blocks:
   links:
   - label: 'Следующий этап: штатные статусы заказов'
     url: /showcase/woocommerce-native-order-statuses/
+- type: text
+  title: "Письма WooCommerce: что проверить"
+  body: "Сверьте письмо менеджеру с заказом из двух позиций, одна из которых имеет вариацию и количество больше единицы."

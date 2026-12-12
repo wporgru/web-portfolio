@@ -9,6 +9,10 @@ stack:
   - API integration
   - Product data
 blocks:
+  - type: image
+    src: /media/projects/daichi-two-stage-catalog/editorial-cover.webp
+    alt: "Illustration: Importing the Daichi catalog through a two-part API"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: An HVAC storefront needed products and prices alongside specifications and

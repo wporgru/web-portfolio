@@ -9,6 +9,10 @@ stack:
   - XML
   - Product feeds
 blocks:
+  - type: image
+    src: /media/projects/coffee-machine-yml-model-tag/editorial-cover.webp
+    alt: "Illustration: Adding a model element to a coffee machine YML feed"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: "Corrected the feed structure: the recipient required a dedicated model

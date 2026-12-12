@@ -9,6 +9,10 @@ stack:
   - Checkout debugging
   - Guest-flow testing
 blocks:
+  - type: image
+    src: /media/projects/guest-cdek/editorial-cover.webp
+    alt: "Illustration: Boom Shop: fixing CDEK delivery quotes for shoppers"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: "The brief: delivery must work for shoppers, not just admins"
     body: "In December 2024, the cosmetics store Boom Shop needed CDEK shipping

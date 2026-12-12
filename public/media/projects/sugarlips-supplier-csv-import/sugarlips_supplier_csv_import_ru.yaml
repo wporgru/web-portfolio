@@ -9,6 +9,10 @@ stack:
   - Scheduled imports
   - Pricing rules
 blocks:
+  - type: image
+    src: /media/projects/sugarlips-supplier-csv-import/editorial-cover.webp
+    alt: "Иллюстрация: Импорт и обновление каталога Sugarlips"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: Подготовил CSV-импорт поставщика с согласованной наценкой и возможностью
@@ -29,3 +33,6 @@ blocks:
     links:
       - label: "Следующий этап: навигация по категориям"
         url: /showcase/sugarlips-category-navigation/
+  - type: text
+    title: "Как проверить повторную загрузку товаров из CSV?"
+    body: "Загрузите повторно небольшой CSV Sugarlips с одной изменённой строкой. Сравните обновлённые и неизменённые позиции."

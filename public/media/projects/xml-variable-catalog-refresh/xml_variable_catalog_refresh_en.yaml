@@ -9,6 +9,10 @@ stack:
   - Pricing
   - Product variants
 blocks:
+  - type: image
+    src: /media/projects/xml-variable-catalog-refresh/editorial-cover.webp
+    alt: "Illustration: XML import of variable products with markup rules"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Keeping variants distinct from parent products
     body: The supplier sent a variable assortment in XML. The estimate of about

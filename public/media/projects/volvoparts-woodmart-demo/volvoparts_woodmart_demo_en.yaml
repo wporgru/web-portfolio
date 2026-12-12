@@ -10,6 +10,10 @@ stack:
   - WoodMart
   - Hosting
 blocks:
+  - type: image
+    src: /media/projects/volvoparts-woodmart-demo/editorial-cover.webp
+    alt: "Illustration: Volvoparts starter storefront on WoodMart"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Prepared a parts storefront foundation using WoodMart Motorcycle. The demo

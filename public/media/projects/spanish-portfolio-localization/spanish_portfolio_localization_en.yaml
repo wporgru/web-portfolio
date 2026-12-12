@@ -9,6 +9,10 @@ stack:
   - Localization
   - Responsive layout
 blocks:
+  - type: image
+    src: /media/projects/spanish-portfolio-localization/editorial-cover.webp
+    alt: "Illustration: Spanish localization for a WordPress portfolio"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Enabled a second language and gave the site owner a repeatable workflow

@@ -10,6 +10,10 @@ stack:
   - Technical SEO
   - XML Sitemap
 blocks:
+  - type: image
+    src: /media/projects/hvac-store-index-audit/editorial-cover.webp
+    alt: "Illustration: Technical SEO for an HVAC equipment store"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Investigated how broken pagination, redundant archives and filter URLs

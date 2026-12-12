@@ -9,6 +9,10 @@ stack:
   - Elementor
   - Responsive design
 blocks:
+  - type: image
+    src: /media/projects/creatium-to-elementor-header/editorial-cover.webp
+    alt: "Illustration: Rebuilding a Creatium header in WordPress"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: What moved to Elementor
     body: >-

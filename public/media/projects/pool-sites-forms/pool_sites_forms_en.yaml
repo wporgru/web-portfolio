@@ -9,6 +9,10 @@ stack:
   - CSS
   - Forms
 blocks:
+  - type: image
+    src: /media/projects/pool-sites-forms/editorial-cover.webp
+    alt: "Illustration: Refining inquiry forms across a group of pool websites"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Several related sites needed improvements to inquiry forms, headers and

@@ -10,6 +10,10 @@ stack:
   - Affiliate links
   - UTM
 blocks:
+  - type: image
+    src: /media/projects/english-affiliate-storefront/editorial-cover.webp
+    alt: "Illustration: English-language affiliate storefront on WoodMart"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Prepared an English-language storefront with a blog and outbound partner

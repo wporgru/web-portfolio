@@ -9,6 +9,10 @@ stack:
   - Content moderation
   - Site handoff
 blocks:
+  - type: image
+    src: /media/projects/murmansk-culture-palace-site/editorial-cover.webp
+    alt: "Illustration: Murmansk regional palace of culture website"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Prepared a cultural institution website with events, performing groups and

@@ -10,6 +10,10 @@ stack:
   - Checkout
   - Digital downloads
 blocks:
+  - type: image
+    src: /media/projects/dme-tech-download-store-preparation/editorial-cover.webp
+    alt: "Illustration: DME Tech: preparing a digital download store"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Prepare an existing download store for online payments. The first stage

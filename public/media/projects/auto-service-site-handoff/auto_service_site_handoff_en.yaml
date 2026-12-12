@@ -6,6 +6,10 @@ stack:
   - Web Deployment
   - Documentation
 blocks:
+  - type: image
+    src: /media/projects/auto-service-site-handoff/editorial-cover.webp
+    alt: "Illustration: Auto repair website package and setup guide"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The client purchased a ready-made auto repair solution with instructions for installing it on their own hosting. They named autopartner52.ru when placing the order, but this does not establish that development, migration or publication of the existing site on that domain was requested or performed.

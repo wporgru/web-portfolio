@@ -9,6 +9,10 @@ stack:
   - WoodMart
   - Theme updates
 blocks:
+  - type: image
+    src: /media/projects/woodmart-theme-rebuild/editorial-cover.webp
+    alt: "Illustration: Updating WoodMart and rebuilding the header and footer"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: An old WoodMart version had accumulated errors, and some settings no

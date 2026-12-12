@@ -8,6 +8,10 @@ stack:
   - Avada
   - TLS
 blocks:
+  - type: image
+    src: /media/projects/avada-furniture-store-foundation/editorial-cover.webp
+    alt: "Illustration: Avada foundation for a furniture store"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The client wanted to launch a WordPress and WooCommerce furniture-store foundation using the ready-made Avada Architecture theme and visual editor. The brief included a templated storefront, catalog, cart, news and search, plus hosting and a custom domain. The client explicitly excluded product import, so this was not a promise of a fully populated shop with its complete assortment.

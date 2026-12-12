@@ -9,6 +9,10 @@ stack:
   - Navigation
   - Metadata
 blocks:
+  - type: image
+    src: /media/projects/salt-switch-editorial-blog/editorial-cover.webp
+    alt: "Иллюстрация: SALT SWITCH: блог и публикация англоязычных статей"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: "Задача: встроить редакционный раздел в действующий магазин"
     body: "В декабре 2021 года для SALT SWITCH требовалось опубликовать
@@ -39,3 +43,6 @@ blocks:
     links:
       - label: Исходный заказ и отзыв на Kwork
         url: https://kwork.ru/track?id=25105921
+  - type: text
+    title: "Разработка сайта на WordPress: что проверить"
+    body: "Откройте англоязычную статью SALT SWITCH из архива. Сравните оформление заголовка, цитат и встроенных ссылок с редактором."

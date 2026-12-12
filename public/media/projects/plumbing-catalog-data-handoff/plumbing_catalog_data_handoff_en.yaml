@@ -9,6 +9,10 @@ stack:
   - Product data
   - Taxonomy
 blocks:
+  - type: image
+    src: /media/projects/plumbing-catalog-data-handoff/editorial-cover.webp
+    alt: "Illustration: Preparing plumbing catalog data for import"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Prepared supplier data in an editable spreadsheet so the store could

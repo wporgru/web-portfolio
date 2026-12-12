@@ -9,6 +9,10 @@ stack:
   - Prodamus
   - Checkout
 blocks:
+  - type: image
+    src: /media/projects/prodamus-discount-repair/editorial-cover.webp
+    alt: "Иллюстрация: Исправление скидки WooCommerce для оплаты Prodamus"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: Кастомная скидка мешала согласованному сценарию оплаты. Нужно было
@@ -25,3 +29,6 @@ blocks:
     body: Клиент подтвердил нужное поведение и принял работу. Задача закрывала
       расчёт скидки; отдельного подтверждения банковского списания и всех
       комбинаций товаров нет.
+  - type: text
+    title: "Скидки WooCommerce: что проверить"
+    body: "Сопоставьте итог WooCommerce со скидкой и сумму в Prodamus. Повторите проверку для заказа без скидки."

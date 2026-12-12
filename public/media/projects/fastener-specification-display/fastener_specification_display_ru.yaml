@@ -10,6 +10,10 @@ stack:
   - WP All Import
   - Product attributes
 blocks:
+  - type: image
+    src: /media/projects/fastener-specification-display/editorial-cover.webp
+    alt: "Иллюстрация: Восстановление характеристик крепежа в WooCommerce"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: Характеристики уже были в административной части магазина, но покупатели
@@ -32,3 +36,6 @@ blocks:
     links:
       - label: "Следующий этап: фильтры каталога по характеристикам"
         url: /showcase/fastener-catalog-attribute-filters/
+  - type: text
+    title: "Атрибуты WooCommerce: что проверить"
+    body: "Найдите крепёж одного диаметра с разной длиной. Проверьте, что числа не поменялись местами при восстановлении характеристик."

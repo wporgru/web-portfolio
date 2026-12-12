@@ -11,6 +11,10 @@ stack:
   - CSV
   - Data normalization
 blocks:
+  - type: image
+    src: /media/projects/kabanchik-menu-data/editorial-cover.webp
+    alt: "Illustration: Kabanchik: 212 menu items extracted from DOCX and TXT"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Turned separate kitchen and bar documents into one spreadsheet-ready

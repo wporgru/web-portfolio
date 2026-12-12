@@ -44,7 +44,7 @@ const dateKey=(value:unknown)=>{
 <case-catalog>
   <form class="card case-search" role="search">
     <fieldset disabled>
-    <label>{ru?'Поиск по кейсам':'Search case studies'}<input type="search" name="q" maxlength="120" placeholder={ru?'Например, импорт или Dokan':'For example, import or Dokan'} /></label>
+    <label>{ru?'Поиск по кейсам':'Search case studies'}<input type="search" name="q" maxlength="120" placeholder={ru?'Импорт, СДЭК, SEO':'Import, Dokan, SEO'} /></label>
     <label>{ru?'Задача клиента':'Client need'}<select name="task"><option value="">{ru?'Все задачи':'All client needs'}</option>{taskOptions.map(group=><optgroup label={group.label}>
       {group.services.map(service=><option value={service.slug}>{service.label} ({service.count})</option>)}
     </optgroup>)}</select></label>
@@ -58,7 +58,7 @@ const dateKey=(value:unknown)=>{
   <p class="card" data-case-empty hidden>{ru?'Ничего не найдено. Попробуйте другое слово или сбросьте фильтры.':'No cases found. Try a different keyword or reset the filters.'}</p>
   <div class="grid" data-case-grid>
     {projects.map((p:any,i:number)=><div data-case={p.slug} data-date={dateKey(p.year)} data-tasks={projectTasks.get(p.slug)?.join(' ')}>
-      <ProjectCard project={p} eager={i===eagerIdx} t={t} lang={locale}/>
+      <ProjectCard project={p} eager={i<3} t={t} lang={locale}/>
     </div>)}
   </div>
 </case-catalog>
@@ -162,7 +162,7 @@ if(!customElements.get('case-catalog'))customElements.define('case-catalog',Case
 .case-search fieldset{display:flex;align-items:end;flex-wrap:wrap;gap:1rem;border:0;margin:0;padding:0;min-inline-size:0}
 .case-search label{display:grid;gap:.35rem;flex:1 1 210px;min-width:0}
 .case-search input,.case-search select{font:inherit;width:100%;min-width:0;padding:.55rem;color:var(--text);background:var(--card-bg);border:1px solid var(--border);border-radius:8px}
-.case-search option{background:#182438;color:white}
+.case-search option{background:white;color:var(--text)}
 .case-search output{padding:.55rem 0;color:var(--muted);min-inline-size:13.5ch}
 @media(max-width:650px){
   .case-search fieldset{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
@@ -174,4 +174,14 @@ if(!customElements.get('case-catalog'))customElements.define('case-catalog',Case
 }
 [data-case][hidden],[data-case-empty][hidden]{display:none}
 @media (scripting: none){.case-search{display:none}}
+
+.case-search{padding:18px 0;margin-bottom:32px;background:none;border:solid var(--border);border-width:1px 0;border-radius:0}
+.case-search fieldset{gap:14px}
+.case-search label{font-size:14px;flex-basis:155px;font-weight:550}
+.case-search input,.case-search select{border-radius:3px;height:44px;font-size:16px;font-weight:400}
+.case-search button{height:44px}
+.case-search output{font-size:14px}
+[data-case-grid]{gap:48px 28px;grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:1020px){[data-case-grid]{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){[data-case-grid]{grid-template-columns:1fr;gap:36px}}
 </style>

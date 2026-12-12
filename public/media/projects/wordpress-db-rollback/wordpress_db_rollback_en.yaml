@@ -8,6 +8,10 @@ stack:
   - Database recovery
   - RabbitLoader
 blocks:
+  - type: image
+    src: /media/projects/wordpress-db-rollback/editorial-cover.webp
+    alt: "Illustration: WordPress: restoring pages from backup and clearing cache"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: The rollback was done, but pages still looked wrong
     body: In January 2026, the owner of бассейн-химия.рф reported display problems

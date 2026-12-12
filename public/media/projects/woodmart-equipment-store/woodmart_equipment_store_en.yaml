@@ -9,6 +9,10 @@ stack:
   - WoodMart
   - PHP
 blocks:
+  - type: image
+    src: /media/projects/woodmart-equipment-store/editorial-cover.webp
+    alt: "Illustration: Adapting WoodMart for an equipment store"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Adapted a WoodMart storefront for equipment after its demo import stalled

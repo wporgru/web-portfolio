@@ -9,6 +9,10 @@ stack:
   - Product sets
   - Yandex Webmaster
 blocks:
+  - type: image
+    src: /media/projects/yandex-webmaster-trailer-feed-sets/editorial-cover.webp
+    alt: "Illustration: Trailer YML feed: repairing product sets for Yandex Webmaster"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Yandex Webmaster reported issues with product-to-set links and images. The

@@ -9,6 +9,10 @@ stack:
   - SEO metadata
   - Widget integration
 blocks:
+  - type: image
+    src: /media/projects/crypt-media-widget-import/editorial-cover.webp
+    alt: "Illustration: Crypt Media: page import with SEO metadata and widgets"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief
     body: Import cryptocurrency pages from a spreadsheet with agreed titles, URLs,

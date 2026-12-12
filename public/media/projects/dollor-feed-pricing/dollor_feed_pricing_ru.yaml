@@ -8,6 +8,10 @@ stack:
   - Supplier feed
   - SKU mapping
 blocks:
+  - type: image
+    src: /media/projects/dollor-feed-pricing/editorial-cover.webp
+    alt: "Иллюстрация: DOLLOR: импорт оборудования и обновление цен"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Когда импорт нельзя начинать с названий
     body: Заказчик уже завёл часть оборудования вручную, но названия в магазине и XML/YML
@@ -42,3 +46,6 @@ blocks:
     links:
       - label: Настройка импорта и обновления товаров
         url: /services/catalog-automation/
+  - type: text
+    title: "Обновление цен: что проверить"
+    body: "Сверьте новую цену оборудования DOLLOR после повторной загрузки. Проверьте, что вручную подготовленное описание осталось прежним."

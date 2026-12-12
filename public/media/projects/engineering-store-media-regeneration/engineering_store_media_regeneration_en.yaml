@@ -10,6 +10,10 @@ stack:
   - Media library
   - Thumbnails
 blocks:
+  - type: image
+    src: /media/projects/engineering-store-media-regeneration/editorial-cover.webp
+    alt: "Illustration: Media optimization for an engineering equipment store"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: "Prepared store images for compression without rewriting the entire media

@@ -9,6 +9,10 @@ stack:
   - Catalog export
   - Taplink
 blocks:
+  - type: image
+    src: /media/projects/woocommerce-taplink-export/editorial-cover.webp
+    alt: "Иллюстрация: Выгрузка каталога WooCommerce для Taplink"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: "Подготовил переносимый табличный комплект товаров: владельцу нужен был
@@ -24,3 +28,6 @@ blocks:
     title: Результат и проверка
     body: Клиент принял таблицу. Около 1 100 позиций — его оценка исходного объёма;
       работу нового магазина в Taplink в этом заказе не проверяли.
+  - type: text
+    title: "Товарный фид: что проверить"
+    body: "Сравните ссылки и цены в Taplink с карточками WooCommerce после обновления выгрузки."

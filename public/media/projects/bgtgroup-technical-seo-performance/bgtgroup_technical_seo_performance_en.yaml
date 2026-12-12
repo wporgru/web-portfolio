@@ -10,6 +10,10 @@ stack:
   - PageSpeed Insights
   - Technical SEO
 blocks:
+  - type: image
+    src: /media/projects/bgtgroup-technical-seo-performance/editorial-cover.webp
+    alt: "Illustration: BGT Group: technical SEO and site performance"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Repaired internal links and the sitemap for BGT Group and worked on

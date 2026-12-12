@@ -10,6 +10,10 @@ stack:
   - Invoices
   - Transactional email
 blocks:
+  - type: image
+    src: /media/projects/salt-switch-cross-border-checkout/editorial-cover.webp
+    alt: "Illustration: SALT SWITCH shipping and invoices across two stores"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Configured notifications, invoices and shipping for two existing SALT

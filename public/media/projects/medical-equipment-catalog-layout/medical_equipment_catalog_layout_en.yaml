@@ -9,6 +9,10 @@ stack:
   - Product dimensions
   - Search
 blocks:
+  - type: image
+    src: /media/projects/medical-equipment-catalog-layout/editorial-cover.webp
+    alt: "Illustration: Medical equipment catalog layout and dimensions"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Refined a medical equipment catalog so buyers could scan the assortment,

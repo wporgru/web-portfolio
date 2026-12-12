@@ -10,6 +10,10 @@ stack:
   - Checkout
   - Elementor
 blocks:
+  - type: image
+    src: /media/projects/sugarlips-boxberry-city-mapping/editorial-cover.webp
+    alt: "Illustration: Sugarlips: restoring Boxberry at checkout"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Restored shipping options in a store where none appeared after entering an

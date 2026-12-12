@@ -10,6 +10,10 @@ stack:
   - XML
   - Scheduled export
 blocks:
+  - type: image
+    src: /media/projects/belarus-aggregator-yml-feed/editorial-cover.webp
+    alt: "Иллюстрация: telek.by: YML-фид WooCommerce для Shop.by и Onliner.by"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: Нужно было передавать товарный каталог магазина telek.by белорусским
@@ -32,3 +36,6 @@ blocks:
     links:
       - label: Открыть исходный заказ на Kwork
         url: https://kwork.ru/track?id=30681905
+  - type: text
+    title: "YML-фид: что проверить"
+    body: "Проверьте одно предложение telek.by отдельно в Shop.by и Onliner.by. Принятие файла одной площадкой не гарантирует его приём другой."

@@ -8,6 +8,10 @@ stack:
   - Cream Magazine
   - News publishing
 blocks:
+  - type: image
+    src: /media/projects/skyruss-news-site-foundation/editorial-cover.webp
+    alt: "Illustration: Skyruss: moving a news site from Bitrix24 to WordPress"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The skyruss.ru domain needed WordPress and the free Cream Magazine theme

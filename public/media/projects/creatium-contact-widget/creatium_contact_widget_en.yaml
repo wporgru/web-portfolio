@@ -7,6 +7,10 @@ stack:
   - Creatium
   - Widgets
 blocks:
+  - type: image
+    src: /media/projects/creatium-contact-widget/editorial-cover.webp
+    alt: "Illustration: Adding a contact widget to an existing Creatium site"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Visitors needed a visible way to start a conversation, without migrating

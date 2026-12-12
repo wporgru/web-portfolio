@@ -8,6 +8,10 @@ stack:
   - Service pages
   - Information architecture
 blocks:
+  - type: image
+    src: /media/projects/cargoterra-service-pages/editorial-cover.webp
+    alt: "Illustration: CargoTerra: structuring a freight services website"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The freight company needed a service structure that took visitors from the

@@ -8,6 +8,10 @@ stack:
   - Shortcodes
   - Product templates
 blocks:
+  - type: image
+    src: /media/projects/woocommerce-product-template-training/editorial-cover.webp
+    alt: "Illustration: WooCommerce product templates: setup and handover"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The store owner planned to commission landing pages for selected products over time while keeping standard product pages for the rest of the catalog. The need was not a catalog-wide redesign, but a manageable way to assign a custom template and compose content sections. Information panels and a future review section were also discussed, but a completed series of pages was not part of this consultation.

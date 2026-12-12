@@ -9,6 +9,10 @@ stack:
   - Stripe
   - Payment setup
 blocks:
+  - type: image
+    src: /media/projects/goa-tours-stripe-setup/editorial-cover.webp
+    alt: "Illustration: Stripe setup for the Goa Tours storefront"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Configured the payment extension for an existing WooCommerce store. The

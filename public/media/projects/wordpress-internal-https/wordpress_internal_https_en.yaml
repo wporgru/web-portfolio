@@ -9,6 +9,10 @@ stack:
   - HTTPS
   - Internal links
 blocks:
+  - type: image
+    src: /media/projects/wordpress-internal-https/editorial-cover.webp
+    alt: "Illustration: Fixing internal HTTP links on a WordPress site"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Pages were served over HTTPS, but internal links pointed to HTTP

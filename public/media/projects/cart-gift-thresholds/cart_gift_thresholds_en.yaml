@@ -8,6 +8,10 @@ stack:
   - Cart rules
   - Promotions
 blocks:
+  - type: image
+    src: /media/projects/cart-gift-thresholds/editorial-cover.webp
+    alt: "Illustration: WooCommerce: changing gift thresholds in a delivery store cart"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: New terms for a sushi gift promotion
     body: In January 2024, sushi-panda15.ru needed an adjustment to an active

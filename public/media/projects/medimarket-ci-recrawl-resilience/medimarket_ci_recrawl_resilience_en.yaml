@@ -13,6 +13,10 @@ stack:
   - Yandex Webmaster
   - CI/CD
 blocks:
+  - type: image
+    src: /media/projects/medimarket-ci-recrawl-resilience/editorial-cover.webp
+    alt: "Illustration: MediMarket24: keeping releases running through API outages"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: A daily catalog update in GitHub Actions appeared to fail even though the

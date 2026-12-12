@@ -10,6 +10,10 @@ stack:
   - UI integration
   - Editor handoff
 blocks:
+  - type: image
+    src: /media/projects/wordpress-callback-form-setup/editorial-cover.webp
+    alt: "Illustration: WordPress callback form: launch button and configuration"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The homepage needed a visible button that opened a callback request form.

@@ -8,6 +8,10 @@ stack:
   - JavaScript
   - Forms
 blocks:
+  - type: image
+    src: /media/projects/form-confirmation-recovery/editorial-cover.webp
+    alt: "Illustration: Restoring WordPress form submission feedback"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: After a plugin update, the success message disappeared. A visitor could

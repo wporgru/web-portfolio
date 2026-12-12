@@ -10,6 +10,10 @@ stack:
   - Hosting handoff
   - Site URLs
 blocks:
+  - type: image
+    src: /media/projects/forsage-wordpress-domain-handoff/editorial-cover.webp
+    alt: "Illustration: Forsage: moving a ready-made WordPress site to a new domain"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The auto repair business needed a ready-made site it could host and edit

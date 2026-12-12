@@ -9,6 +9,10 @@ stack:
   - PHP 8
   - Responsive layout
 blocks:
+  - type: image
+    src: /media/projects/php8-layout-repair/editorial-cover.webp
+    alt: "Illustration: Upgrading WordPress to PHP 8 and repairing layout"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The client needed to upgrade the runtime without losing a working catalog.

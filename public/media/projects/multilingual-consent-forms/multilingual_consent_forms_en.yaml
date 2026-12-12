@@ -8,6 +8,10 @@ stack:
   - Localization
   - Forms
 blocks:
+  - type: image
+    src: /media/projects/multilingual-consent-forms/editorial-cover.webp
+    alt: "Illustration: Consent and policy links in multilingual forms"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Three language versions needed approved consent text and policy links

@@ -8,6 +8,10 @@ stack:
   - Filter Everything Pro
   - Technical SEO
 blocks:
+  - type: image
+    src: /media/projects/champs-catalog-structure/editorial-cover.webp
+    alt: "Illustration: Catalog structure, filters and URLs for the Champs store"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Demo pages and navigation issues remained after theme setup. The store

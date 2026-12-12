@@ -8,6 +8,10 @@ stack:
   - Elementor
   - Yandex Maps
 blocks:
+  - type: image
+    src: /media/projects/taxi-vehicle-booking/editorial-cover.webp
+    alt: "Illustration: Vehicle selection form for Silver Park Taxi"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Improved the transfer enquiry so the team could tell which car the visitor

@@ -9,6 +9,10 @@ stack:
   - Taxonomy
   - Catalog filters
 blocks:
+  - type: image
+    src: /media/projects/lighting-catalog-navigation/editorial-cover.webp
+    alt: "Illustration: Navigation and filters for a large lighting catalog"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Configured sidebar categories, section filters and readable styles for a

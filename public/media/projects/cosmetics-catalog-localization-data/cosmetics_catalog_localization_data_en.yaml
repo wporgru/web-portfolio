@@ -9,6 +9,10 @@ stack:
   - Localization
   - Product data
 blocks:
+  - type: image
+    src: /media/projects/cosmetics-catalog-localization-data/editorial-cover.webp
+    alt: "Illustration: Cosmetics catalog spreadsheet for Italian localization"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Prepared an editable cosmetics catalog for translation, with original

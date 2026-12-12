@@ -10,6 +10,10 @@ stack:
   - Filters
   - Product variants
 blocks:
+  - type: image
+    src: /media/projects/construction-catalog-variants/editorial-cover.webp
+    alt: "Illustration: Building supply catalog with variants, filters and search"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: A selected supplier assortment needed to become a usable storefront.

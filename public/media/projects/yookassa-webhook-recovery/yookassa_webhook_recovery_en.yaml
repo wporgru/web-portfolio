@@ -9,6 +9,10 @@ stack:
   - Webhooks
   - Transactional email
 blocks:
+  - type: image
+    src: /media/projects/yookassa-webhook-recovery/editorial-cover.webp
+    alt: "Illustration: YooKassa + WooCommerce: restoring payment statuses and emails"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: When payment succeeds but the store does not see it
     body: "In October 2023, the owner of sushi-panda15.ru faced a gap between the

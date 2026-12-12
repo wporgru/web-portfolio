@@ -10,6 +10,10 @@ stack:
   - Catalog filters
   - Coupons
 blocks:
+  - type: image
+    src: /media/projects/sewing-shop-sku-search-filters/editorial-cover.webp
+    alt: "Иллюстрация: Поиск по артикулу и фильтры магазина швейной техники"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: После загрузки ассортимента покупателю нужно было находить нужную модель
@@ -34,3 +38,6 @@ blocks:
     links:
       - label: "Первый этап: страницы брендов и карточки"
         url: /showcase/sewing-shop-brand-product-pages/
+  - type: text
+    title: "Фильтры товаров: что проверить"
+    body: "Найдите швейную машину по полному артикулу и через параметры. Сравните, ведут ли оба маршрута к одной карточке."

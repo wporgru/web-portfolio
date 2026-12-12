@@ -11,6 +11,10 @@ stack:
   - Data normalization
   - Product feeds
 blocks:
+  - type: image
+    src: /media/projects/ramprices-memory-offer-normalization/editorial-cover.webp
+    alt: "Illustration: RamPrices: memory catalog and offer matching"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Adapted the price-comparison platform to memory products. A matching brand

@@ -41,3 +41,6 @@ blocks:
     links:
       - label: Открыть страницу проекта
         url: https://faetonclean.ru/arenda-polomoechnoy-mashiny/
+  - type: text
+    title: "Восстановление WordPress: что проверить"
+    body: "Откройте в «Фаэтоне» категорию аренды и карточку машины по старой ссылке. Проверьте, можно ли из карточки перейти к заявке."

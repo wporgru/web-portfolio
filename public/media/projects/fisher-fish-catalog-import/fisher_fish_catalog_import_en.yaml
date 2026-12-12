@@ -8,6 +8,10 @@ stack:
   - CSV
   - Product data
 blocks:
+  - type: image
+    src: /media/projects/fisher-fish-catalog-import/editorial-cover.webp
+    alt: "Illustration: Fisher Fish: fishing catalog and category import"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief
     body: Import selected products from four brands while preserving a useful model

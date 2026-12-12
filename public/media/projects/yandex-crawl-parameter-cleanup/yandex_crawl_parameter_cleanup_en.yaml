@@ -10,6 +10,10 @@ stack:
   - Clean-param
   - Metadata
 blocks:
+  - type: image
+    src: /media/projects/yandex-crawl-parameter-cleanup/editorial-cover.webp
+    alt: "Illustration: Cleaning up redundant URLs in Yandex Webmaster"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Refined a store’s search configuration to address parameter URLs and a

@@ -10,6 +10,10 @@ stack:
   - Local shipping
   - Pickup
 blocks:
+  - type: image
+    src: /media/projects/woocommerce-delivery-hidden-fields-conflict/editorial-cover.webp
+    alt: "Illustration: Diagnosing missing delivery options in WooCommerce"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Shipping disappeared while the checkout form was being simplified.

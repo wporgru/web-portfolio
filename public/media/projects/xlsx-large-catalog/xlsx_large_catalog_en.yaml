@@ -10,6 +10,10 @@ stack:
   - SKU
   - Product media
 blocks:
+  - type: image
+    src: /media/projects/xlsx-large-catalog/editorial-cover.webp
+    alt: "Illustration: Importing more than 15,000 WooCommerce items from XLSX"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: A large assortment needed to be imported with images without manually

@@ -43,3 +43,6 @@ blocks:
     links:
       - label: "Связанная работа: локализация мегаменю"
         url: /showcase/nomad-english-megamenu-localization/
+  - type: text
+    title: "Вёрстка по макету Figma: что проверить"
+    body: "Сравните Digital Nomad с макетами Figma на контрольных ширинах, а затем между ними. Именно там чаще проявляются неудачные переносы."

@@ -9,6 +9,10 @@ stack:
   - Catalog migration
   - Notifications
 blocks:
+  - type: image
+    src: /media/projects/wordpress-posts-to-woocommerce-catalog/editorial-cover.webp
+    alt: "Illustration: Moving a WordPress post catalog to WooCommerce"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Moved a catalog from ordinary WordPress posts to WooCommerce products on a

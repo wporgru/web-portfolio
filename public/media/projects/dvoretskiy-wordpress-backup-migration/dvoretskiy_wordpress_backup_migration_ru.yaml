@@ -10,6 +10,10 @@ stack:
   - Database restore
   - Hosting migration
 blocks:
+  - type: image
+    src: /media/projects/dvoretskiy-wordpress-backup-migration/editorial-cover.webp
+    alt: "Иллюстрация: «Дворецкий»: перенос строительного сайта из резервной копии"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: "Для строительного сайта нужно было развернуть резервную копию и настроить
@@ -30,3 +34,6 @@ blocks:
     links:
       - label: "Связанный заказ: разработка строительного сайта «Дворецкий»"
         url: /showcase/dvoretskiy-construction-wordpress/
+  - type: text
+    title: "Резервная копия сайта: что проверить"
+    body: "После восстановления «Дворецкого» сравните последнюю публикацию и дату архива. Убедитесь, что доступны изображения из старых проектов."

@@ -12,6 +12,10 @@ stack:
   - Responsive images
   - Playwright
 blocks:
+  - type: image
+    src: /media/projects/portfolio-responsive-image-optimization/editorial-cover.webp
+    alt: "Illustration: Reducing heavy portfolio screenshot downloads"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: My Astro portfolio already served smaller variants, but a high-density

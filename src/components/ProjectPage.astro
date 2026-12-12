@@ -20,8 +20,8 @@ import Breadcrumbs from './Breadcrumbs.astro';
 
 const { data, showcaseHref, langLinks, lang, relatedCases = [], slug } = Astro.props;
 const highlight = caseHighlights[slug]?.[lang === 'en' ? 'en' : 'ru'];
-const ogImage = slug === '78-dosok' ? '/media/sharing/78-dosok-'+lang+'.png' : undefined;
-const ogImageAlt = ogImage ? (lang==='ru'?'78 Досок — полный редизайн интернет-магазина':'78 Dosok — full online store redesign') : undefined;
+const ogImage = slug === '78-dosok' ? '/media/sharing/78-dosok-'+lang+'.png' : '/media/previews/share-'+slug+'-'+lang+'.png';
+const ogImageAlt = slug==='78-dosok' ? (lang==='ru'?'78 Досок — полный редизайн интернет-магазина':'78 Dosok — full online store redesign') : data.title;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const linkedServices = services.filter(service => service.cases.includes(slug));
 const ru = lang === 'ru';
@@ -30,7 +30,7 @@ const authorName = ru ? 'Олег Тишин' : 'Oleg Tishin';
 // LCP: the first image block is very likely the hero shot right under the
 // title — load it eagerly instead of the lazy default every other image
 // block uses (same reasoning as ProjectCard's eager showcase-cover).
-const blocks = data.blocks ?? [];
+const blocks = (data.blocks ?? []).filter(block => block.type !== 'text' || !block.body || block.body !== (highlight || data.tagline) || block.bullets?.length || block.links?.length);
 const articleImage = blocks.find(block => block.type === 'image' &&
   (slug !== '78-dosok' || block.anchor === 'after-redesign') &&
   block.src?.startsWith('/media/projects/'))?.src;
@@ -137,7 +137,7 @@ const pageTitle = projectTitle === 'CV Hub' ? 'CV Hub' : `${projectTitle} — WP
   {blocks.map((block: any) => {
     if (block.type === 'divider') return <Divider />;
     if (block.type === 'text')    return <TextBlock  {...block} />;
-    if (block.type === 'image')   return <ImageBlock lang={lang} {...block} eager={false} />;
+    if (block.type === 'image')   return <ImageBlock lang={lang} {...block} eager={block===blocks[0]} />;
     if (block.type === 'video')   return <VideoBlock {...block} />;
     if (block.type === 'code')    return <CodeBlock   {...block} />;
     return null;
@@ -260,7 +260,7 @@ const pageTitle = projectTitle === 'CV Hub' ? 'CV Hub' : `${projectTitle} — WP
     flex-wrap: wrap;
   }
   .project-page__nav a:first-child{background:none;border:0;padding-inline:0;color:var(--muted)}
-  .project-page__nav a[href="#enquiry"]{background:var(--accent);color:#102016;border:0;border-radius:8px}
+  .project-page__nav a[href="#enquiry"]{background:var(--accent);color:white;border:0;border-radius:8px}
   @media(max-width:480px){
     .project-page__nav{gap:12px}
     .project-page__nav .btn{font-size:14px;padding-block:9px}
@@ -273,6 +273,7 @@ const pageTitle = projectTitle === 'CV Hub' ? 'CV Hub' : `${projectTitle} — WP
     gap: 12px;
   }
 
+  .project-page__header p{margin:0}
   .project-page__meta {
     display: flex;
     gap: 6px;

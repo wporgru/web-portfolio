@@ -9,6 +9,10 @@ stack:
   - WordPress
   - Media
 blocks:
+  - type: image
+    src: /media/projects/catalog-thumbnail-disk/editorial-cover.webp
+    alt: "Illustration: Managing thumbnail growth in a large WooCommerce catalog"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: After a catalog import, generated copies of product images began filling

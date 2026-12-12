@@ -12,6 +12,10 @@ stack:
   - Responsive images
   - Playwright
 blocks:
+  - type: image
+    src: /media/projects/portfolio-responsive-image-optimization/editorial-cover.webp
+    alt: "Иллюстрация: Как я облегчил тяжёлые снимки в портфолио"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: "В собственном портфолио на Astro компактные версии уже были, но на экране
@@ -43,3 +47,6 @@ blocks:
     links:
       - label: Кейс «Цветник» с оптимизированным снимком
         url: /showcase/cvetnik-widget/
+  - type: text
+    title: "Обработка изображений: что проверить"
+    body: "Сравните объём загрузки на одинаковом экране и DPR. Откройте изображение по клику и убедитесь, что доступен оригинал, а не увеличенное превью."

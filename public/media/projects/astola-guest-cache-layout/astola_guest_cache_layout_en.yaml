@@ -10,6 +10,10 @@ stack:
   - Guest QA
   - Technical SEO
 blocks:
+  - type: image
+    src: /media/projects/astola-guest-cache-layout/editorial-cover.webp
+    alt: "Illustration: Astola: repairing the logged-out layout"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Fixed a layout problem visible to ordinary visitors. Checking from the

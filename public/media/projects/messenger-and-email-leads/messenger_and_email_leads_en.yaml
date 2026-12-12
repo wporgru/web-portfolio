@@ -10,6 +10,10 @@ stack:
   - VK
   - Forms
 blocks:
+  - type: image
+    src: /media/projects/messenger-and-email-leads/editorial-cover.webp
+    alt: "Illustration: Replacing a contact widget and restoring an inquiry form"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: "The site needed updated contact options and a working inquiry form. These

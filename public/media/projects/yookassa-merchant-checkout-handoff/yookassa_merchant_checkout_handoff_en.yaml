@@ -9,6 +9,10 @@ stack:
   - Checkout
   - Payment QA
 blocks:
+  - type: image
+    src: /media/projects/yookassa-merchant-checkout-handoff/editorial-cover.webp
+    alt: "Illustration: YooKassa + WooCommerce: gateway setup and checkout test"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Connecting payments to an existing store
     body: "In June 2023, the owner of neftegazshop.ru was completing registration

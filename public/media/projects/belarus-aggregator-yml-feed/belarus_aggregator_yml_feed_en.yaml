@@ -10,6 +10,10 @@ stack:
   - XML
   - Scheduled export
 blocks:
+  - type: image
+    src: /media/projects/belarus-aggregator-yml-feed/editorial-cover.webp
+    alt: "Illustration: telek.by: WooCommerce YML feeds for Shop.by and Onliner.by"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The telek.by product catalogue needed to be supplied to Belarusian

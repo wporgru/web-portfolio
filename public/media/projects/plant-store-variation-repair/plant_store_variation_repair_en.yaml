@@ -10,6 +10,10 @@ stack:
   - PHP
   - CAPTCHA
 blocks:
+  - type: image
+    src: /media/projects/plant-store-variation-repair/editorial-cover.webp
+    alt: "Illustration: Repairing product variations and signup in a plant store"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: A plant store could no longer reliably edit product variations. The client

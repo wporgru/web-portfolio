@@ -8,6 +8,10 @@ stack:
   - Google Search Console
   - Technical SEO
 blocks:
+  - type: image
+    src: /media/projects/pariscoiff-mobile-onpage-seo/editorial-cover.webp
+    alt: "Illustration: Pariscoiff on-page SEO and mobile refinements"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Close gaps in the WooCommerce store's on-page SEO setup and refine mobile headings and navigation based on client review.

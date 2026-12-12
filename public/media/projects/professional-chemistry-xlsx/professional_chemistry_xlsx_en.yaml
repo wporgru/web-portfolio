@@ -9,6 +9,10 @@ stack:
   - XLSX
   - Product data
 blocks:
+  - type: image
+    src: /media/projects/professional-chemistry-xlsx/editorial-cover.webp
+    alt: "Illustration: Professional cleaning products: catalog extraction and cleanup"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief
     body: Extract professional cleaning product data, separate product records from

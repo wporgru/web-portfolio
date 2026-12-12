@@ -11,6 +11,10 @@ stack:
 - cron
 - Backup automation
 blocks:
+- type: image
+  src: /media/projects/klimat-profi-backup-automation/editorial-cover.webp
+  alt: "Illustration: Klimat Profi: automated website and database backups"
+  caption: Editorial illustration, not a website screenshot.
 - type: text
   title: Brief and constraints
   body: The store needed regular unattended backups without uncontrolled accumulation of large

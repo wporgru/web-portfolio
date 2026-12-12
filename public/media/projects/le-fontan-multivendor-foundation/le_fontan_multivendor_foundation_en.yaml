@@ -10,6 +10,10 @@ stack:
   - Multivendor
   - Seller onboarding
 blocks:
+  - type: image
+    src: /media/projects/le-fontan-multivendor-foundation/editorial-cover.webp
+    alt: "Illustration: Le Fontan multivendor store foundation"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Prepared the first stage of a store intended to let third-party sellers

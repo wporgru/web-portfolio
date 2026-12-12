@@ -8,6 +8,10 @@ stack:
   - Responsive video
   - Navigation
 blocks:
+  - type: image
+    src: /media/projects/transport-site-media-repair/editorial-cover.webp
+    alt: "Illustration: Responsive video and navigation on a transport website"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Repaired a live transport site’s video layout, service and fleet icons and

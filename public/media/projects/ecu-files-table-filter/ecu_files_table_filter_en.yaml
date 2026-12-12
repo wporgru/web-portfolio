@@ -9,6 +9,10 @@ stack:
   - Excel
   - Catalog filters
 blocks:
+  - type: image
+    src: /media/projects/ecu-files-table-filter/editorial-cover.webp
+    alt: "Illustration: ECU file catalog with a horizontal filter"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Prepared a table-based digital catalog so buyers could compare rows and

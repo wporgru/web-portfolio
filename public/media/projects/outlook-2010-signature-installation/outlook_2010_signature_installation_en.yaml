@@ -9,6 +9,10 @@ stack:
   - CSS
   - Outlook
 blocks:
+  - type: image
+    src: /media/projects/outlook-2010-signature-installation/editorial-cover.webp
+    alt: "Illustration: HTML signature and Outlook 2010 installation support"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Refined the layout
     body: I built an editable signature using the supplied logo and reference. I

@@ -8,6 +8,10 @@ stack:
   - WooCommerce
   - Product URLs
 blocks:
+  - type: image
+    src: /media/projects/drivejet-woocommerce-homepage/editorial-cover.webp
+    alt: "Illustration: DriveJet: homepage and URLs for an existing store"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief
     body: Improve an existing dual-control pedal store and display its product on

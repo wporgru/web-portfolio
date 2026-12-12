@@ -13,6 +13,10 @@ stack:
   - SHA-256
   - GitHub Actions
 blocks:
+  - type: image
+    src: /media/projects/medimarket-image-fallback-recovery/editorial-cover.webp
+    alt: "Illustration: MediMarket24: restoring 120 catalog images"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Catalog images disappeared when a supplier was temporarily unavailable.

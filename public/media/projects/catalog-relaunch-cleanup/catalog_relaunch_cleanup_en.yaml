@@ -8,6 +8,10 @@ stack:
   - WordPress
   - Database cleanup
 blocks:
+  - type: image
+    src: /media/projects/catalog-relaunch-cleanup/editorial-cover.webp
+    alt: "Illustration: Preparing a WooCommerce store for a catalog relaunch"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The store was moving to a new supplier catalog. Before importing it, the

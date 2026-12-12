@@ -8,6 +8,10 @@ stack:
   - Responsive CSS
   - E-commerce
 blocks:
+  - type: image
+    src: /media/projects/medical-catalog-mobile-thumbnails/editorial-cover.webp
+    alt: "Illustration: Medical equipment catalog: import and mobile thumbnails"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief
     body: Import the supplied medical equipment catalog and fix oversized product

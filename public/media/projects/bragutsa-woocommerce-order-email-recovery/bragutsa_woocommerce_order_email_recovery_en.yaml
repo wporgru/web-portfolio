@@ -9,6 +9,10 @@ stack:
   - Order emails
   - Delivery diagnostics
 blocks:
+  - type: image
+    src: /media/projects/bragutsa-woocommerce-order-email-recovery/editorial-cover.webp
+    alt: "Illustration: Bragutsa: restoring new-order emails for store staff"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Staff had to open WordPress manually to find new orders and review their

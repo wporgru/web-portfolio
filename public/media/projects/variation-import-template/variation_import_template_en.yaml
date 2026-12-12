@@ -8,6 +8,10 @@ stack:
   - WP All Import
   - SKU
 blocks:
+  - type: image
+    src: /media/projects/variation-import-template/editorial-cover.webp
+    alt: "Illustration: SKU-based WooCommerce variation import template"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The source lacked links between parent products and variations. Repeat

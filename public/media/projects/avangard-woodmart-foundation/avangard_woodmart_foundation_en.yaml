@@ -9,6 +9,10 @@ stack:
   - WooCommerce
   - WoodMart
 blocks:
+  - type: image
+    src: /media/projects/avangard-woodmart-foundation/editorial-cover.webp
+    alt: "Illustration: Setting up an Avangard Plus store on WoodMart"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The client needed a working storefront foundation ready for its own

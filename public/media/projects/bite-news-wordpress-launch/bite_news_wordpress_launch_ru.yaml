@@ -30,3 +30,6 @@ blocks:
     src: /media/projects/bite-news-wordpress-launch/historical-first-screen.webp
     alt: Тёмный первый экран Bite News
     caption: Первый экран из исторической карточки Kwork. Это не снимок всего сайта.
+  - type: text
+    title: "Разработка сайта на WordPress: что проверить"
+    body: "Проверьте читаемость длинной новости Bite News в тёмной теме, включая подписи к фото и ссылки внутри текста."

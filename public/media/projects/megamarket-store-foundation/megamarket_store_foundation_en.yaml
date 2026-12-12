@@ -10,6 +10,10 @@ stack:
   - DNS
   - SSL
 blocks:
+  - type: image
+    src: /media/projects/megamarket-store-foundation/editorial-cover.webp
+    alt: "Illustration: Preparing a WoodMart Megamarket store with SSL"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The client needed a store foundation on their own domain that could be

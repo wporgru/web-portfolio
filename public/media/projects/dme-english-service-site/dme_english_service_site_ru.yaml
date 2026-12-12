@@ -8,6 +8,10 @@ stack:
   - Архитектура услуг
   - Англоязычный интерфейс
 blocks:
+  - type: image
+    src: /media/projects/dme-english-service-site/editorial-cover.webp
+    alt: "Иллюстрация: DME Repair Service: англоязычный сайт dme.kz"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Что показывает опубликованная работа
     body: На главной dme.kz посетитель видит профиль сервиса и контакты, затем может перейти к
@@ -40,3 +44,6 @@ blocks:
     links:
       - label: Сайт услуг SMD на WordPress
         url: /showcase/smd-wix-wordpress-service-site/
+  - type: text
+    title: "Сайт услуг: что проверить"
+    body: "Проверьте англоязычную заявку DME от описания ремонта до ответа формы. Системные сообщения легко пропустить при переводе."

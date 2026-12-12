@@ -11,6 +11,10 @@ stack:
   - SEO migration
   - Playwright
 blocks:
+  - type: image
+    src: /media/projects/megawatt-service-template-migration/editorial-cover.webp
+    alt: "Иллюстрация: Мегаватт: перенос 136 коммерческих страниц WordPress"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: На тестовой копии нужно было отделить коммерческие услуги от статей и
@@ -57,3 +61,6 @@ blocks:
     links:
       - label: "Похожая работа: перенос материалов и настройка редиректов"
         url: /showcase/megawatt-content/
+  - type: text
+    title: "Как проверить перенос услуг на новый шаблон?"
+    body: "Для 136 услуг «Мегаватта» выберите для проверки самую длинную, самую короткую и страницу без иллюстрации. Они по-разному нагружают шаблон."

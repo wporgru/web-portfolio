@@ -10,6 +10,10 @@ stack:
 - Cron
 - CyrLitera
 blocks:
+- type: image
+  src: /media/projects/breez-api-catalog/editorial-cover.webp
+  alt: "Illustration: Importing 2,744 Breez products via API into WooCommerce"
+  caption: Editorial illustration, not a website screenshot.
 - type: text
   title: Brief and data source
   body: An existing climate-equipment store needed the Breez range imported through the official

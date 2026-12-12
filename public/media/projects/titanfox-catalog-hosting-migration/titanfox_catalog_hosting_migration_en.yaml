@@ -9,6 +9,10 @@ stack:
   - Product filters
   - PHP
 blocks:
+  - type: image
+    src: /media/projects/titanfox-catalog-hosting-migration/editorial-cover.webp
+    alt: "Illustration: Titanfox catalog navigation and hosting migration"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The existing knife store needed a clearer homepage and catalog, better navigation across product groups, and investigation of slow loading. This was a series of changes to a live WooCommerce store, not a ground-up build. A different store was mentioned by the client as a reference and is not presented as work delivered here.

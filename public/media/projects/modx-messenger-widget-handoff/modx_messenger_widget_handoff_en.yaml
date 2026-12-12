@@ -9,6 +9,10 @@ stack:
   - Messenger widget
   - Implementation handoff
 blocks:
+  - type: image
+    src: /media/projects/modx-messenger-widget-handoff/editorial-cover.webp
+    alt: "Illustration: MODX messenger widget: code and setup instructions for the client team"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The client wanted a contact widget for an existing MODX Revolution

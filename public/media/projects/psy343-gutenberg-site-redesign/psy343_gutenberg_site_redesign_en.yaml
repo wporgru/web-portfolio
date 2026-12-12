@@ -12,6 +12,10 @@ stack:
   - SVG
   - Contact Form 7
 blocks:
+  - type: image
+    src: /media/projects/psy343-gutenberg-site-redesign/editorial-cover.webp
+    alt: "Illustration: Redesigning a psychologist’s website with Gutenberg"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Rebuilt the staging version of a private practice website. Visitors needed

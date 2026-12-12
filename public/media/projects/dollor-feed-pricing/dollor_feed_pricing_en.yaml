@@ -8,6 +8,10 @@ stack:
   - Supplier feed
   - SKU mapping
 blocks:
+  - type: image
+    src: /media/projects/dollor-feed-pricing/editorial-cover.webp
+    alt: "Illustration: DOLLOR: importing equipment and updating prices"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Why product names were not a safe match key
     body: Some equipment had already been entered manually, but store and supplier XML/YML names

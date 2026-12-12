@@ -10,6 +10,10 @@ stack:
   - One-click checkout
   - Consultation forms
 blocks:
+  - type: image
+    src: /media/projects/voblachke-woocommerce-consultation-buttons/editorial-cover.webp
+    alt: "Illustration: V Oblachke: product enquiries and delivery information"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The store wanted a shorter route from product pages to consultation or an

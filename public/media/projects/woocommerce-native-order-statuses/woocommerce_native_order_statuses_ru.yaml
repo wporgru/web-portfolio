@@ -8,6 +8,10 @@ stack:
 - Order management
 - Payment workflows
 blocks:
+- type: image
+  src: /media/projects/woocommerce-native-order-statuses/editorial-cover.webp
+  alt: "Иллюстрация: Возврат штатных статусов заказов WooCommerce"
+  caption: Иллюстрация к задаче, не снимок сайта.
 - type: text
   title: Проблема в обработке заказов
   body: В магазине автозапчастей менеджерам было важно отличать оформление заказа от фактического
@@ -32,3 +36,6 @@ blocks:
   links:
   - label: 'Предыдущий этап: состав заказа в письмах'
     url: /showcase/woocommerce-admin-email-items/
+- type: text
+  title: "Статусы заказов WooCommerce: что проверить"
+  body: "Сопоставьте прежние статусы с новыми на исторических заказах. Переименование не должно запускать повторную рассылку покупателям."

@@ -8,6 +8,10 @@ stack:
   - Bulk pricing
   - Catalog operations
 blocks:
+  - type: image
+    src: /media/projects/two-store-category-repricing/editorial-cover.webp
+    alt: "Illustration: Repricing selected categories across two online stores"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The client needed price changes in selected groups across two live stores.

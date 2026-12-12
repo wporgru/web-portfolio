@@ -9,6 +9,10 @@ stack:
   - Cookies
   - ACF
 blocks:
+  - type: image
+    src: /media/projects/food-delivery-city-selector/editorial-cover.webp
+    alt: "Illustration: City selector for a food delivery website"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Set up a city selector for a delivery network so customers could switch to

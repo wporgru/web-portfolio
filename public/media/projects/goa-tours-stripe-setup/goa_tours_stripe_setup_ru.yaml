@@ -9,6 +9,10 @@ stack:
   - Stripe
   - Payment setup
 blocks:
+  - type: image
+    src: /media/projects/goa-tours-stripe-setup/editorial-cover.webp
+    alt: "Иллюстрация: Настройка Stripe для магазина Goa Tours"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: Подключил платёжный модуль к действующему WooCommerce. Для запуска
@@ -29,3 +33,6 @@ blocks:
     links:
       - label: "Другой этап Goa Tours: тексты интерфейса"
         url: /showcase/goa-tours-interface-copy/
+  - type: text
+    title: "Онлайн-оплата: что проверить"
+    body: "Проверьте сумму и валюту тура в Stripe до подтверждения. После возврата сопоставьте операцию с заказом Goa Tours."

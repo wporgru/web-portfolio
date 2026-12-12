@@ -9,6 +9,10 @@ stack:
   - Email notifications
   - QA
 blocks:
+  - type: image
+    src: /media/projects/booking-form-email-recovery/editorial-cover.webp
+    alt: "Illustration: Restoring email from website booking forms"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: After one successful submission, later excursion-booking requests stopped arriving reliably. The task was to inspect the notification path rather than rely on a single test email, and separately repair a VK link in the site footer. The available history does not identify the domain or exact form plugin.

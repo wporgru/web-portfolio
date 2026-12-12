@@ -8,6 +8,10 @@ stack:
   - WordPress
   - Theme diagnostics
 blocks:
+  - type: image
+    src: /media/projects/videonadzor-import-theme-diagnosis/editorial-cover.webp
+    alt: "Illustration: WooCommerce catalog import and theme diagnosis"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Prepared and imported the catalog
     body: I prepared a product file for review, ran the longer import into the

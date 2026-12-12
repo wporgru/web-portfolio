@@ -11,6 +11,10 @@ stack:
   - Technical SEO
   - Indexability
 blocks:
+  - type: image
+    src: /media/projects/education-store-crawl-audit/editorial-cover.webp
+    alt: "Illustration: Technical SEO audit of an educational materials catalog"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The Antigravity workspace contains an audit report and its source

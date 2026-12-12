@@ -9,6 +9,10 @@ stack:
   - SafeRoute
   - Shipping
 blocks:
+  - type: image
+    src: /media/projects/saferoute-shipping-migration/editorial-cover.webp
+    alt: "Illustration: Replacing Shiptor with SafeRoute in WooCommerce"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Why Shiptor was replaced
     body: >-

@@ -9,6 +9,10 @@ stack:
   - WPBakery
   - Localization
 blocks:
+  - type: image
+    src: /media/projects/nazim-multilingual-catalog/editorial-cover.webp
+    alt: "Illustration: Nazim 1001: a three-language WooCommerce catalog"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Built a catalog foundation for Azerbaijani, English and Russian. Orders

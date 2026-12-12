@@ -10,6 +10,10 @@ stack:
   - XML feeds
   - Catalog UX
 blocks:
+  - type: image
+    src: /media/projects/sewing-shop-brand-product-pages/editorial-cover.webp
+    alt: "Illustration: Sewing store: WooCommerce brands, comparison and wishlists"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The sewing-equipment store needed brand pages, product comparison and

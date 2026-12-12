@@ -9,6 +9,10 @@ stack:
   - Transactional email
   - WhatsApp
 blocks:
+  - type: image
+    src: /media/projects/salt-switch-order-recovery/editorial-cover.webp
+    alt: "Иллюстрация: SALT SWITCH: восстановление заказов и писем"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Два симптома — две отдельные проверки
     body: >-
@@ -52,3 +56,6 @@ blocks:
     links:
       - label: "Связанный этап: международная доставка и счета"
         url: /showcase/salt-switch-cross-border-checkout/
+  - type: text
+    title: "Заказы WooCommerce: что проверить"
+    body: "Проверьте отдельно наличие заказа SALT SWITCH в панели и доставку двух уведомлений — покупателю и менеджеру."

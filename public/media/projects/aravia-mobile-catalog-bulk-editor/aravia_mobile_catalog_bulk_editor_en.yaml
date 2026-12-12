@@ -9,6 +9,10 @@ stack:
   - Mobile UX
   - Stock visibility
 blocks:
+  - type: image
+    src: /media/projects/aravia-mobile-catalog-bulk-editor/editorial-cover.webp
+    alt: "Illustration: Aravia mobile catalog and bulk product editing"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Improved an existing storefront after delivery setup, covering mobile

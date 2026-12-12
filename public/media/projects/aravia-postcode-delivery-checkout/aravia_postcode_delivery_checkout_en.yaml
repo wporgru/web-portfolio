@@ -9,6 +9,10 @@ stack:
   - Local delivery
   - Checkout
 blocks:
+  - type: image
+    src: /media/projects/aravia-postcode-delivery-checkout/editorial-cover.webp
+    alt: "Illustration: Postcode delivery and pickup for Aravia"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Reworked checkout for local delivery in Perm. The store needed to account

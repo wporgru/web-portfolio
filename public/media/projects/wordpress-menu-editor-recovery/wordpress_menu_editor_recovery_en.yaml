@@ -9,6 +9,10 @@ stack:
   - Navigation
   - Admin troubleshooting
 blocks:
+  - type: image
+    src: /media/projects/wordpress-menu-editor-recovery/editorial-cover.webp
+    alt: "Illustration: Restoring the WordPress menu editor"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Fixed a freeze when editing the main navigation in the Customizer. While

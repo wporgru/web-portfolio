@@ -8,6 +8,10 @@ stack:
   - Product media
   - Data organization
 blocks:
+  - type: image
+    src: /media/projects/automotive-catalog-photo-collection/editorial-cover.webp
+    alt: "Illustration: Automated photo collection from an automotive catalog"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The client needed reusable product images. A flat archive would have made

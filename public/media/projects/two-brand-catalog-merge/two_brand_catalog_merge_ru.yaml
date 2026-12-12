@@ -39,3 +39,6 @@ blocks:
         url: /showcase/wordpress-sheet-to-blog/
       - label: Экспорт каталога и массовые правки
         url: /showcase/woocommerce-bulk-editor/
+  - type: text
+    title: "Импорт товаров в WooCommerce: что проверить"
+    body: "Если у двух брендов совпали артикулы, проверьте ключ сопоставления. Артикул без производителя в таком каталоге неоднозначен."

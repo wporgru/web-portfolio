@@ -9,6 +9,10 @@ stack:
   - QR
   - Transactional email
 blocks:
+  - type: image
+    src: /media/projects/woocommerce-invoice-approval/editorial-cover.webp
+    alt: "Illustration: Automatic WooCommerce invoices and order approval"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: "Set up WooCommerce invoicing and explained the next step to customers: an

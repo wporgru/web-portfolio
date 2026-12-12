@@ -9,6 +9,10 @@ stack:
   - Checkout
   - Troubleshooting
 blocks:
+  - type: image
+    src: /media/projects/woocommerce-cart-recovery/editorial-cover.webp
+    alt: "Illustration: Restoring the cart and checkout in WooCommerce"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: When the cart and checkout stopped working, the priority was restoring the

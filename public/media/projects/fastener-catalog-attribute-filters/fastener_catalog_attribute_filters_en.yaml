@@ -8,6 +8,10 @@ stack:
   - Product attributes
   - Catalog filters
 blocks:
+  - type: image
+    src: /media/projects/fastener-catalog-attribute-filters/editorial-cover.webp
+    alt: "Illustration: Attribute filters for a fastener catalog"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: After restoring specification display, set up filters to help shoppers

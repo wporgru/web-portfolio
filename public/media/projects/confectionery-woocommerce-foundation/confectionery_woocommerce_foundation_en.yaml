@@ -10,6 +10,10 @@ stack:
   - Local delivery
   - Transactional email
 blocks:
+  - type: image
+    src: /media/projects/confectionery-woocommerce-foundation/editorial-cover.webp
+    alt: "Illustration: Setting up a confectionery store on WoodMart"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Prepared a confectionery storefront and checked that orders reached the

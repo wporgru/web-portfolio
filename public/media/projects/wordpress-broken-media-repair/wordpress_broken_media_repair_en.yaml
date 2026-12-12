@@ -9,6 +9,10 @@ stack:
   - Redirects
   - Technical SEO
 blocks:
+  - type: image
+    src: /media/projects/wordpress-broken-media-repair/editorial-cover.webp
+    alt: "Illustration: Fixing broken blog images and redirect issues"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: A previous stage left a queue of broken image URLs and unnecessary

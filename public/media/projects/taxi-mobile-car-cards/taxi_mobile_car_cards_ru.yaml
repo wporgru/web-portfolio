@@ -10,6 +10,10 @@ stack:
   - CSS
   - Yandex Maps
 blocks:
+  - type: image
+    src: /media/projects/taxi-mobile-car-cards/editorial-cover.webp
+    alt: "Иллюстрация: Мобильные карточки автомобилей Silver Park Taxi"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: "Доработал карточки машин и контактный блок сайта трансфера:
@@ -32,3 +36,6 @@ blocks:
     links:
       - label: "Предыдущий этап: форма выбора автомобиля и FAQ"
         url: /showcase/taxi-vehicle-booking/
+  - type: text
+    title: "Мобильная версия сайта: что проверить"
+    body: "Сравните две карточки автомобилей на узком экране. Характеристики должны читаться без увеличения, а кнопка относиться к нужной машине."

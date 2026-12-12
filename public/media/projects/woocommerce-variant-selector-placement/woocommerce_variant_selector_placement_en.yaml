@@ -10,6 +10,10 @@ stack:
   - Product templates
   - Child themes
 blocks:
+  - type: image
+    src: /media/projects/woocommerce-variant-selector-placement/editorial-cover.webp
+    alt: "Illustration: Placing the WooCommerce variant selector below the price"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Reordered product-page elements so the variant selector appeared directly

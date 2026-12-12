@@ -12,6 +12,10 @@ stack:
   - SVG
   - Contact Form 7
 blocks:
+  - type: image
+    src: /media/projects/psy343-gutenberg-site-redesign/editorial-cover.webp
+    alt: "Иллюстрация: Редизайн сайта психолога на Gutenberg"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: Пересобрал тестовую версию сайта частной практики. Посетителю нужно было
@@ -36,3 +40,6 @@ blocks:
     links:
       - label: "Связанный этап: карта старых адресов и редиректы"
         url: /showcase/psy343-seo-redirect-mapping/
+  - type: text
+    title: "Редизайн сайта: что проверить"
+    body: "Попробуйте изменить описание консультации через Gutenberg и проверить страницу на телефоне. Обновление текста не должно требовать ручной правки вёрстки."

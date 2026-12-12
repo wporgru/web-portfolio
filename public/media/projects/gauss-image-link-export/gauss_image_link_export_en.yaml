@@ -9,6 +9,10 @@ stack:
   - Product images
   - Sitemap
 blocks:
+  - type: image
+    src: /media/projects/gauss-image-link-export/editorial-cover.webp
+    alt: "Illustration: Exporting Gauss SKUs and photo links to Excel"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Prepared a Gauss product spreadsheet for further image processing. Each

@@ -9,6 +9,10 @@ stack:
   - VK
   - Yandex Metrica
 blocks:
+  - type: image
+    src: /media/projects/vk-widget-metrica/editorial-cover.webp
+    alt: "Illustration: Embedding VK and removing duplicate Metrica integrations"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The site needed a VK community widget and an updated footer link. Review

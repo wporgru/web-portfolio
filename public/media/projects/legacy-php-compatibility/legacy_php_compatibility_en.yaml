@@ -9,6 +9,10 @@ stack:
   - WordPress
   - Legacy code
 blocks:
+  - type: image
+    src: /media/projects/legacy-php-compatibility/editorial-cover.webp
+    alt: "Illustration: Updating RT-Theme 19 and its extension for PHP 8.5"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: After a PHP upgrade, an RT-Theme 19 site showed errors on both the public

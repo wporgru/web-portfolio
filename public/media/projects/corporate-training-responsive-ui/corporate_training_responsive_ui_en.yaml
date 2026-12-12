@@ -8,6 +8,10 @@ stack:
   - Website UI
   - Forms
 blocks:
+  - type: image
+    src: /media/projects/corporate-training-responsive-ui/editorial-cover.webp
+    alt: "Illustration: Corporate training site: header, team and enquiry form"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief
     body: "Improve an existing training-center site: contact details, navigation,

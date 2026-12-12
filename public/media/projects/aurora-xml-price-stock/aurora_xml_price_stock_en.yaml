@@ -10,6 +10,10 @@ stack:
   - PHP
   - Cron
 blocks:
+  - type: image
+    src: /media/projects/aurora-xml-price-stock/editorial-cover.webp
+    alt: "Illustration: Mapping bundle prices and stock from the Aurora XML feed"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The supplier feed carried multiple prices and its own availability labels.

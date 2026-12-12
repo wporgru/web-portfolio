@@ -9,6 +9,10 @@ stack:
   - Dependent filters
   - Mobile QA
 blocks:
+  - type: image
+    src: /media/projects/dependent-category-filters-repair/editorial-cover.webp
+    alt: "Illustration: Repairing dependent WooCommerce catalog filters"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: In an existing WooCommerce catalog, dependent filters returned incorrect options and counts when identically named subcategories appeared under different branches. The order also included a separate mobile-footer repair. The archived history does not identify the domain or exact plugin, so this case describes the observed behavior and work without assigning an unverified site or extension.

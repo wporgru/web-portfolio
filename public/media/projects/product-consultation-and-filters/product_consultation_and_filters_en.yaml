@@ -9,6 +9,10 @@ stack:
   - WP Rocket
   - Product UX
 blocks:
+  - type: image
+    src: /media/projects/product-consultation-and-filters/editorial-cover.webp
+    alt: "Illustration: Product consultation form and filters in WooCommerce"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Refined the product page for consultation requests and restored catalog

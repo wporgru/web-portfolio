@@ -9,6 +9,10 @@ stack:
   - Scheduled imports
   - Pricing rules
 blocks:
+  - type: image
+    src: /media/projects/sugarlips-supplier-csv-import/editorial-cover.webp
+    alt: "Illustration: Sugarlips supplier catalog import and updates"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Set up a supplier CSV import with an agreed markup and scheduled updates

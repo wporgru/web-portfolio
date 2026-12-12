@@ -10,6 +10,10 @@ stack:
   - Astra
   - WoodMart
 blocks:
+  - type: image
+    src: /media/projects/marketlace-woodmart-transition/editorial-cover.webp
+    alt: "Иллюстрация: Marketlace: переход с Astra на WoodMart"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: Перевёл действующий магазин швейной фурнитуры на WoodMart без создания
@@ -26,3 +30,6 @@ blocks:
     body: Клиент проверил витрину и принял базовый этап. Сравнимый замер скорости и
       полный набор будущих фильтров и слайдеров не входили в подтверждённый
       результат.
+  - type: text
+    title: "Настройка WoodMart: что проверить"
+    body: "Сохраните список блоков Astra до перехода. После активации WoodMart проверьте, какие из них требовали функций старой темы."

@@ -10,6 +10,10 @@ stack:
   - PageSpeed
   - Checkout
 blocks:
+  - type: image
+    src: /media/projects/tub-store-guest-checkout/editorial-cover.webp
+    alt: "Illustration: Performance work and guest checkout for a soaking tub store"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: After the mobile layout work, the client requested a separate phase to

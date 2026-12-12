@@ -10,6 +10,10 @@ stack:
   - Digiseller
   - Transactional email
 blocks:
+  - type: image
+    src: /media/projects/woocommerce-alongside-digiseller/editorial-cover.webp
+    alt: "Illustration: Setting up WooCommerce alongside Digiseller"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Set up a separate store within an existing WordPress site without

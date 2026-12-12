@@ -9,6 +9,10 @@ stack:
   - Lead forms
   - CSS
 blocks:
+  - type: image
+    src: /media/projects/spare-parts-enquiry-catalog/editorial-cover.webp
+    alt: "Illustration: Spare parts catalog without online checkout"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: "Converted an existing parts store into an enquiry catalog: shoppers

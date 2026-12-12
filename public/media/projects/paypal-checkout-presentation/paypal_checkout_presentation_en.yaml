@@ -9,6 +9,10 @@ stack:
   - PayPal
   - Checkout design
 blocks:
+  - type: image
+    src: /media/projects/paypal-checkout-presentation/editorial-cover.webp
+    alt: "Illustration: Simplifying the checkout form after PayPal setup"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: After a separate functional checkout repair, the client wanted a simpler

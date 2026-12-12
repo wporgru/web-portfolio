@@ -10,6 +10,10 @@ stack:
   - Catalog migration
   - CSV
 blocks:
+  - type: image
+    src: /media/projects/fireknife-catalog-facets-import/editorial-cover.webp
+    alt: "Illustration: Fireknife knife catalog migration and filter data"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Moved selected knives to WooCommerce. Model specifications differed, so a

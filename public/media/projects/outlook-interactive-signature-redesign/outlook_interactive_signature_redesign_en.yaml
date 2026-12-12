@@ -10,6 +10,10 @@ stack:
   - Email design
   - Brand assets
 blocks:
+  - type: image
+    src: /media/projects/outlook-interactive-signature-redesign/editorial-cover.webp
+    alt: "Illustration: Interactive Outlook HTML signature replacing a static business card"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The brief was to replace a static business-card image with an editable

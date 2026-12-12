@@ -8,6 +8,10 @@ stack:
   - Storefront
   - Plugin troubleshooting
 blocks:
+  - type: image
+    src: /media/projects/ramayoga-storefront/editorial-cover.webp
+    alt: "Illustration: Restoring theme settings and navigation in RamaYoga"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The store needed a usable collection and category structure, but parts of

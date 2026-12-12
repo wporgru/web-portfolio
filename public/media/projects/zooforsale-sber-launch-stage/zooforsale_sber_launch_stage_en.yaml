@@ -9,6 +9,10 @@ stack:
   - Electro
   - Sber acquiring
 blocks:
+  - type: image
+    src: /media/projects/zooforsale-sber-launch-stage/editorial-cover.webp
+    alt: "Illustration: Zooforsale setup and Sber test payments"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: "The engagement covered two separate tasks: a classifieds foundation for

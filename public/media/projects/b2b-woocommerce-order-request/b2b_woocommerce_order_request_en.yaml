@@ -9,6 +9,10 @@ stack:
   - Shipping
   - Form fields
 blocks:
+  - type: image
+    src: /media/projects/b2b-woocommerce-order-request/editorial-cover.webp
+    alt: "Illustration: WooCommerce B2B checkout for order enquiries"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Simplified checkout for individuals and businesses. Instead of mandatory

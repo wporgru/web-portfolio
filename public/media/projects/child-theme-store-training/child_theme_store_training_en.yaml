@@ -9,6 +9,10 @@ stack:
   - Child theme
   - Training
 blocks:
+  - type: image
+    src: /media/projects/child-theme-store-training/editorial-cover.webp
+    alt: "Illustration: Repairing a store theme and training its owner"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The owner needed the existing theme repaired and a clear way to add

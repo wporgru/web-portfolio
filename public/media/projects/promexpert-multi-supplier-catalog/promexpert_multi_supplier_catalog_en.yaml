@@ -9,6 +9,10 @@ stack:
   - Supplier feeds
   - SKU mapping
 blocks:
+  - type: image
+    src: /media/projects/promexpert-multi-supplier-catalog/editorial-cover.webp
+    alt: "Illustration: Promexpert: importing 2,217 products into WooCommerce"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The sewing-equipment store needed a new Promexpert catalog. Some models

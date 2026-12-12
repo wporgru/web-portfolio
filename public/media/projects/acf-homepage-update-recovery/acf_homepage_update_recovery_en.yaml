@@ -9,6 +9,10 @@ stack:
   - Hosting
   - Incident recovery
 blocks:
+  - type: image
+    src: /media/projects/acf-homepage-update-recovery/editorial-cover.webp
+    alt: "Illustration: Restoring a WordPress homepage backed by ACF"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Restored homepage content after an update and helped recover admin access

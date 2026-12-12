@@ -10,6 +10,10 @@ stack:
   - Image processing
   - Catalog content
 blocks:
+  - type: image
+    src: /media/projects/dommebeli-instoria-catalog-rebrand/editorial-cover.webp
+    alt: "Illustration: Furniture catalog updates and rebranding imagery"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Updated part of a furniture catalog and prepared imagery for the future

@@ -10,6 +10,10 @@ stack:
   - TLS
   - Homepage layout
 blocks:
+  - type: image
+    src: /media/projects/keytering-domain-cutover/editorial-cover.webp
+    alt: "Illustration: Keytering domain move and homepage update"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Helped move an existing site to a shorter address after an HTTPS issue on

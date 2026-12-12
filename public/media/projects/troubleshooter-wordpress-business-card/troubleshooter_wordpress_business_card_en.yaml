@@ -10,6 +10,10 @@ stack:
   - Navigation
   - Content layout
 blocks:
+  - type: image
+    src: /media/projects/troubleshooter-wordpress-business-card/editorial-cover.webp
+    alt: "Illustration: Troubleshooter business website on WordPress"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Built a compact website with a simple first screen and three information

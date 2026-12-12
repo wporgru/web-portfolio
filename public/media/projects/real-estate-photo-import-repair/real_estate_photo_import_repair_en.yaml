@@ -9,6 +9,10 @@ stack:
   - Custom post types
   - Product data
 blocks:
+  - type: image
+    src: /media/projects/real-estate-photo-import-repair/editorial-cover.webp
+    alt: "Illustration: Repairing the import of property listings and photos"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Repaired the WP All Import mapping so imported entries rendered as

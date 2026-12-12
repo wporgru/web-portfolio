@@ -9,6 +9,10 @@ stack:
   - Taxonomy
   - Product attributes
 blocks:
+  - type: image
+    src: /media/projects/eclect-furniture-attribute-cleanup/editorial-cover.webp
+    alt: "Illustration: Eclect furniture import and attribute cleanup"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Prepared a furniture catalog for import. Identical names made items hard

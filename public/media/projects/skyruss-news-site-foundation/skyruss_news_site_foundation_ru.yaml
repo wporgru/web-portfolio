@@ -8,6 +8,10 @@ stack:
   - Cream Magazine
   - News publishing
 blocks:
+  - type: image
+    src: /media/projects/skyruss-news-site-foundation/editorial-cover.webp
+    alt: "Иллюстрация: Skyruss: переход с Bitrix24 на WordPress для новостного сайта"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: На домене skyruss.ru вместо сайта на Bitrix24 требовалось развернуть
@@ -30,3 +34,6 @@ blocks:
     links:
       - label: Открыть исходный заказ на Kwork
         url: https://kwork.ru/track?id=32272747
+  - type: text
+    title: "Перенос сайта на WordPress: что проверить"
+    body: "Сравните несколько публикаций Skyruss в Bitrix24 и WordPress: дату, рубрику, встроенные фотографии и адрес страницы."

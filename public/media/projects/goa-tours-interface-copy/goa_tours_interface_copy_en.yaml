@@ -9,6 +9,10 @@ stack:
   - UX writing
   - Interface localization
 blocks:
+  - type: image
+    src: /media/projects/goa-tours-interface-copy/editorial-cover.webp
+    alt: "Illustration: Goa Tours search and empty cart copy"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Aligned the store interface with the service
     body: >-

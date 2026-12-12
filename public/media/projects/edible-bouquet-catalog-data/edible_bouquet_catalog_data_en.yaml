@@ -9,6 +9,10 @@ stack:
   - WooCommerce
   - Product data
 blocks:
+  - type: image
+    src: /media/projects/edible-bouquet-catalog-data/editorial-cover.webp
+    alt: "Illustration: Preparing edible bouquet products for WooCommerce"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Collected edible bouquet listings and images so the client could complete

@@ -10,6 +10,10 @@ stack:
   - Mobile layout
   - Product variants
 blocks:
+  - type: image
+    src: /media/projects/hockey-storefront-ux/editorial-cover.webp
+    alt: "Illustration: Redesigning product cards and the mobile storefront"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: After the catalog migration, the store needed easier variation selection,

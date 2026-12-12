@@ -10,6 +10,10 @@ stack:
   - SKU
   - Image matching
 blocks:
+  - type: image
+    src: /media/projects/electronics-catalog-price-list-assets/editorial-cover.webp
+    alt: "Illustration: Building an electronics catalog from a price list"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Prepared electronics listings from a price list so buyers could identify

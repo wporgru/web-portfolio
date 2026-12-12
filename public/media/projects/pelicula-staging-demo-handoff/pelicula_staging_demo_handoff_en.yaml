@@ -9,6 +9,10 @@ stack:
   - Staging
   - Backup handoff
 blocks:
+  - type: image
+    src: /media/projects/pelicula-staging-demo-handoff/editorial-cover.webp
+    alt: "Illustration: Pelicula staging setup and website archive handoff"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Prepared a WordPress demo copy for handoff. Hosting limits interrupted the

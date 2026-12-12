@@ -96,6 +96,11 @@ projects:
         url: /showcase/tara-bergman/
         type: product
   - slug: primeclean-forms
+    media:
+      - type: image
+        src: /media/projects/primeclean-forms/editorial-cover.webp
+        alt: "Иллюстрация: PrimeClean: антиспам-защита форм Contact Form 7"
+        featured: true
     name: "PrimeClean: антиспам-защита форм Contact Form 7"
     description: Разобрал образцы спама, настроил защиту существующих форм и
       уточнил охват сайтов по переписке. Клиент принял заказ и поблагодарил за
@@ -108,7 +113,6 @@ projects:
     order: 5
     featured: false
     theme: cyan
-    media: []
     links:
       - label: Читать кейс
         url: /showcase/primeclean-forms/
@@ -340,6 +344,11 @@ projects:
         url: /showcase/bowling-migration/
         type: product
   - slug: seo-dashboard
+    media:
+      - type: image
+        src: /media/projects/seo-dashboard/editorial-cover.webp
+        alt: "Иллюстрация: SEO-дашборд: аналитика и история индексации"
+        featured: true
     name: "SEO-дашборд: аналитика и история индексации"
     year: "2026"
     role: Веб-разработка и автоматизация
@@ -357,6 +366,11 @@ projects:
         url: /showcase/seo-dashboard/
         type: product
   - slug: medicine-data
+    media:
+      - type: image
+        src: /media/projects/medicine-data/editorial-cover.webp
+        alt: "Иллюстрация: Медицинские справочники и нормализация в Directus"
+        featured: true
     name: Медицинские справочники и нормализация в Directus
     year: "2026"
     role: Веб-разработка и автоматизация
@@ -375,6 +389,11 @@ projects:
         url: /showcase/medicine-data/
         type: product
   - slug: medimarket-catalog
+    media:
+      - type: image
+        src: /media/projects/medimarket-catalog/editorial-cover.webp
+        alt: "Иллюстрация: MediMarket24: сборка каталога из партнёрских фидов"
+        featured: true
     name: "MediMarket24: сборка каталога из партнёрских фидов"
     year: "2026"
     role: Веб-разработка и автоматизация
@@ -438,6 +457,11 @@ projects:
         alt: Фильтры каталога Wellland
         featured: true
   - slug: autopartner-import
+    media:
+      - type: image
+        src: /media/projects/autopartner-import/editorial-cover.webp
+        alt: "Иллюстрация: Автопартнёр: пакет обновления каталога"
+        featured: true
     name: "Автопартнёр: пакет обновления каталога"
     year: "10.2026"
     role: Веб-разработка и автоматизация
@@ -455,6 +479,11 @@ projects:
         url: /showcase/autopartner-import/
         type: product
   - slug: wp-studio
+    media:
+      - type: image
+        src: /media/projects/wp-studio/wporg-home-current.webp
+        alt: "Полная главная сайта веб-мастерской WP.ORG.RU с услугами, технологиями, отзывами и формой связи"
+        featured: true
     name: "WP.ORG.RU: сайт веб-разработчика и витрина услуг"
     year: "2026"
     role: Веб-разработка и автоматизация
@@ -473,6 +502,11 @@ projects:
         url: /showcase/wp-studio/
         type: product
   - slug: wpgencrm-recovery
+    media:
+      - type: image
+        src: /media/projects/wpgencrm-recovery/editorial-cover.webp
+        alt: "Иллюстрация: Восстановление панели WPGenCRM на Streamlit"
+        featured: true
     name: Восстановление панели WPGenCRM на Streamlit
     year: "2026"
     role: Веб-разработка и автоматизация
@@ -574,6 +608,11 @@ projects:
         alt: Публичная главная сайта Gdetamo
         featured: true
   - slug: guest-cdek
+    media:
+      - type: image
+        src: /media/projects/guest-cdek/editorial-cover.webp
+        alt: "Иллюстрация: Boom Shop: исправление расчёта СДЭК для покупателей"
+        featured: true
     name: "Boom Shop: исправление расчёта СДЭК для покупателей"
     year: "12.2024"
     role: Веб-разработка и автоматизация
@@ -590,6 +629,11 @@ projects:
         url: /showcase/guest-cdek/
         type: product
   - slug: electrical-catalog
+    media:
+      - type: image
+        src: /media/projects/electrical-catalog/editorial-cover.webp
+        alt: "Иллюстрация: Парсинг электротехники и перестройка каталога"
+        featured: true
     name: Парсинг электротехники и перестройка каталога
     year: "02.2026"
     role: Веб-разработка и автоматизация
@@ -606,6 +650,11 @@ projects:
         url: /showcase/electrical-catalog/
         type: product
   - slug: site-cleanup-recovery
+    media:
+      - type: image
+        src: /media/projects/site-cleanup-recovery/editorial-cover.webp
+        alt: "Иллюстрация: RumbaStock: очистка WordPress и восстановление блога и акций"
+        featured: true
     name: "RumbaStock: очистка WordPress и восстановление блога и акций"
     year: "04.2026"
     role: Веб-разработка и автоматизация
@@ -623,6 +672,11 @@ projects:
         url: /showcase/site-cleanup-recovery/
         type: product
   - slug: legacy-php-compatibility
+    media:
+      - type: image
+        src: /media/projects/legacy-php-compatibility/editorial-cover.webp
+        alt: "Иллюстрация: Адаптация RT-Theme 19 и её расширения к PHP 8.5"
+        featured: true
     name: Адаптация RT-Theme 19 и её расширения к PHP 8.5
     year: "07.2026"
     role: Веб-разработка и автоматизация
@@ -640,6 +694,11 @@ projects:
         url: /showcase/legacy-php-compatibility/
         type: product
   - slug: catalog-relaunch-cleanup
+    media:
+      - type: image
+        src: /media/projects/catalog-relaunch-cleanup/editorial-cover.webp
+        alt: "Иллюстрация: Подготовка WooCommerce к перезапуску каталога"
+        featured: true
     name: Подготовка WooCommerce к перезапуску каталога
     year: "02.2026"
     role: Веб-разработка и автоматизация
@@ -679,6 +738,11 @@ projects:
         alt: Публичная главная блога «Евросантехник»
         featured: true
   - slug: checkout-tax-breakdown
+    media:
+      - type: image
+        src: /media/projects/checkout-tax-breakdown/editorial-cover.webp
+        alt: "Иллюстрация: Разные ставки НДС для товаров и доставки WooCommerce"
+        featured: true
     name: Разные ставки НДС для товаров и доставки WooCommerce
     year: "01.2026"
     role: Веб-разработка и автоматизация
@@ -696,6 +760,11 @@ projects:
         url: /showcase/checkout-tax-breakdown/
         type: product
   - slug: yookassa-test-order
+    media:
+      - type: image
+        src: /media/projects/yookassa-test-order/editorial-cover.webp
+        alt: "Иллюстрация: Подключение ЮKassa с проверкой оплаты и чека"
+        featured: true
     name: Подключение ЮKassa с проверкой оплаты и чека
     year: "03.2026"
     role: Веб-разработка и автоматизация
@@ -713,6 +782,11 @@ projects:
         url: /showcase/yookassa-test-order/
         type: product
   - slug: course-catalog-excel
+    media:
+      - type: image
+        src: /media/projects/course-catalog-excel/editorial-cover.webp
+        alt: "Иллюстрация: Импорт каталога курсов учебного центра из Excel"
+        featured: true
     name: Импорт каталога курсов учебного центра из Excel
     year: "05.2025"
     role: Веб-разработка и автоматизация
@@ -730,6 +804,11 @@ projects:
         url: /showcase/course-catalog-excel/
         type: product
   - slug: pool-sites-forms
+    media:
+      - type: image
+        src: /media/projects/pool-sites-forms/editorial-cover.webp
+        alt: "Иллюстрация: Доработка форм и интерфейса сети бассейновых сайтов"
+        featured: true
     name: Доработка форм и интерфейса сети бассейновых сайтов
     year: "06.2025"
     role: Веб-разработка и автоматизация
@@ -748,6 +827,11 @@ projects:
         url: /showcase/pool-sites-forms/
         type: product
   - slug: woodmart-category-tools
+    media:
+      - type: image
+        src: /media/projects/woodmart-category-tools/editorial-cover.webp
+        alt: "Иллюстрация: Настройка магазина инструментов и автоматизация категорий"
+        featured: true
     name: Настройка магазина инструментов и автоматизация категорий
     year: "02.2024"
     role: Веб-разработка и автоматизация
@@ -831,6 +915,11 @@ projects:
         alt: Публичная главная «Фаэтон»
         featured: true
   - slug: woocommerce-bulk-editor
+    media:
+      - type: image
+        src: /media/projects/woocommerce-bulk-editor/editorial-cover.webp
+        alt: "Иллюстрация: Выгрузка каталога и массовое редактирование товаров"
+        featured: true
     name: Выгрузка каталога и массовое редактирование товаров
     year: "04.2026"
     role: Веб-разработка и автоматизация
@@ -847,6 +936,11 @@ projects:
         url: /showcase/woocommerce-bulk-editor/
         type: product
   - slug: catalog-thumbnail-disk
+    media:
+      - type: image
+        src: /media/projects/catalog-thumbnail-disk/editorial-cover.webp
+        alt: "Иллюстрация: Управление миниатюрами большого каталога WooCommerce"
+        featured: true
     name: Управление миниатюрами большого каталога WooCommerce
     year: "02.2026"
     role: Веб-разработка и автоматизация
@@ -864,6 +958,11 @@ projects:
         url: /showcase/catalog-thumbnail-disk/
         type: product
   - slug: variation-import-template
+    media:
+      - type: image
+        src: /media/projects/variation-import-template/editorial-cover.webp
+        alt: "Иллюстрация: Шаблон импорта вариаций WooCommerce по SKU"
+        featured: true
     name: Шаблон импорта вариаций WooCommerce по SKU
     year: "10.2025"
     role: Веб-разработка и автоматизация
@@ -881,6 +980,11 @@ projects:
         url: /showcase/variation-import-template/
         type: product
   - slug: woodmart-plural-forms
+    media:
+      - type: image
+        src: /media/projects/woodmart-plural-forms/editorial-cover.webp
+        alt: "Иллюстрация: Русские формы числительных в каталоге WoodMart"
+        featured: true
     name: Русские формы числительных в каталоге WoodMart
     year: "03.2025"
     role: Веб-разработка и автоматизация
@@ -898,6 +1002,11 @@ projects:
         url: /showcase/woodmart-plural-forms/
         type: product
   - slug: form-confirmation-recovery
+    media:
+      - type: image
+        src: /media/projects/form-confirmation-recovery/editorial-cover.webp
+        alt: "Иллюстрация: Восстановление подтверждения отправки форм WordPress"
+        featured: true
     name: Восстановление подтверждения отправки форм WordPress
     year: "09.2025"
     role: Веб-разработка и автоматизация
@@ -938,6 +1047,11 @@ projects:
         alt: Публичный каталог рыболовного магазина Kaida
         featured: true
   - slug: tile-storefront-woodmart
+    media:
+      - type: image
+        src: /media/projects/tile-storefront-woodmart/editorial-cover.webp
+        alt: "Иллюстрация: Витрина плитки на WoodMart и форма заказа"
+        featured: true
     name: Витрина плитки на WoodMart и форма заказа
     year: "03.2026"
     role: Веб-разработка и автоматизация
@@ -954,6 +1068,11 @@ projects:
         url: /showcase/tile-storefront-woodmart/
         type: product
   - slug: product-accessories-logistics
+    media:
+      - type: image
+        src: /media/projects/product-accessories-logistics/editorial-cover.webp
+        alt: "Иллюстрация: Совместимые аксессуары и доставка в WooCommerce"
+        featured: true
     name: Совместимые аксессуары и доставка в WooCommerce
     year: "10.2025"
     role: Веб-разработка и автоматизация
@@ -971,6 +1090,11 @@ projects:
         url: /showcase/product-accessories-logistics/
         type: product
   - slug: wordpress-footer-update
+    media:
+      - type: image
+        src: /media/projects/wordpress-footer-update/editorial-cover.webp
+        alt: "Иллюстрация: Обновление компонентов и восстановление футера"
+        featured: true
     name: Обновление компонентов и восстановление футера
     year: "04.2026"
     role: Веб-разработка и автоматизация
@@ -1009,6 +1133,11 @@ projects:
         alt: Публичная главная «Фаэтон» с каталогом оборудования
         featured: true
   - slug: wordpress-broken-media-repair
+    media:
+      - type: image
+        src: /media/projects/wordpress-broken-media-repair/editorial-cover.webp
+        alt: "Иллюстрация: Исправление битых изображений и редиректов блога"
+        featured: true
     name: Исправление битых изображений и редиректов блога
     year: "04.2025"
     role: Веб-разработка и автоматизация
@@ -1050,6 +1179,11 @@ projects:
         alt: Публичная главная «Юнипулинг»
         featured: true
   - slug: woodmart-marketplace-handoff
+    media:
+      - type: image
+        src: /media/projects/woodmart-marketplace-handoff/editorial-cover.webp
+        alt: "Иллюстрация: Настройка WoodMart Marketplace под контент клиента"
+        featured: true
     name: Настройка WoodMart Marketplace под контент клиента
     year: "04.2025"
     role: Веб-разработка и автоматизация
@@ -1068,6 +1202,11 @@ projects:
         url: /showcase/woodmart-marketplace-handoff/
         type: product
   - slug: bowling-stock-notices
+    media:
+      - type: image
+        src: /media/projects/bowling-stock-notices/editorial-cover.webp
+        alt: "Иллюстрация: Уведомления о поступлении и WhatsApp в BowlingStore"
+        featured: true
     name: Уведомления о поступлении и WhatsApp в BowlingStore
     year: "02.2025"
     role: Веб-разработка и автоматизация
@@ -1085,6 +1224,11 @@ projects:
         url: /showcase/bowling-stock-notices/
         type: product
   - slug: ghibli-import-attributes
+    media:
+      - type: image
+        src: /media/projects/ghibli-import-attributes/editorial-cover.webp
+        alt: "Иллюстрация: Импорт Ghibli & Wirbel и восстановление характеристик"
+        featured: true
     name: Импорт Ghibli & Wirbel и восстановление характеристик
     year: "05.2025"
     role: Веб-разработка и автоматизация
@@ -1103,6 +1247,11 @@ projects:
         url: /showcase/ghibli-import-attributes/
         type: product
   - slug: multilingual-consent-forms
+    media:
+      - type: image
+        src: /media/projects/multilingual-consent-forms/editorial-cover.webp
+        alt: "Иллюстрация: Согласие и ссылки на политику в многоязычных формах"
+        featured: true
     name: Согласие и ссылки на политику в многоязычных формах
     year: "03.2024"
     role: Веб-разработка и автоматизация
@@ -1119,6 +1268,11 @@ projects:
         url: /showcase/multilingual-consent-forms/
         type: product
   - slug: osmokot-cdek-checkout
+    media:
+      - type: image
+        src: /media/projects/osmokot-cdek-checkout/editorial-cover.webp
+        alt: "Иллюстрация: Доставка СДЭК и упрощение оформления в Осмокот"
+        featured: true
     name: Доставка СДЭК и упрощение оформления в Осмокот
     year: 03–04.2024
     role: Веб-разработка и автоматизация
@@ -1136,6 +1290,11 @@ projects:
         url: /showcase/osmokot-cdek-checkout/
         type: product
   - slug: cargoterra-service-pages
+    media:
+      - type: image
+        src: /media/projects/cargoterra-service-pages/editorial-cover.webp
+        alt: "Иллюстрация: CargoTerra: структура сайта грузоперевозок"
+        featured: true
     name: "CargoTerra: структура сайта грузоперевозок"
     year: "12.2021"
     role: Веб-разработка и автоматизация
@@ -1152,6 +1311,11 @@ projects:
         url: /showcase/cargoterra-service-pages/
         type: product
   - slug: ramayoga-storefront
+    media:
+      - type: image
+        src: /media/projects/ramayoga-storefront/editorial-cover.webp
+        alt: "Иллюстрация: Восстановление настроек и навигации магазина RamaYoga"
+        featured: true
     name: Восстановление настроек и навигации магазина RamaYoga
     year: "01.2024"
     role: Веб-разработка и автоматизация
@@ -1167,6 +1331,11 @@ projects:
         url: /showcase/ramayoga-storefront/
         type: product
   - slug: wordpress-db-rollback
+    media:
+      - type: image
+        src: /media/projects/wordpress-db-rollback/editorial-cover.webp
+        alt: "Иллюстрация: WordPress: восстановление страниц из резервной копии и очистка кеша"
+        featured: true
     name: "WordPress: восстановление страниц и очистка кеша"
     year: "01.2026"
     role: Веб-разработка и автоматизация
@@ -1184,6 +1353,11 @@ projects:
         url: /showcase/wordpress-db-rollback/
         type: product
   - slug: wordpress-hosting-recovery
+    media:
+      - type: image
+        src: /media/projects/wordpress-hosting-recovery/editorial-cover.webp
+        alt: "Иллюстрация: Восстановление WordPress после заражения сайта"
+        featured: true
     name: Восстановление WordPress после заражения сайта
     year: "07.2026"
     role: Веб-разработка и автоматизация
@@ -1201,6 +1375,11 @@ projects:
         url: /showcase/wordpress-hosting-recovery/
         type: product
   - slug: regional-seo-metadata
+    media:
+      - type: image
+        src: /media/projects/regional-seo-metadata/editorial-cover.webp
+        alt: "Иллюстрация: Уникализация метаданных каталога и региональной сети"
+        featured: true
     name: Уникализация метаданных каталога и региональной сети
     year: "03.2026"
     role: Веб-разработка и автоматизация
@@ -1219,6 +1398,11 @@ projects:
         url: /showcase/regional-seo-metadata/
         type: product
   - slug: tajbazar-store-upgrade
+    media:
+      - type: image
+        src: /media/projects/tajbazar-store-upgrade/editorial-cover.webp
+        alt: "Иллюстрация: Обновление магазина Taj Bazar без смены оформления"
+        featured: true
     name: Обновление магазина Taj Bazar без смены оформления
     year: "08.2026"
     role: Веб-разработка и автоматизация
@@ -1236,6 +1420,11 @@ projects:
         url: /showcase/tajbazar-store-upgrade/
         type: product
   - slug: creatium-contact-widget
+    media:
+      - type: image
+        src: /media/projects/creatium-contact-widget/editorial-cover.webp
+        alt: "Иллюстрация: Контактный виджет на действующем сайте Creatium"
+        featured: true
     name: Контактный виджет на действующем сайте Creatium
     year: "01.2026"
     role: Веб-разработка и автоматизация
@@ -1251,6 +1440,11 @@ projects:
         url: /showcase/creatium-contact-widget/
         type: product
   - slug: vk-widget-metrica
+    media:
+      - type: image
+        src: /media/projects/vk-widget-metrica/editorial-cover.webp
+        alt: "Иллюстрация: Подключение ВКонтакте и очистка дублей Метрики"
+        featured: true
     name: Подключение ВКонтакте и очистка дублей Метрики
     year: "09.2026"
     role: Веб-разработка и автоматизация
@@ -1311,6 +1505,11 @@ projects:
         alt: Публичная главная «Фаэтон»
         featured: true
   - slug: header-logo-and-search
+    media:
+      - type: image
+        src: /media/projects/header-logo-and-search/editorial-cover.webp
+        alt: "Иллюстрация: Исправление логотипа и замена поиска в шапке сайта"
+        featured: true
     name: Исправление логотипа и замена поиска в шапке сайта
     year: "05.2026"
     role: Веб-разработка и автоматизация
@@ -1327,6 +1526,11 @@ projects:
         url: /showcase/header-logo-and-search/
         type: product
   - slug: generator-catalog-variants
+    media:
+      - type: image
+        src: /media/projects/generator-catalog-variants/editorial-cover.webp
+        alt: "Иллюстрация: Каталог генераторов из нескольких выгрузок поставщиков"
+        featured: true
     name: Каталог генераторов из нескольких выгрузок поставщиков
     year: "03.2026"
     role: Веб-разработка и автоматизация
@@ -1345,6 +1549,11 @@ projects:
         url: /showcase/generator-catalog-variants/
         type: product
   - slug: plumbing-catalog-selection
+    media:
+      - type: image
+        src: /media/projects/plumbing-catalog-selection/editorial-cover.webp
+        alt: "Иллюстрация: Отбор и импорт большого каталога сантехники"
+        featured: true
     name: Отбор и импорт большого каталога сантехники
     year: "05.2025"
     role: Веб-разработка и автоматизация
@@ -1363,6 +1572,11 @@ projects:
         url: /showcase/plumbing-catalog-selection/
         type: product
   - slug: bitrix-staging-import
+    media:
+      - type: image
+        src: /media/projects/bitrix-staging-import/editorial-cover.webp
+        alt: "Иллюстрация: Перенос товаров из 1С-Битрикс в тестовый WooCommerce"
+        featured: true
     name: Перенос товаров из 1С-Битрикс в тестовый WooCommerce
     year: "05.2025"
     role: Веб-разработка и автоматизация
@@ -1380,6 +1594,11 @@ projects:
         url: /showcase/bitrix-staging-import/
         type: product
   - slug: filament-savoy-storefront
+    media:
+      - type: image
+        src: /media/projects/filament-savoy-storefront/editorial-cover.webp
+        alt: "Иллюстрация: Filament Store: восстановление витрины и SEO-шаблонов"
+        featured: true
     name: "Filament Store: восстановление витрины и SEO-шаблонов"
     year: "03.2025"
     role: Веб-разработка и автоматизация
@@ -1398,6 +1617,11 @@ projects:
         url: /showcase/filament-savoy-storefront/
         type: product
   - slug: ozon-pet-catalog
+    media:
+      - type: image
+        src: /media/projects/ozon-pet-catalog/editorial-cover.webp
+        alt: "Иллюстрация: Из выгрузок Ozon в каталог товаров для животных"
+        featured: true
     name: Из выгрузок Ozon в каталог товаров для животных
     year: "11.2025"
     role: Веб-разработка и автоматизация
@@ -1416,6 +1640,11 @@ projects:
         url: /showcase/ozon-pet-catalog/
         type: product
   - slug: batch-watermark-images
+    media:
+      - type: image
+        src: /media/projects/batch-watermark-images/editorial-cover.webp
+        alt: "Иллюстрация: Пакетная обработка 914 товарных фотографий"
+        featured: true
     name: Пакетная обработка 914 товарных фотографий
     year: "02.2026"
     role: Веб-разработка и автоматизация
@@ -1433,6 +1662,11 @@ projects:
         url: /showcase/batch-watermark-images/
         type: product
   - slug: gadget-store-mobile-cart
+    media:
+      - type: image
+        src: /media/projects/gadget-store-mobile-cart/editorial-cover.webp
+        alt: "Иллюстрация: Мобильное меню и корзина магазина гаджетов"
+        featured: true
     name: Мобильное меню и корзина магазина гаджетов
     year: "07.2025"
     role: Веб-разработка и автоматизация
@@ -1471,6 +1705,11 @@ projects:
         url: /showcase/promarko-astra-foundation/
         type: product
   - slug: diamond-grinding-products
+    media:
+      - type: image
+        src: /media/projects/diamond-grinding-products/editorial-cover.webp
+        alt: "Иллюстрация: Подготовка и загрузка алмазных шлифовальных головок"
+        featured: true
     name: Подготовка и загрузка алмазных шлифовальных головок
     year: "08.2026"
     role: Веб-разработка и автоматизация
@@ -1510,6 +1749,11 @@ projects:
         alt: Публичная главная сайта «Профи74»
         featured: true
   - slug: messenger-widget-code-handoff
+    media:
+      - type: image
+        src: /media/projects/messenger-widget-code-handoff/widget-desktop-render.png
+        alt: "Открытое меню виджета с шестью способами связи, экран 1200×900"
+        featured: true
     name: Готовый виджет мессенджеров на HTML CSS и JS
     year: "07.2026"
     role: Веб-разработка и автоматизация
@@ -1528,6 +1772,11 @@ projects:
         url: /showcase/messenger-widget-code-handoff/
         type: product
   - slug: woocommerce-attribute-workflow
+    media:
+      - type: image
+        src: /media/projects/woocommerce-attribute-workflow/editorial-cover.webp
+        alt: "Иллюстрация: Консультация по массовой правке атрибутов WooCommerce"
+        featured: true
     name: Консультация по массовой правке атрибутов WooCommerce
     year: "02.2024"
     role: Веб-разработка и автоматизация
@@ -1546,6 +1795,11 @@ projects:
         url: /showcase/woocommerce-attribute-workflow/
         type: product
   - slug: wordpress-internal-https
+    media:
+      - type: image
+        src: /media/projects/wordpress-internal-https/editorial-cover.webp
+        alt: "Иллюстрация: Исправление внутренних HTTP-ссылок в WordPress"
+        featured: true
     name: Исправление внутренних HTTP-ссылок в WordPress
     year: "09.2020"
     role: Веб-разработка и автоматизация
@@ -1563,6 +1817,11 @@ projects:
         url: /showcase/wordpress-internal-https/
         type: product
   - slug: breez-api-catalog
+    media:
+      - type: image
+        src: /media/projects/breez-api-catalog/editorial-cover.webp
+        alt: "Иллюстрация: Импорт 2 744 товаров Breez по API в WooCommerce"
+        featured: true
     name: Импорт 2 744 товаров Breez по API в WooCommerce
     year: "09.2025"
     role: Веб-разработка и автоматизация
@@ -1582,6 +1841,11 @@ projects:
         url: /showcase/breez-api-catalog/
         type: product
   - slug: aurora-xml-price-stock
+    media:
+      - type: image
+        src: /media/projects/aurora-xml-price-stock/editorial-cover.webp
+        alt: "Иллюстрация: Цены комплектов и остатки из XML-фида Aurora"
+        featured: true
     name: Цены комплектов и остатки из XML-фида Aurora
     year: "09.2025"
     role: Веб-разработка и автоматизация
@@ -1600,6 +1864,11 @@ projects:
         url: /showcase/aurora-xml-price-stock/
         type: product
   - slug: vstrade-supplier-pricing
+    media:
+      - type: image
+        src: /media/projects/vstrade-supplier-pricing/editorial-cover.webp
+        alt: "Иллюстрация: Импорт «ВсТрейд» и обновление цен и остатков"
+        featured: true
     name: Импорт «ВсТрейд» и обновление цен и остатков
     year: "07.2025"
     role: Веб-разработка и автоматизация
@@ -1617,6 +1886,11 @@ projects:
         url: /showcase/vstrade-supplier-pricing/
         type: product
   - slug: astra-editable-homepage
+    media:
+      - type: image
+        src: /media/projects/astra-editable-homepage/editorial-cover.webp
+        alt: "Иллюстрация: Редактируемая главная WordPress по макету на Astra"
+        featured: true
     name: Редактируемая главная WordPress по макету на Astra
     year: "10.2025"
     role: Веб-разработка и автоматизация
@@ -1635,12 +1909,15 @@ projects:
         url: /showcase/astra-editable-homepage/
         type: product
   - slug: welding-supplier-import
-    name: Загрузка каталога сварочного оборудования в WooCommerce
+    media:
+      - type: image
+        src: /media/projects/welding-supplier-import/editorial-cover.webp
+        alt: "Иллюстрация: Импорт товаров в WooCommerce: каталог сварочного оборудования"
+        featured: true
+    name: "Импорт товаров в WooCommerce: каталог сварочного оборудования"
+    description: "Загрузил сварочное оборудование из файлов поставщика в действующий магазин WooCommerce. Показал, как найти товары и почему новая категория не появляется в ручном меню."
     year: "10.2025"
     role: Веб-разработка и автоматизация
-    description: На действующей витрине требовалось разместить новую линейку
-      сварочного оборудования из готовых файлов. Клиенту важно было понимать,
-      почему раздел в каталоге и пункт меню управляются по-разному.
     stack:
       - WooCommerce
       - Catalog import
@@ -1652,12 +1929,10 @@ projects:
         url: /showcase/welding-supplier-import/
         type: product
   - slug: elementor-editor-recovery
-    name: Восстановление редактора Elementor после ошибки
+    name: "Не работает Elementor: восстановление редактора WordPress"
+    description: "Вернул доступ к редактору Elementor после критической ошибки WordPress. Клиент проверил и принял восстановление."
     year: "04.2026"
     role: Веб-разработка и автоматизация
-    description: Критическая ошибка WordPress мешала редактировать сайт через
-      Elementor. Нужно было вернуть рабочий редактор, не смешивая ремонт с
-      отдельным обновлением PHP или переделкой страниц.
     stack:
       - WordPress
       - Elementor
@@ -1674,12 +1949,15 @@ projects:
         alt: Публичная главная сайта «Фаэтон»
         featured: true
   - slug: php8-layout-repair
-    name: Переход на PHP 8 с ремонтом вёрстки сайта
+    media:
+      - type: image
+        src: /media/projects/php8-layout-repair/editorial-cover.webp
+        alt: "Иллюстрация: Переход на PHP 8 в WordPress: ремонт вёрстки каталога"
+        featured: true
+    name: "Переход на PHP 8 в WordPress: ремонт вёрстки каталога"
+    description: "Перевёл сайт на WordPress на PHP 8 и исправил вёрстку. Перед обновлением разобрался, где каталог фильтрует товары, а где открывает готовую подборку."
     year: "06.2026"
     role: Веб-разработка и автоматизация
-    description: Заказчику нужно было обновить серверную среду, не потеряв рабочий
-      каталог. Перед обновлением требовалось отделить дефекты интерфейса от
-      особенностей вручную заполненных страниц меток.
     stack:
       - WordPress
       - PHP 8
@@ -1691,12 +1969,15 @@ projects:
         url: /showcase/php8-layout-repair/
         type: product
   - slug: aurora-storefront-availability
-    name: Статусы наличия и сроки поставки на витрине Aurora
+    media:
+      - type: image
+        src: /media/projects/aurora-storefront-availability/editorial-cover.webp
+        alt: "Иллюстрация: Наличие товара в WooCommerce: сроки поставки Aurora"
+        featured: true
+    name: "Наличие товара в WooCommerce: сроки поставки Aurora"
+    description: "Настроил показ сроков поставки Aurora в WooCommerce. Убрал повтор статуса в каталоге и отдельно проверил, почему на витрине расходились цены."
     year: "09.2025"
     role: Веб-разработка и автоматизация
-    description: После настройки фида покупателю нужно было показать, какие товары
-      можно получить сразу, а какие придётся ждать. Повторяющиеся подписи в
-      списке перегружали карточки.
     stack:
       - WooCommerce
       - W3 Total Cache
@@ -1708,6 +1989,11 @@ projects:
         url: /showcase/aurora-storefront-availability/
         type: product
   - slug: checkout-contact-foundation
+    media:
+      - type: image
+        src: /media/projects/checkout-contact-foundation/editorial-cover.webp
+        alt: "Иллюстрация: Доработка оформления заказа и контактов WooCommerce"
+        featured: true
     name: Доработка оформления заказа и контактов WooCommerce
     year: "03.2025"
     role: Веб-разработка и автоматизация
@@ -1725,6 +2011,11 @@ projects:
         url: /showcase/checkout-contact-foundation/
         type: product
   - slug: animated-max-telegram-widget
+    media:
+      - type: image
+        src: /media/projects/animated-max-telegram-widget/editorial-cover.webp
+        alt: "Иллюстрация: Анимированный контактный виджет MAX и Telegram"
+        featured: true
     name: Анимированный контактный виджет MAX и Telegram
     year: "02.2026"
     role: Веб-разработка и автоматизация
@@ -1742,6 +2033,11 @@ projects:
         url: /showcase/animated-max-telegram-widget/
         type: product
   - slug: messenger-and-email-leads
+    media:
+      - type: image
+        src: /media/projects/messenger-and-email-leads/editorial-cover.webp
+        alt: "Иллюстрация: Новый виджет связи и восстановление формы заявки"
+        featured: true
     name: Новый виджет связи и восстановление формы заявки
     year: "05.2026"
     role: Веб-разработка и автоматизация
@@ -1761,6 +2057,11 @@ projects:
         url: /showcase/messenger-and-email-leads/
         type: product
   - slug: osmokot-product-page-repair
+    media:
+      - type: image
+        src: /media/projects/osmokot-product-page-repair/editorial-cover.webp
+        alt: "Иллюстрация: Ремонт карточки товара и шаблона магазина «Осмокот»"
+        featured: true
     name: Ремонт карточки товара и шаблона магазина «Осмокот»
     year: "02.2024"
     role: Веб-разработка и автоматизация
@@ -1778,6 +2079,11 @@ projects:
         url: /showcase/osmokot-product-page-repair/
         type: product
   - slug: woodmart-theme-rebuild
+    media:
+      - type: image
+        src: /media/projects/woodmart-theme-rebuild/editorial-cover.webp
+        alt: "Иллюстрация: Обновление WoodMart с пересборкой шапки и футера"
+        featured: true
     name: Обновление WoodMart с пересборкой шапки и футера
     year: "04.2026"
     role: Веб-разработка и автоматизация
@@ -1795,6 +2101,11 @@ projects:
         url: /showcase/woodmart-theme-rebuild/
         type: product
   - slug: woocommerce-cart-recovery
+    media:
+      - type: image
+        src: /media/projects/woocommerce-cart-recovery/editorial-cover.webp
+        alt: "Иллюстрация: Восстановление корзины и чекаута WooCommerce"
+        featured: true
     name: Восстановление корзины и чекаута WooCommerce
     year: "02.2024"
     role: Веб-разработка и автоматизация
@@ -1812,6 +2123,11 @@ projects:
         url: /showcase/woocommerce-cart-recovery/
         type: product
   - slug: dpd-woocommerce-setup
+    media:
+      - type: image
+        src: /media/projects/dpd-woocommerce-setup/editorial-cover.webp
+        alt: "Иллюстрация: r-ferra.ru: настройка доставки DPD в WooCommerce"
+        featured: true
     name: "r-ferra.ru: настройка DPD в WooCommerce"
     year: "02.2024"
     role: Веб-разработка и автоматизация
@@ -1829,6 +2145,11 @@ projects:
         url: /showcase/dpd-woocommerce-setup/
         type: product
   - slug: paypal-standard-checkout
+    media:
+      - type: image
+        src: /media/projects/paypal-standard-checkout/editorial-cover.webp
+        alt: "Иллюстрация: Совместимость PayPal и товарный блок в чекауте"
+        featured: true
     name: Совместимость PayPal и товарный блок в чекауте
     year: "02.2024"
     role: Веб-разработка и автоматизация
@@ -1846,6 +2167,11 @@ projects:
         url: /showcase/paypal-standard-checkout/
         type: product
   - slug: xlsx-large-catalog
+    media:
+      - type: image
+        src: /media/projects/xlsx-large-catalog/editorial-cover.webp
+        alt: "Иллюстрация: Массовая загрузка более 15 тысяч позиций из XLSX"
+        featured: true
     name: Массовая загрузка более 15 тысяч позиций из XLSX
     year: "04.2025"
     role: Веб-разработка и автоматизация
@@ -1864,6 +2190,11 @@ projects:
         url: /showcase/xlsx-large-catalog/
         type: product
   - slug: tub-store-mobile-layout
+    media:
+      - type: image
+        src: /media/projects/tub-store-mobile-layout/editorial-cover.webp
+        alt: "Иллюстрация: Мобильная вёрстка магазина купелей и правки корзины"
+        featured: true
     name: Мобильная вёрстка магазина купелей и правки корзины
     year: "11.2024"
     role: Веб-разработка и автоматизация
@@ -1905,6 +2236,11 @@ projects:
         url: /showcase/cosmetics-woodmart-migration/
         type: product
   - slug: daichi-two-stage-catalog
+    media:
+      - type: image
+        src: /media/projects/daichi-two-stage-catalog/editorial-cover.webp
+        alt: "Иллюстрация: Импорт ассортимента Daichi через двухчастный API"
+        featured: true
     name: Импорт ассортимента Daichi через двухчастный API
     year: "04.2025"
     role: Веб-разработка и автоматизация
@@ -1923,6 +2259,11 @@ projects:
         url: /showcase/daichi-two-stage-catalog/
         type: product
   - slug: champs-catalog-structure
+    media:
+      - type: image
+        src: /media/projects/champs-catalog-structure/editorial-cover.webp
+        alt: "Иллюстрация: Структура каталога, фильтры и адреса магазина Champs"
+        featured: true
     name: Структура каталога, фильтры и адреса магазина Champs
     year: "10.2023"
     role: Веб-разработка и автоматизация
@@ -1940,6 +2281,11 @@ projects:
         url: /showcase/champs-catalog-structure/
         type: product
   - slug: paypal-checkout-presentation
+    media:
+      - type: image
+        src: /media/projects/paypal-checkout-presentation/editorial-cover.webp
+        alt: "Иллюстрация: Упрощение формы чекаута после настройки PayPal"
+        featured: true
     name: Упрощение формы чекаута после настройки PayPal
     year: "02.2024"
     role: Веб-разработка и автоматизация
@@ -1979,6 +2325,11 @@ projects:
         alt: Публичная главная клининговой компании
         featured: true
   - slug: tub-store-guest-checkout
+    media:
+      - type: image
+        src: /media/projects/tub-store-guest-checkout/editorial-cover.webp
+        alt: "Иллюстрация: Оптимизация магазина купелей и гостевого чекаута"
+        featured: true
     name: Оптимизация магазина купелей и гостевого чекаута
     year: "11.2024"
     role: Веб-разработка и автоматизация
@@ -2020,6 +2371,11 @@ projects:
         alt: Публичная главная магазина Circa Outlet
         featured: true
   - slug: torin-fashion-import
+    media:
+      - type: image
+        src: /media/projects/torin-fashion-import/editorial-cover.webp
+        alt: "Иллюстрация: Torin Fashion: перенос ассортимента одежды"
+        featured: true
     name: "Torin Fashion: перенос ассортимента одежды"
     year: "03.2026"
     role: Веб-разработка и автоматизация
@@ -2037,6 +2393,11 @@ projects:
         url: /showcase/torin-fashion-import/
         type: product
   - slug: dollor-feed-pricing
+    media:
+      - type: image
+        src: /media/projects/dollor-feed-pricing/editorial-cover.webp
+        alt: "Иллюстрация: DOLLOR: импорт оборудования и обновление цен"
+        featured: true
     name: "DOLLOR: импорт оборудования и обновление цен"
     year: "06.2026"
     role: Веб-разработка и автоматизация
@@ -2054,6 +2415,11 @@ projects:
         url: /showcase/dollor-feed-pricing/
         type: product
   - slug: footwear-variation-import
+    media:
+      - type: image
+        src: /media/projects/footwear-variation-import/editorial-cover.webp
+        alt: "Иллюстрация: Шаблон повторного импорта вариаций обуви"
+        featured: true
     name: Шаблон повторного импорта вариаций обуви
     year: "11.2024"
     role: Веб-разработка и автоматизация
@@ -2071,6 +2437,11 @@ projects:
         url: /showcase/footwear-variation-import/
         type: product
   - slug: construction-catalog-variants
+    media:
+      - type: image
+        src: /media/projects/construction-catalog-variants/editorial-cover.webp
+        alt: "Иллюстрация: Строительный каталог: вариации, фильтры и поиск"
+        featured: true
     name: "Строительный каталог: вариации, фильтры и поиск"
     year: "06.2024"
     role: Веб-разработка и автоматизация
@@ -2089,6 +2460,11 @@ projects:
         url: /showcase/construction-catalog-variants/
         type: product
   - slug: xml-variable-catalog-refresh
+    media:
+      - type: image
+        src: /media/projects/xml-variable-catalog-refresh/editorial-cover.webp
+        alt: "Иллюстрация: XML-импорт вариативных товаров с наценкой"
+        featured: true
     name: XML-импорт вариативных товаров с наценкой
     year: "12.2023"
     role: Веб-разработка и автоматизация
@@ -2107,6 +2483,11 @@ projects:
         url: /showcase/xml-variable-catalog-refresh/
         type: product
   - slug: zipal-listings-schedule
+    media:
+      - type: image
+        src: /media/projects/zipal-listings-schedule/editorial-cover.webp
+        alt: "Иллюстрация: Обновление объявлений недвижимости из Zipal каждые 6 часов"
+        featured: true
     name: Обновление объявлений недвижимости из Zipal каждые 6 часов
     year: "11.2018"
     role: Веб-разработка и автоматизация
@@ -2124,6 +2505,11 @@ projects:
         url: /showcase/zipal-listings-schedule/
         type: product
   - slug: generator-storefront-rebuild
+    media:
+      - type: image
+        src: /media/projects/generator-storefront-rebuild/editorial-cover.webp
+        alt: "Иллюстрация: Восстановление витрины генераторов и карточек товаров"
+        featured: true
     name: Восстановление витрины генераторов и карточек товаров
     year: "04.2026"
     role: Веб-разработка и автоматизация
@@ -2141,6 +2527,11 @@ projects:
         url: /showcase/generator-storefront-rebuild/
         type: product
   - slug: megamarket-store-foundation
+    media:
+      - type: image
+        src: /media/projects/megamarket-store-foundation/editorial-cover.webp
+        alt: "Иллюстрация: Подготовка магазина на WoodMart Megamarket с SSL"
+        featured: true
     name: Подготовка магазина на WoodMart Megamarket с SSL
     year: "09.2025"
     role: Веб-разработка и автоматизация
@@ -2160,6 +2551,11 @@ projects:
         url: /showcase/megamarket-store-foundation/
         type: product
   - slug: automotive-catalog-photo-collection
+    media:
+      - type: image
+        src: /media/projects/automotive-catalog-photo-collection/editorial-cover.webp
+        alt: "Иллюстрация: Автоматический сбор фотографий каталога автотоваров"
+        featured: true
     name: Автоматический сбор фотографий каталога автотоваров
     year: "05.2025"
     role: Веб-разработка и автоматизация
@@ -2177,6 +2573,11 @@ projects:
         url: /showcase/automotive-catalog-photo-collection/
         type: product
   - slug: woocommerce-template-recovery
+    media:
+      - type: image
+        src: /media/projects/woocommerce-template-recovery/editorial-cover.webp
+        alt: "Иллюстрация: Ремонт категорий и меню WooCommerce после обновления"
+        featured: true
     name: Ремонт категорий и меню WooCommerce после обновления
     year: "06.2025"
     role: Веб-разработка и автоматизация
@@ -2195,6 +2596,11 @@ projects:
         url: /showcase/woocommerce-template-recovery/
         type: product
   - slug: prodamus-discount-repair
+    media:
+      - type: image
+        src: /media/projects/prodamus-discount-repair/editorial-cover.webp
+        alt: "Иллюстрация: Исправление скидки WooCommerce для оплаты Prodamus"
+        featured: true
     name: Исправление скидки WooCommerce для оплаты Prodamus
     year: "02.2024"
     role: Веб-разработка и автоматизация
@@ -2212,6 +2618,11 @@ projects:
         url: /showcase/prodamus-discount-repair/
         type: product
   - slug: mega-electronics-setup
+    media:
+      - type: image
+        src: /media/projects/mega-electronics-setup/editorial-cover.webp
+        alt: "Иллюстрация: Настройка витрины WoodMart Mega Electronics"
+        featured: true
     name: Настройка витрины WoodMart Mega Electronics
     year: "02.2024"
     role: Веб-разработка и автоматизация
@@ -2230,6 +2641,11 @@ projects:
         url: /showcase/mega-electronics-setup/
         type: product
   - slug: store-theme-reset
+    media:
+      - type: image
+        src: /media/projects/store-theme-reset/editorial-cover.webp
+        alt: "Иллюстрация: Перезапуск WordPress-магазина после неудачного редактирования"
+        featured: true
     name: Перезапуск WordPress-магазина после неудачного редактирования
     year: "02.2024"
     role: Веб-разработка и автоматизация
@@ -2248,6 +2664,11 @@ projects:
         url: /showcase/store-theme-reset/
         type: product
   - slug: dme-english-service-site
+    media:
+      - type: image
+        src: /media/projects/dme-english-service-site/editorial-cover.webp
+        alt: "Иллюстрация: DME Repair Service: англоязычный сайт dme.kz"
+        featured: true
     name: "DME Repair Service: англоязычный сайт dme.kz"
     year: "03.2021"
     role: Веб-разработка и автоматизация
@@ -2264,6 +2685,11 @@ projects:
         url: /showcase/dme-english-service-site/
         type: product
   - slug: hockey-insales-woodmart
+    media:
+      - type: image
+        src: /media/projects/hockey-insales-woodmart/editorial-cover.webp
+        alt: "Иллюстрация: Перенос хоккейного каталога из InSales на WoodMart"
+        featured: true
     name: Перенос хоккейного каталога из InSales на WoodMart
     year: "02.2024"
     role: Веб-разработка и автоматизация
@@ -2282,6 +2708,11 @@ projects:
         url: /showcase/hockey-insales-woodmart/
         type: product
   - slug: hockey-storefront-ux
+    media:
+      - type: image
+        src: /media/projects/hockey-storefront-ux/editorial-cover.webp
+        alt: "Иллюстрация: Редизайн карточек и мобильной витрины магазина"
+        featured: true
     name: Редизайн карточек и мобильной витрины магазина
     year: "02.2024"
     role: Веб-разработка и автоматизация
@@ -2322,6 +2753,11 @@ projects:
         alt: Публичный каталог рыболовного магазина Kaida
         featured: true
   - slug: two-store-category-repricing
+    media:
+      - type: image
+        src: /media/projects/two-store-category-repricing/editorial-cover.webp
+        alt: "Иллюстрация: Переоценка выбранных категорий двух магазинов"
+        featured: true
     name: Переоценка выбранных категорий двух магазинов
     year: "02.2024"
     role: Веб-разработка и автоматизация
@@ -2339,6 +2775,11 @@ projects:
         url: /showcase/two-store-category-repricing/
         type: product
   - slug: avangard-woodmart-foundation
+    media:
+      - type: image
+        src: /media/projects/avangard-woodmart-foundation/editorial-cover.webp
+        alt: "Иллюстрация: Стартовая настройка магазина Avangard Plus на WoodMart"
+        featured: true
     name: Стартовая настройка магазина Avangard Plus на WoodMart
     year: "02.2024"
     role: Веб-разработка и автоматизация
@@ -2380,6 +2821,11 @@ projects:
         alt: Публичная главная магазина «Русский инструмент»
         featured: true
   - slug: cdek-address-and-parcel
+    media:
+      - type: image
+        src: /media/projects/cdek-address-and-parcel/editorial-cover.webp
+        alt: "Иллюстрация: Расчёт СДЭК и адресные подсказки в чекауте"
+        featured: true
     name: Расчёт СДЭК и адресные подсказки в чекауте
     year: "04.2026"
     role: Веб-разработка и автоматизация
@@ -2398,6 +2844,11 @@ projects:
         url: /showcase/cdek-address-and-parcel/
         type: product
   - slug: xml-sewing-equipment-catalog
+    media:
+      - type: image
+        src: /media/projects/xml-sewing-equipment-catalog/editorial-cover.webp
+        alt: "Иллюстрация: Импорт швейного оборудования из XML поставщика"
+        featured: true
     name: Импорт швейного оборудования из XML поставщика
     year: "03.2026"
     role: Веб-разработка и автоматизация
@@ -2415,6 +2866,11 @@ projects:
         url: /showcase/xml-sewing-equipment-catalog/
         type: product
   - slug: yandex-mail-signature-kit
+    media:
+      - type: image
+        src: /media/projects/yandex-mail-signature-kit/editorial-cover.webp
+        alt: "Иллюстрация: Шесть корпоративных HTML-подписей для Яндекс Почты"
+        featured: true
     name: Шесть корпоративных HTML-подписей для Яндекс Почты
     year: "03.2026"
     role: Веб-разработка и автоматизация
@@ -2432,6 +2888,11 @@ projects:
         url: /showcase/yandex-mail-signature-kit/
         type: product
   - slug: bowling-woodmart-launch
+    media:
+      - type: image
+        src: /media/projects/bowling-woodmart-launch/editorial-cover.webp
+        alt: "Иллюстрация: Запуск основы магазина товаров для боулинга"
+        featured: true
     name: Запуск основы магазина товаров для боулинга
     year: "04.2024"
     role: Веб-разработка и автоматизация
@@ -2450,6 +2911,11 @@ projects:
         url: /showcase/bowling-woodmart-launch/
         type: product
   - slug: fashion-data-preparation
+    media:
+      - type: image
+        src: /media/projects/fashion-data-preparation/editorial-cover.webp
+        alt: "Иллюстрация: Парсинг каталога одежды и подготовка данных к импорту"
+        featured: true
     name: Парсинг каталога одежды и подготовка данных к импорту
     year: "02.2026"
     role: Веб-разработка и автоматизация
@@ -2468,6 +2934,11 @@ projects:
         url: /showcase/fashion-data-preparation/
         type: product
   - slug: construction-services-site
+    media:
+      - type: image
+        src: /media/projects/construction-services-site/editorial-cover.webp
+        alt: "Иллюстрация: Перестройка раздела услуг строительной компании"
+        featured: true
     name: Перестройка раздела услуг строительной компании
     year: "01.2018"
     role: Веб-разработка и автоматизация
@@ -2486,6 +2957,11 @@ projects:
         url: /showcase/construction-services-site/
         type: product
   - slug: wordpress-editor-map-recovery
+    media:
+      - type: image
+        src: /media/projects/wordpress-editor-map-recovery/editorial-cover.webp
+        alt: "Иллюстрация: Восстановление сохранения правок в редакторе WordPress"
+        featured: true
     name: Восстановление сохранения правок в редакторе WordPress
     year: "04.2026"
     role: Веб-разработка и автоматизация
@@ -2503,6 +2979,11 @@ projects:
         url: /showcase/wordpress-editor-map-recovery/
         type: product
   - slug: child-theme-store-training
+    media:
+      - type: image
+        src: /media/projects/child-theme-store-training/editorial-cover.webp
+        alt: "Иллюстрация: Ремонт темы и обучение владельца магазина"
+        featured: true
     name: Ремонт темы и обучение владельца магазина
     year: "02.2024"
     role: Веб-разработка и автоматизация
@@ -2520,6 +3001,11 @@ projects:
         url: /showcase/child-theme-store-training/
         type: product
   - slug: taxi-vehicle-booking
+    media:
+      - type: image
+        src: /media/projects/taxi-vehicle-booking/editorial-cover.webp
+        alt: "Иллюстрация: Форма выбора автомобиля для Silver Park Taxi"
+        featured: true
     name: Форма выбора автомобиля для Silver Park Taxi
     year: "02.2024"
     role: Веб-разработка и автоматизация
@@ -2537,6 +3023,11 @@ projects:
         url: /showcase/taxi-vehicle-booking/
         type: product
   - slug: taxi-mobile-car-cards
+    media:
+      - type: image
+        src: /media/projects/taxi-mobile-car-cards/editorial-cover.webp
+        alt: "Иллюстрация: Мобильные карточки автомобилей Silver Park Taxi"
+        featured: true
     name: Мобильные карточки автомобилей Silver Park Taxi
     year: "02.2024"
     role: Веб-разработка и автоматизация
@@ -2555,6 +3046,11 @@ projects:
         url: /showcase/taxi-mobile-car-cards/
         type: product
   - slug: woodmart-equipment-store
+    media:
+      - type: image
+        src: /media/projects/woodmart-equipment-store/editorial-cover.webp
+        alt: "Иллюстрация: Адаптация WoodMart для магазина техники"
+        featured: true
     name: Адаптация WoodMart для магазина техники
     year: "01.2024"
     role: Веб-разработка и автоматизация
@@ -2573,6 +3069,11 @@ projects:
         url: /showcase/woodmart-equipment-store/
         type: product
   - slug: plant-store-variation-repair
+    media:
+      - type: image
+        src: /media/projects/plant-store-variation-repair/editorial-cover.webp
+        alt: "Иллюстрация: Ремонт вариаций и регистрации магазина растений"
+        featured: true
     name: Ремонт вариаций и регистрации магазина растений
     year: "01.2024"
     role: Веб-разработка и автоматизация
@@ -2591,6 +3092,11 @@ projects:
         url: /showcase/plant-store-variation-repair/
         type: product
   - slug: furniture-catalog-csv-migration
+    media:
+      - type: image
+        src: /media/projects/furniture-catalog-csv-migration/editorial-cover.webp
+        alt: "Иллюстрация: Перенос мебельного каталога в WooCommerce"
+        featured: true
     name: Перенос мебельного каталога в WooCommerce
     year: "01.2019"
     role: Веб-разработка и автоматизация
@@ -2609,6 +3115,11 @@ projects:
         url: /showcase/furniture-catalog-csv-migration/
         type: product
   - slug: woocommerce-layout-bulk-edit-advice
+    media:
+      - type: image
+        src: /media/projects/woocommerce-layout-bulk-edit-advice/editorial-cover.webp
+        alt: "Иллюстрация: Консультация по шаблонам и каталогу WooCommerce"
+        featured: true
     name: Консультация по шаблонам и каталогу WooCommerce
     year: "04.2024"
     role: Веб-разработка и автоматизация
@@ -2627,6 +3138,11 @@ projects:
         url: /showcase/woocommerce-layout-bulk-edit-advice/
         type: product
   - slug: auto-service-site-handoff
+    media:
+      - type: image
+        src: /media/projects/auto-service-site-handoff/editorial-cover.webp
+        alt: "Иллюстрация: Пакет сайта автосервиса и инструкция по установке"
+        featured: true
     name: Пакет сайта автосервиса и инструкция по установке
     year: "07.2026"
     role: Веб-разработка и автоматизация
@@ -2644,6 +3160,11 @@ projects:
         url: /showcase/auto-service-site-handoff/
         type: product
   - slug: food-delivery-city-selector
+    media:
+      - type: image
+        src: /media/projects/food-delivery-city-selector/editorial-cover.webp
+        alt: "Иллюстрация: Выбор города на сайте доставки еды"
+        featured: true
     name: Выбор города на сайте доставки еды
     year: "11.2024"
     role: Веб-разработка и автоматизация
@@ -2661,6 +3182,11 @@ projects:
         url: /showcase/food-delivery-city-selector/
         type: product
   - slug: hvac-store-index-audit
+    media:
+      - type: image
+        src: /media/projects/hvac-store-index-audit/editorial-cover.webp
+        alt: "Иллюстрация: Техническое SEO магазина климатической техники"
+        featured: true
     name: Техническое SEO магазина климатической техники
     year: "11.2024"
     role: Веб-разработка и автоматизация
@@ -2679,6 +3205,11 @@ projects:
         url: /showcase/hvac-store-index-audit/
         type: product
   - slug: spanish-portfolio-localization
+    media:
+      - type: image
+        src: /media/projects/spanish-portfolio-localization/editorial-cover.webp
+        alt: "Иллюстрация: Испанская версия WordPress-сайта и портфолио"
+        featured: true
     name: Испанская версия WordPress-сайта и портфолио
     year: "06.2024"
     role: Веб-разработка и автоматизация
@@ -2717,6 +3248,11 @@ projects:
         alt: Публичная главная магазина освещения
         featured: true
   - slug: coffee-catalog-price-layout
+    media:
+      - type: image
+        src: /media/projects/coffee-catalog-price-layout/editorial-cover.webp
+        alt: "Иллюстрация: Карточки кофе с выбором фасовки в WooCommerce"
+        featured: true
     name: Карточки кофе с выбором фасовки в WooCommerce
     year: "05.2024"
     role: Веб-разработка и автоматизация
@@ -2734,6 +3270,11 @@ projects:
         url: /showcase/coffee-catalog-price-layout/
         type: product
   - slug: plumbing-catalog-data-handoff
+    media:
+      - type: image
+        src: /media/projects/plumbing-catalog-data-handoff/editorial-cover.webp
+        alt: "Иллюстрация: Подготовка каталога сантехники к импорту"
+        featured: true
     name: Подготовка каталога сантехники к импорту
     year: "04.2024"
     role: Веб-разработка и автоматизация
@@ -2752,6 +3293,11 @@ projects:
         url: /showcase/plumbing-catalog-data-handoff/
         type: product
   - slug: portuguese-responsive-site
+    media:
+      - type: image
+        src: /media/projects/portuguese-responsive-site/editorial-cover.webp
+        alt: "Иллюстрация: Адаптивный португалоязычный сайт по образцу"
+        featured: true
     name: Адаптивный португалоязычный сайт по образцу
     year: "03.2024"
     role: Веб-разработка и автоматизация
@@ -2836,6 +3382,11 @@ projects:
         alt: Публичная главная магазина «Мастер Грэм»
         featured: true
   - slug: roofing-store-seo
+    media:
+      - type: image
+        src: /media/projects/roofing-store-seo/editorial-cover.webp
+        alt: "Иллюстрация: SEO-метаданные магазина кровельных материалов"
+        featured: true
     name: SEO-метаданные магазина кровельных материалов
     year: "07.2024"
     role: Веб-разработка и автоматизация
@@ -2854,6 +3405,11 @@ projects:
         url: /showcase/roofing-store-seo/
         type: product
   - slug: prelaunch-wordpress-seo
+    media:
+      - type: image
+        src: /media/projects/prelaunch-wordpress-seo/editorial-cover.webp
+        alt: "Иллюстрация: SEO-подготовка WordPress перед открытием сайта"
+        featured: true
     name: SEO-подготовка WordPress перед открытием сайта
     year: "04.2024"
     role: Веб-разработка и автоматизация
@@ -2892,6 +3448,11 @@ projects:
         alt: Публичная главная сайта «ДомКлимат»
         featured: true
   - slug: altr-storefront-adaptation
+    media:
+      - type: image
+        src: /media/projects/altr-storefront-adaptation/editorial-cover.webp
+        alt: "Иллюстрация: Адаптация витрины WooCommerce на теме Altr"
+        featured: true
     name: Адаптация витрины WooCommerce на теме Altr
     year: "04.2024"
     role: Веб-разработка и автоматизация
@@ -2933,6 +3494,11 @@ projects:
         url: /showcase/hyperstroy-tool-store/
         type: product
   - slug: real-estate-photo-import-repair
+    media:
+      - type: image
+        src: /media/projects/real-estate-photo-import-repair/editorial-cover.webp
+        alt: "Иллюстрация: Исправление импорта объектов недвижимости и фото"
+        featured: true
     name: Исправление импорта объектов недвижимости и фото
     year: "11.2024"
     role: Веб-разработка и автоматизация
@@ -2951,6 +3517,11 @@ projects:
         url: /showcase/real-estate-photo-import-repair/
         type: product
   - slug: yandex-delivery-pickup-setup
+    media:
+      - type: image
+        src: /media/projects/yandex-delivery-pickup-setup/editorial-cover.webp
+        alt: "Иллюстрация: Настройка Яндекс Доставки и ПВЗ в WooCommerce"
+        featured: true
     name: Настройка Яндекс Доставки и ПВЗ в WooCommerce
     year: "08.2024"
     role: Веб-разработка и автоматизация
@@ -2969,6 +3540,11 @@ projects:
         url: /showcase/yandex-delivery-pickup-setup/
         type: product
   - slug: product-consultation-and-filters
+    media:
+      - type: image
+        src: /media/projects/product-consultation-and-filters/editorial-cover.webp
+        alt: "Иллюстрация: Форма консультации и фильтры магазина WooCommerce"
+        featured: true
     name: Форма консультации и фильтры магазина WooCommerce
     year: "08.2024"
     role: Веб-разработка и автоматизация
@@ -2986,6 +3562,11 @@ projects:
         url: /showcase/product-consultation-and-filters/
         type: product
   - slug: hvac-category-filter-templates
+    media:
+      - type: image
+        src: /media/projects/hvac-category-filter-templates/editorial-cover.webp
+        alt: "Иллюстрация: Шаблоны фильтров для категорий климатической техники"
+        featured: true
     name: Шаблоны фильтров для категорий климатической техники
     year: "04.2024"
     role: Веб-разработка и автоматизация
@@ -3004,6 +3585,11 @@ projects:
         url: /showcase/hvac-category-filter-templates/
         type: product
   - slug: flooring-catalog-id-refresh
+    media:
+      - type: image
+        src: /media/projects/flooring-catalog-id-refresh/editorial-cover.webp
+        alt: "Иллюстрация: Переимпорт каталога напольных покрытий по ID"
+        featured: true
     name: Переимпорт каталога напольных покрытий по ID
     year: "03.2024"
     role: Веб-разработка и автоматизация
@@ -3020,6 +3606,11 @@ projects:
         url: /showcase/flooring-catalog-id-refresh/
         type: product
   - slug: acf-homepage-update-recovery
+    media:
+      - type: image
+        src: /media/projects/acf-homepage-update-recovery/editorial-cover.webp
+        alt: "Иллюстрация: Восстановление главной WordPress с контентом ACF"
+        featured: true
     name: Восстановление главной WordPress с контентом ACF
     year: "04.2024"
     role: Веб-разработка и автоматизация
@@ -3057,6 +3648,11 @@ projects:
         alt: Публичная главная каталога «СилБет-Трейд»
         featured: true
   - slug: yandex-crawl-parameter-cleanup
+    media:
+      - type: image
+        src: /media/projects/yandex-crawl-parameter-cleanup/editorial-cover.webp
+        alt: "Иллюстрация: Устранение лишних URL в Яндекс Вебмастере"
+        featured: true
     name: Устранение лишних URL в Яндекс Вебмастере
     year: "04.2024"
     role: Веб-разработка и автоматизация
@@ -3075,6 +3671,11 @@ projects:
         url: /showcase/yandex-crawl-parameter-cleanup/
         type: product
   - slug: lighting-catalog-staged-import
+    media:
+      - type: image
+        src: /media/projects/lighting-catalog-staged-import/editorial-cover.webp
+        alt: "Иллюстрация: Поэтапный импорт большого каталога освещения"
+        featured: true
     name: Поэтапный импорт большого каталога освещения
     year: "04.2024"
     role: Веб-разработка и автоматизация
@@ -3093,6 +3694,11 @@ projects:
         url: /showcase/lighting-catalog-staged-import/
         type: product
   - slug: lighting-catalog-navigation
+    media:
+      - type: image
+        src: /media/projects/lighting-catalog-navigation/editorial-cover.webp
+        alt: "Иллюстрация: Навигация и фильтры большого каталога освещения"
+        featured: true
     name: Навигация и фильтры большого каталога освещения
     year: "05.2024"
     role: Веб-разработка и автоматизация
@@ -3111,6 +3717,11 @@ projects:
         url: /showcase/lighting-catalog-navigation/
         type: product
   - slug: fastener-specification-display
+    media:
+      - type: image
+        src: /media/projects/fastener-specification-display/editorial-cover.webp
+        alt: "Иллюстрация: Восстановление характеристик крепежа в WooCommerce"
+        featured: true
     name: Восстановление характеристик крепежа в WooCommerce
     year: "06.2024"
     role: Веб-разработка и автоматизация
@@ -3129,6 +3740,11 @@ projects:
         url: /showcase/fastener-specification-display/
         type: product
   - slug: fastener-catalog-attribute-filters
+    media:
+      - type: image
+        src: /media/projects/fastener-catalog-attribute-filters/editorial-cover.webp
+        alt: "Иллюстрация: Фильтры каталога крепежа по характеристикам"
+        featured: true
     name: Фильтры каталога крепежа по характеристикам
     year: "06.2024"
     role: Веб-разработка и автоматизация
@@ -3146,6 +3762,11 @@ projects:
         url: /showcase/fastener-catalog-attribute-filters/
         type: product
   - slug: transport-site-media-repair
+    media:
+      - type: image
+        src: /media/projects/transport-site-media-repair/editorial-cover.webp
+        alt: "Иллюстрация: Адаптивное видео и навигация сайта перевозок"
+        featured: true
     name: Адаптивное видео и навигация сайта перевозок
     year: "04.2024"
     role: Веб-разработка и автоматизация
@@ -3162,6 +3783,11 @@ projects:
         url: /showcase/transport-site-media-repair/
         type: product
   - slug: bgtgroup-technical-seo-performance
+    media:
+      - type: image
+        src: /media/projects/bgtgroup-technical-seo-performance/editorial-cover.webp
+        alt: "Иллюстрация: BGT Group: техническое SEO и скорость сайта"
+        featured: true
     name: "BGT Group: техническое SEO и скорость сайта"
     year: "02.2024"
     role: Веб-разработка и автоматизация
@@ -3180,6 +3806,11 @@ projects:
         url: /showcase/bgtgroup-technical-seo-performance/
         type: product
   - slug: edible-bouquet-catalog-data
+    media:
+      - type: image
+        src: /media/projects/edible-bouquet-catalog-data/editorial-cover.webp
+        alt: "Иллюстрация: Подготовка каталога съедобных букетов к импорту"
+        featured: true
     name: Подготовка каталога съедобных букетов к импорту
     year: "01.2024"
     role: Веб-разработка и автоматизация
@@ -3197,6 +3828,11 @@ projects:
         url: /showcase/edible-bouquet-catalog-data/
         type: product
   - slug: woocommerce-product-template-training
+    media:
+      - type: image
+        src: /media/projects/woocommerce-product-template-training/editorial-cover.webp
+        alt: "Иллюстрация: Шаблоны товарных страниц WooCommerce: настройка и обучение"
+        featured: true
     name: "Шаблоны товарных страниц WooCommerce: настройка и обучение"
     year: "01.2024"
     role: Веб-разработка и автоматизация
@@ -3215,6 +3851,11 @@ projects:
         url: /showcase/woocommerce-product-template-training/
         type: product
   - slug: woocommerce-native-order-statuses
+    media:
+      - type: image
+        src: /media/projects/woocommerce-native-order-statuses/editorial-cover.webp
+        alt: "Иллюстрация: Возврат штатных статусов заказов WooCommerce"
+        featured: true
     name: Возврат штатных статусов заказов WooCommerce
     year: "01.2024"
     role: Веб-разработка и автоматизация
@@ -3231,6 +3872,11 @@ projects:
         url: /showcase/woocommerce-native-order-statuses/
         type: product
   - slug: woocommerce-admin-email-items
+    media:
+      - type: image
+        src: /media/projects/woocommerce-admin-email-items/editorial-cover.webp
+        alt: "Иллюстрация: Состав заказа в письмах менеджеру WooCommerce"
+        featured: true
     name: Состав заказа в письмах менеджеру WooCommerce
     year: "01.2024"
     role: Веб-разработка и автоматизация
@@ -3246,6 +3892,11 @@ projects:
         url: /showcase/woocommerce-admin-email-items/
         type: product
   - slug: booking-form-email-recovery
+    media:
+      - type: image
+        src: /media/projects/booking-form-email-recovery/editorial-cover.webp
+        alt: "Иллюстрация: Восстановление писем из форм бронирования"
+        featured: true
     name: Восстановление писем из форм бронирования
     year: "01.2024"
     role: Веб-разработка и автоматизация
@@ -3263,6 +3914,11 @@ projects:
         url: /showcase/booking-form-email-recovery/
         type: product
   - slug: cart-gift-thresholds
+    media:
+      - type: image
+        src: /media/projects/cart-gift-thresholds/editorial-cover.webp
+        alt: "Иллюстрация: WooCommerce: изменение порогов подарков в корзине доставки"
+        featured: true
     name: "WooCommerce: изменение порогов подарков в корзине"
     year: "01.2024"
     role: Веб-разработка и автоматизация
@@ -3280,6 +3936,11 @@ projects:
         url: /showcase/cart-gift-thresholds/
         type: product
   - slug: door-catalog-variation-import
+    media:
+      - type: image
+        src: /media/projects/door-catalog-variation-import/editorial-cover.webp
+        alt: "Иллюстрация: Импорт дверей с выбором цвета и размера"
+        featured: true
     name: Импорт дверей с выбором цвета и размера
     year: "12.2023"
     role: Веб-разработка и автоматизация
@@ -3298,6 +3959,11 @@ projects:
         url: /showcase/door-catalog-variation-import/
         type: product
   - slug: tilda-yml-specifications
+    media:
+      - type: image
+        src: /media/projects/tilda-yml-specifications/editorial-cover.webp
+        alt: "Иллюстрация: Доработка YML-фида из Tilda для Яндекса"
+        featured: true
     name: Доработка YML-фида из Tilda для Яндекса
     year: "10.2023"
     role: Веб-разработка и автоматизация
@@ -3316,6 +3982,11 @@ projects:
         url: /showcase/tilda-yml-specifications/
         type: product
   - slug: yookassa-webhook-recovery
+    media:
+      - type: image
+        src: /media/projects/yookassa-webhook-recovery/editorial-cover.webp
+        alt: "Иллюстрация: ЮKassa + WooCommerce: восстановление статусов и писем об оплате"
+        featured: true
     name: "ЮKassa + WooCommerce: восстановление статусов и писем об оплате"
     year: "10.2023"
     role: Веб-разработка и автоматизация
@@ -3358,6 +4029,11 @@ projects:
         url: /showcase/garland-catalog-import-training/
         type: product
   - slug: estate-renovation-astra-site
+    media:
+      - type: image
+        src: /media/projects/estate-renovation-astra-site/pomesste-historical-desktop.webp
+        alt: "Настольный макет сайта «Поместье» по теме Astra, контакты скрыты в публичной копии"
+        featured: true
     name: Сайт ремонтной компании «Поместье» на Astra
     year: "10.2023"
     role: Веб-разработка и автоматизация
@@ -3398,6 +4074,11 @@ projects:
         url: /showcase/car-buyback-site-with-blog/
         type: product
   - slug: related-articles-product-tabs
+    media:
+      - type: image
+        src: /media/projects/related-articles-product-tabs/editorial-cover.webp
+        alt: "Иллюстрация: Связанные статьи во вкладках товаров WooCommerce"
+        featured: true
     name: Связанные статьи во вкладках товаров WooCommerce
     year: "12.2023"
     role: Веб-разработка и автоматизация
@@ -3414,6 +4095,11 @@ projects:
         url: /showcase/related-articles-product-tabs/
         type: product
   - slug: metrica-ecommerce-purchase-goals
+    media:
+      - type: image
+        src: /media/projects/metrica-ecommerce-purchase-goals/editorial-cover.webp
+        alt: "Иллюстрация: Электронная торговля и цели Яндекс Метрики"
+        featured: true
     name: Электронная торговля и цели Яндекс Метрики
     year: "09.2023"
     role: Веб-разработка и автоматизация
@@ -3430,6 +4116,11 @@ projects:
         url: /showcase/metrica-ecommerce-purchase-goals/
         type: product
   - slug: wordpress-webp-image-workflow
+    media:
+      - type: image
+        src: /media/projects/wordpress-webp-image-workflow/editorial-cover.webp
+        alt: "Иллюстрация: Оптимизация изображений и настройка WebP"
+        featured: true
     name: Оптимизация изображений и настройка WebP
     year: "09.2023"
     role: Веб-разработка и автоматизация
@@ -3448,6 +4139,11 @@ projects:
         url: /showcase/wordpress-webp-image-workflow/
         type: product
   - slug: academy-opt-one-page-checkout
+    media:
+      - type: image
+        src: /media/projects/academy-opt-one-page-checkout/editorial-cover.webp
+        alt: "Иллюстрация: Одностраничная покупка курса с оплатой Тинькофф"
+        featured: true
     name: Одностраничная покупка курса с оплатой Тинькофф
     year: "09.2023"
     role: Веб-разработка и автоматизация
@@ -3466,6 +4162,11 @@ projects:
         url: /showcase/academy-opt-one-page-checkout/
         type: product
   - slug: cdek-pickup-without-rating
+    media:
+      - type: image
+        src: /media/projects/cdek-pickup-without-rating/editorial-cover.webp
+        alt: "Иллюстрация: Выбор пункта СДЭК без расчёта тарифа"
+        featured: true
     name: Выбор пункта СДЭК без расчёта тарифа
     year: "08.2023"
     role: Веб-разработка и автоматизация
@@ -3484,6 +4185,11 @@ projects:
         url: /showcase/cdek-pickup-without-rating/
         type: product
   - slug: woocommerce-taplink-export
+    media:
+      - type: image
+        src: /media/projects/woocommerce-taplink-export/editorial-cover.webp
+        alt: "Иллюстрация: Выгрузка каталога WooCommerce для Taplink"
+        featured: true
     name: Выгрузка каталога WooCommerce для Taplink
     year: "08.2023"
     role: Веб-разработка и автоматизация
@@ -3502,6 +4208,11 @@ projects:
         url: /showcase/woocommerce-taplink-export/
         type: product
   - slug: industrial-image-ai-upscale
+    media:
+      - type: image
+        src: /media/projects/industrial-image-ai-upscale/editorial-cover.webp
+        alt: "Иллюстрация: Увеличение фотографий мостовых ограждений с ИИ"
+        featured: true
     name: Увеличение фотографий мостовых ограждений с ИИ
     year: "07.2023"
     role: Веб-разработка и автоматизация
@@ -3519,6 +4230,11 @@ projects:
         url: /showcase/industrial-image-ai-upscale/
         type: product
   - slug: florist-scheduled-yml-feed
+    media:
+      - type: image
+        src: /media/projects/florist-scheduled-yml-feed/editorial-cover.webp
+        alt: "Иллюстрация: Обновляемый YML-фид цветочного магазина"
+        featured: true
     name: Обновляемый YML-фид цветочного магазина
     year: "07.2023"
     role: Веб-разработка и автоматизация
@@ -3560,6 +4276,11 @@ projects:
         url: /showcase/inegolhome-furniture-store/
         type: product
   - slug: gauss-image-link-export
+    media:
+      - type: image
+        src: /media/projects/gauss-image-link-export/editorial-cover.webp
+        alt: "Иллюстрация: Выгрузка артикулов и фотографий Gauss в Excel"
+        featured: true
     name: Выгрузка артикулов и фотографий Gauss в Excel
     year: "06.2023"
     role: Веб-разработка и автоматизация
@@ -3578,6 +4299,11 @@ projects:
         url: /showcase/gauss-image-link-export/
         type: product
   - slug: coffee-machine-yml-model-tag
+    media:
+      - type: image
+        src: /media/projects/coffee-machine-yml-model-tag/editorial-cover.webp
+        alt: "Иллюстрация: Отдельный тег модели в YML-фиде кофемашин"
+        featured: true
     name: Отдельный тег модели в YML-фиде кофемашин
     year: "06.2023"
     role: Веб-разработка и автоматизация
@@ -3619,6 +4345,11 @@ projects:
         url: /showcase/bite-news-wordpress-launch/
         type: product
   - slug: anta-preorder-variant-import
+    media:
+      - type: image
+        src: /media/projects/anta-preorder-variant-import/editorial-cover.webp
+        alt: "Иллюстрация: Импорт предзаказа ANTA из трёх таблиц"
+        featured: true
     name: Импорт предзаказа ANTA из трёх таблиц
     year: "05.2023"
     role: Веб-разработка и автоматизация
@@ -3637,6 +4368,11 @@ projects:
         url: /showcase/anta-preorder-variant-import/
         type: product
   - slug: spare-parts-enquiry-catalog
+    media:
+      - type: image
+        src: /media/projects/spare-parts-enquiry-catalog/editorial-cover.webp
+        alt: "Иллюстрация: Каталог запчастей без онлайн-продажи"
+        featured: true
     name: Каталог запчастей без онлайн-продажи
     year: "05.2023"
     role: Веб-разработка и автоматизация
@@ -3655,6 +4391,11 @@ projects:
         url: /showcase/spare-parts-enquiry-catalog/
         type: product
   - slug: watchdivision-home-megamenu
+    media:
+      - type: image
+        src: /media/projects/watchdivision-home-megamenu/editorial-cover.webp
+        alt: "Иллюстрация: WatchDivision: редизайн главной и мегаменю"
+        featured: true
     name: "WatchDivision: редизайн главной и мегаменю"
     year: "03.2023"
     role: Веб-разработка и автоматизация
@@ -3673,6 +4414,11 @@ projects:
         url: /showcase/watchdivision-home-megamenu/
         type: product
   - slug: english-affiliate-storefront
+    media:
+      - type: image
+        src: /media/projects/english-affiliate-storefront/editorial-cover.webp
+        alt: "Иллюстрация: Англоязычная партнёрская витрина на WoodMart"
+        featured: true
     name: Англоязычная партнёрская витрина на WoodMart
     year: "05.2023"
     role: Веб-разработка и автоматизация
@@ -3712,6 +4458,11 @@ projects:
         url: /showcase/industrial-builder-landing/
         type: product
   - slug: lingfast-language-site-foundation
+    media:
+      - type: image
+        src: /media/projects/lingfast-language-site-foundation/editorial-cover.webp
+        alt: "Иллюстрация: Lingfast: основа сайта языкового проекта"
+        featured: true
     name: "Lingfast: основа сайта языкового проекта"
     year: "11.2022"
     role: Веб-разработка и автоматизация
@@ -3730,6 +4481,11 @@ projects:
         url: /showcase/lingfast-language-site-foundation/
         type: product
   - slug: blinds-conditional-enquiry-fields
+    media:
+      - type: image
+        src: /media/projects/blinds-conditional-enquiry-fields/editorial-cover.webp
+        alt: "Иллюстрация: Зависимые поля формы заявки для сайта жалюзи"
+        featured: true
     name: Зависимые поля формы заявки для сайта жалюзи
     year: "12.2022"
     role: Веб-разработка и автоматизация
@@ -3748,6 +4504,11 @@ projects:
         url: /showcase/blinds-conditional-enquiry-fields/
         type: product
   - slug: creatium-to-elementor-header
+    media:
+      - type: image
+        src: /media/projects/creatium-to-elementor-header/editorial-cover.webp
+        alt: "Иллюстрация: Перенос шапки из Creatium в WordPress"
+        featured: true
     name: Перенос шапки из Creatium в WordPress
     year: "12.2022"
     role: Веб-разработка и автоматизация
@@ -3765,6 +4526,11 @@ projects:
         url: /showcase/creatium-to-elementor-header/
         type: product
   - slug: three-sites-dns-ssl-migration
+    media:
+      - type: image
+        src: /media/projects/three-sites-dns-ssl-migration/editorial-cover.webp
+        alt: "Иллюстрация: Координация переезда трёх сайтов: DNS и SSL"
+        featured: true
     name: "Координация переезда трёх сайтов: DNS и SSL"
     year: "10.2022"
     role: Веб-разработка и автоматизация
@@ -3783,6 +4549,11 @@ projects:
         url: /showcase/three-sites-dns-ssl-migration/
         type: product
   - slug: per-product-quantity-discounts
+    media:
+      - type: image
+        src: /media/projects/per-product-quantity-discounts/editorial-cover.webp
+        alt: "Иллюстрация: Количественные скидки по каждому товару"
+        featured: true
     name: Количественные скидки по каждому товару
     year: "03.2023"
     role: Веб-разработка и автоматизация
@@ -3800,6 +4571,11 @@ projects:
         url: /showcase/per-product-quantity-discounts/
         type: product
   - slug: generatepress-editorial-blog
+    media:
+      - type: image
+        src: /media/projects/generatepress-editorial-blog/editorial-cover.webp
+        alt: "Иллюстрация: Блог на GeneratePress: структура статей и автоматическое оглавление"
+        featured: true
     name: "Блог на GeneratePress: структура статей и оглавление"
     year: "01.2023"
     role: Веб-разработка и автоматизация
@@ -3818,6 +4594,11 @@ projects:
         url: /showcase/generatepress-editorial-blog/
         type: product
   - slug: saferoute-shipping-migration
+    media:
+      - type: image
+        src: /media/projects/saferoute-shipping-migration/editorial-cover.webp
+        alt: "Иллюстрация: Замена Shiptor на SafeRoute в WooCommerce"
+        featured: true
     name: Замена Shiptor на SafeRoute в WooCommerce
     year: "01.2023"
     role: Веб-разработка и автоматизация
@@ -3835,6 +4616,11 @@ projects:
         url: /showcase/saferoute-shipping-migration/
         type: product
   - slug: titanfox-catalog-hosting-migration
+    media:
+      - type: image
+        src: /media/projects/titanfox-catalog-hosting-migration/editorial-cover.webp
+        alt: "Иллюстрация: Titanfox: навигация каталога и смена хостинга"
+        featured: true
     name: "Titanfox: навигация каталога и смена хостинга"
     year: "03.2023"
     role: Веб-разработка и автоматизация
@@ -3853,6 +4639,11 @@ projects:
         url: /showcase/titanfox-catalog-hosting-migration/
         type: product
   - slug: grundfos-pump-catalog-import
+    media:
+      - type: image
+        src: /media/projects/grundfos-pump-catalog-import/editorial-cover.webp
+        alt: "Иллюстрация: Настройка импорта каталога насосов WooCommerce"
+        featured: true
     name: Настройка импорта каталога насосов WooCommerce
     year: "03.2023"
     role: Веб-разработка и автоматизация
@@ -3870,6 +4661,11 @@ projects:
         url: /showcase/grundfos-pump-catalog-import/
         type: product
   - slug: bobst-catalog-accordion
+    media:
+      - type: image
+        src: /media/projects/bobst-catalog-accordion/editorial-cover.webp
+        alt: "Иллюстрация: BOB-ST: плитки каталога и меню-аккордеон"
+        featured: true
     name: "BOB-ST: плитки каталога и меню-аккордеон"
     year: "12.2022"
     role: Веб-разработка и автоматизация
@@ -3887,6 +4683,11 @@ projects:
         url: /showcase/bobst-catalog-accordion/
         type: product
   - slug: engineering-store-media-regeneration
+    media:
+      - type: image
+        src: /media/projects/engineering-store-media-regeneration/editorial-cover.webp
+        alt: "Иллюстрация: Оптимизация медиатеки магазина оборудования"
+        featured: true
     name: Оптимизация медиатеки магазина оборудования
     year: "11.2022"
     role: Веб-разработка и автоматизация
@@ -3905,6 +4706,11 @@ projects:
         url: /showcase/engineering-store-media-regeneration/
         type: product
   - slug: marketlace-woodmart-transition
+    media:
+      - type: image
+        src: /media/projects/marketlace-woodmart-transition/editorial-cover.webp
+        alt: "Иллюстрация: Marketlace: переход с Astra на WoodMart"
+        featured: true
     name: "Marketlace: переход с Astra на WoodMart"
     year: "10.2022"
     role: Веб-разработка и автоматизация
@@ -3923,6 +4729,11 @@ projects:
         url: /showcase/marketlace-woodmart-transition/
         type: product
   - slug: belarus-aggregator-yml-feed
+    media:
+      - type: image
+        src: /media/projects/belarus-aggregator-yml-feed/editorial-cover.webp
+        alt: "Иллюстрация: telek.by: YML-фид WooCommerce для Shop.by и Onliner.by"
+        featured: true
     name: "telek.by: фид WooCommerce для Shop.by и Onliner.by"
     year: "09.2022"
     role: Веб-разработка и автоматизация
@@ -3941,6 +4752,11 @@ projects:
         url: /showcase/belarus-aggregator-yml-feed/
         type: product
   - slug: textili-header-import-diagnostics
+    media:
+      - type: image
+        src: /media/projects/textili-header-import-diagnostics/editorial-cover.webp
+        alt: "Иллюстрация: Textili: доработка шапки и диагностика импорта"
+        featured: true
     name: "Textili: доработка шапки и диагностика импорта"
     year: "12.2022"
     role: Веб-разработка и автоматизация
@@ -3958,6 +4774,11 @@ projects:
         url: /showcase/textili-header-import-diagnostics/
         type: product
   - slug: zooforsale-sber-launch-stage
+    media:
+      - type: image
+        src: /media/projects/zooforsale-sber-launch-stage/editorial-cover.webp
+        alt: "Иллюстрация: Zooforsale и тестовый эквайринг для Balance Group Life"
+        featured: true
     name: Zooforsale и тестовый эквайринг для Balance Group Life
     year: "12.2022"
     role: Веб-разработка и автоматизация
@@ -3975,6 +4796,11 @@ projects:
         url: /showcase/zooforsale-sber-launch-stage/
         type: product
   - slug: osama-market-store-launch
+    media:
+      - type: image
+        src: /media/projects/osama-market-store-launch/editorial-cover.webp
+        alt: "Иллюстрация: Osama Market: запуск витрины и импорт каталога"
+        featured: true
     name: "Osama Market: запуск витрины и импорт каталога"
     year: "08.2022"
     role: Веб-разработка и автоматизация
@@ -3993,6 +4819,11 @@ projects:
         url: /showcase/osama-market-store-launch/
         type: product
   - slug: grandkrovlya-import-slugs
+    media:
+      - type: image
+        src: /media/projects/grandkrovlya-import-slugs/editorial-cover.webp
+        alt: "Иллюстрация: Grandkrovlya: восстановление импорта и адресов"
+        featured: true
     name: "Grandkrovlya: восстановление импорта и адресов"
     year: "08.2022"
     role: Веб-разработка и автоматизация
@@ -4009,6 +4840,11 @@ projects:
         url: /showcase/grandkrovlya-import-slugs/
         type: product
   - slug: astola-guest-cache-layout
+    media:
+      - type: image
+        src: /media/projects/astola-guest-cache-layout/editorial-cover.webp
+        alt: "Иллюстрация: Astola: исправление вёрстки для посетителей"
+        featured: true
     name: "Astola: исправление вёрстки для посетителей"
     year: "07.2022"
     role: Веб-разработка и автоматизация
@@ -4027,6 +4863,11 @@ projects:
         url: /showcase/astola-guest-cache-layout/
         type: product
   - slug: dommebeli-instoria-catalog-rebrand
+    media:
+      - type: image
+        src: /media/projects/dommebeli-instoria-catalog-rebrand/editorial-cover.webp
+        alt: "Иллюстрация: Мебельный каталог и подготовка фото к ребрендингу"
+        featured: true
     name: Мебельный каталог и подготовка фото к ребрендингу
     year: "07.2022"
     role: Веб-разработка и автоматизация
@@ -4045,6 +4886,11 @@ projects:
         url: /showcase/dommebeli-instoria-catalog-rebrand/
         type: product
   - slug: pariscoiff-mobile-onpage-seo
+    media:
+      - type: image
+        src: /media/projects/pariscoiff-mobile-onpage-seo/editorial-cover.webp
+        alt: "Иллюстрация: Pariscoiff: внутренняя SEO-настройка и мобильные правки"
+        featured: true
     name: "Pariscoiff: внутренняя SEO-настройка и мобильные правки"
     year: "07.2022"
     role: Веб-разработка и автоматизация
@@ -4065,6 +4911,11 @@ projects:
         url: /showcase/pariscoiff-mobile-onpage-seo/
         type: product
   - slug: automotive-firmware-digital-store
+    media:
+      - type: image
+        src: /media/projects/automotive-firmware-digital-store/editorial-cover.webp
+        alt: "Иллюстрация: Магазин автомобильных прошивок с ЮKassa"
+        featured: true
     name: Магазин автомобильных прошивок с ЮKassa
     year: "07.2022"
     role: Веб-разработка и автоматизация
@@ -4083,6 +4934,11 @@ projects:
         url: /showcase/automotive-firmware-digital-store/
         type: product
   - slug: sushi-panda-payment-recovery
+    media:
+      - type: image
+        src: /media/projects/sushi-panda-payment-recovery/editorial-cover.webp
+        alt: "Иллюстрация: Sushi Panda: восстановление сайта и онлайн-оплаты"
+        featured: true
     name: "Sushi Panda: восстановление сайта и онлайн-оплаты"
     year: "05.2022"
     role: Веб-разработка и автоматизация
@@ -4100,6 +4956,11 @@ projects:
         url: /showcase/sushi-panda-payment-recovery/
         type: product
   - slug: wordpress-editable-profile-directory
+    media:
+      - type: image
+        src: /media/projects/wordpress-editable-profile-directory/editorial-cover.webp
+        alt: "Иллюстрация: Каталог анкет с самостоятельным наполнением"
+        featured: true
     name: Каталог анкет с самостоятельным наполнением
     year: "05.2022"
     role: Веб-разработка и автоматизация
@@ -4140,6 +5001,11 @@ projects:
         url: /showcase/vector-dobra-social-services/
         type: product
   - slug: nazim-multilingual-catalog
+    media:
+      - type: image
+        src: /media/projects/nazim-multilingual-catalog/editorial-cover.webp
+        alt: "Иллюстрация: Nazim 1001: каталог на трёх языках"
+        featured: true
     name: "Nazim 1001: каталог на трёх языках"
     year: "12.2021"
     role: Веб-разработка и автоматизация
@@ -4158,6 +5024,11 @@ projects:
         url: /showcase/nazim-multilingual-catalog/
         type: product
   - slug: sugarlips-supplier-csv-import
+    media:
+      - type: image
+        src: /media/projects/sugarlips-supplier-csv-import/editorial-cover.webp
+        alt: "Иллюстрация: Импорт и обновление каталога Sugarlips"
+        featured: true
     name: Импорт и обновление каталога Sugarlips
     year: "12.2021"
     role: Веб-разработка и автоматизация
@@ -4174,6 +5045,11 @@ projects:
         url: /showcase/sugarlips-supplier-csv-import/
         type: product
   - slug: salt-switch-order-recovery
+    media:
+      - type: image
+        src: /media/projects/salt-switch-order-recovery/editorial-cover.webp
+        alt: "Иллюстрация: SALT SWITCH: восстановление заказов и писем"
+        featured: true
     name: "SALT SWITCH: восстановление заказов и писем"
     year: "11.2021"
     role: Веб-разработка и автоматизация
@@ -4193,6 +5069,11 @@ projects:
         url: /showcase/salt-switch-order-recovery/
         type: product
   - slug: salt-switch-editorial-blog
+    media:
+      - type: image
+        src: /media/projects/salt-switch-editorial-blog/editorial-cover.webp
+        alt: "Иллюстрация: SALT SWITCH: блог и публикация англоязычных статей"
+        featured: true
     name: "SALT SWITCH: блог и публикация англоязычных статей"
     year: "12.2021"
     role: Веб-разработка и автоматизация
@@ -4211,6 +5092,11 @@ projects:
         url: /showcase/salt-switch-editorial-blog/
         type: product
   - slug: fireknife-catalog-facets-import
+    media:
+      - type: image
+        src: /media/projects/fireknife-catalog-facets-import/editorial-cover.webp
+        alt: "Иллюстрация: Fireknife: перенос ножей и подготовка фильтров"
+        featured: true
     name: "Fireknife: перенос ножей и подготовка фильтров"
     year: "11.2021"
     role: Веб-разработка и автоматизация
@@ -4229,6 +5115,11 @@ projects:
         url: /showcase/fireknife-catalog-facets-import/
         type: product
   - slug: randewoo-perfume-data-extract
+    media:
+      - type: image
+        src: /media/projects/randewoo-perfume-data-extract/editorial-cover.webp
+        alt: "Иллюстрация: Сбор данных парфюмерного каталога Randewoo"
+        featured: true
     name: Сбор данных парфюмерного каталога Randewoo
     year: "05.2021"
     role: Веб-разработка и автоматизация
@@ -4246,6 +5137,11 @@ projects:
         url: /showcase/randewoo-perfume-data-extract/
         type: product
   - slug: metakredits-wordpress-domain-recovery
+    media:
+      - type: image
+        src: /media/projects/metakredits-wordpress-domain-recovery/editorial-cover.webp
+        alt: "Иллюстрация: Metakredits: подключение домена и восстановление WordPress"
+        featured: true
     name: "Metakredits: подключение домена и восстановление WordPress"
     year: "12.2021"
     role: Веб-разработка и автоматизация
@@ -4287,6 +5183,11 @@ projects:
         url: /showcase/foodsfact-equipment-catalog/
         type: product
   - slug: murmansk-culture-palace-site
+    media:
+      - type: image
+        src: /media/projects/murmansk-culture-palace-site/editorial-cover.webp
+        alt: "Иллюстрация: Сайт Мурманского областного дворца культуры"
+        featured: true
     name: Сайт Мурманского областного дворца культуры
     year: "03.2020"
     role: Веб-разработка и автоматизация
@@ -4305,6 +5206,11 @@ projects:
         url: /showcase/murmansk-culture-palace-site/
         type: product
   - slug: vyvoz24-service-site-technical-seo
+    media:
+      - type: image
+        src: /media/projects/vyvoz24-service-site-technical-seo/editorial-cover.webp
+        alt: "Иллюстрация: «Вывоз24»: техническое SEO сайта услуг"
+        featured: true
     name: "«Вывоз24»: техническое SEO сайта услуг"
     year: "03.2020"
     role: Веб-разработка и автоматизация
@@ -4321,6 +5227,11 @@ projects:
         url: /showcase/vyvoz24-service-site-technical-seo/
         type: product
   - slug: antique-store-media-regression
+    media:
+      - type: image
+        src: /media/projects/antique-store-media-regression/editorial-cover.webp
+        alt: "Иллюстрация: Оптимизация изображений антикварного магазина"
+        featured: true
     name: Оптимизация изображений антикварного магазина
     year: "07.2020"
     role: Веб-разработка и автоматизация
@@ -4339,6 +5250,11 @@ projects:
         url: /showcase/antique-store-media-regression/
         type: product
   - slug: wordpress-posts-to-woocommerce-catalog
+    media:
+      - type: image
+        src: /media/projects/wordpress-posts-to-woocommerce-catalog/editorial-cover.webp
+        alt: "Иллюстрация: Перенос каталога из записей WordPress в WooCommerce"
+        featured: true
     name: Перенос каталога из записей WordPress в WooCommerce
     year: "03.2020"
     role: Веб-разработка и автоматизация
@@ -4357,6 +5273,11 @@ projects:
         url: /showcase/wordpress-posts-to-woocommerce-catalog/
         type: product
   - slug: cosmetics-catalog-localization-data
+    media:
+      - type: image
+        src: /media/projects/cosmetics-catalog-localization-data/editorial-cover.webp
+        alt: "Иллюстрация: Таблица косметики для итальянской локализации"
+        featured: true
     name: Таблица косметики для итальянской локализации
     year: "02.2020"
     role: Веб-разработка и автоматизация
@@ -4397,6 +5318,11 @@ projects:
         url: /showcase/ibike-scooter-rental-website/
         type: product
   - slug: video-surveillance-catalog-migration
+    media:
+      - type: image
+        src: /media/projects/video-surveillance-catalog-migration/editorial-cover.webp
+        alt: "Иллюстрация: Перенос каталога оборудования видеонаблюдения"
+        featured: true
     name: Перенос каталога оборудования видеонаблюдения
     year: "11.2018"
     role: Веб-разработка и автоматизация
@@ -4416,6 +5342,11 @@ projects:
         url: /showcase/video-surveillance-catalog-migration/
         type: product
   - slug: woocommerce-stock-waitlist-localization
+    media:
+      - type: image
+        src: /media/projects/woocommerce-stock-waitlist-localization/editorial-cover.webp
+        alt: "Иллюстрация: Лист ожидания и русификация писем WooCommerce"
+        featured: true
     name: Лист ожидания и русификация писем WooCommerce
     year: "02.2020"
     role: Веб-разработка и автоматизация
@@ -4433,6 +5364,11 @@ projects:
         url: /showcase/woocommerce-stock-waitlist-localization/
         type: product
   - slug: regional-sports-directory-extract
+    media:
+      - type: image
+        src: /media/projects/regional-sports-directory-extract/editorial-cover.webp
+        alt: "Иллюстрация: Сбор справочника спортивных организаций"
+        featured: true
     name: Сбор справочника спортивных организаций
     year: "11.2018"
     role: Веб-разработка и автоматизация
@@ -4450,6 +5386,11 @@ projects:
         url: /showcase/regional-sports-directory-extract/
         type: product
   - slug: lab-order-dashboard-css
+    media:
+      - type: image
+        src: /media/projects/lab-order-dashboard-css/editorial-cover.webp
+        alt: "Иллюстрация: Оформление кабинета лабораторных заказов"
+        featured: true
     name: Оформление кабинета лабораторных заказов
     year: "12.2019"
     role: Веб-разработка и автоматизация
@@ -4467,6 +5408,11 @@ projects:
         url: /showcase/lab-order-dashboard-css/
         type: product
   - slug: aravia-postcode-delivery-checkout
+    media:
+      - type: image
+        src: /media/projects/aravia-postcode-delivery-checkout/editorial-cover.webp
+        alt: "Иллюстрация: Доставка по индексам и самовывоз для Aravia"
+        featured: true
     name: Доставка по индексам и самовывоз для Aravia
     year: "04.2021"
     role: Веб-разработка и автоматизация
@@ -4485,6 +5431,11 @@ projects:
         url: /showcase/aravia-postcode-delivery-checkout/
         type: product
   - slug: dependent-category-filters-repair
+    media:
+      - type: image
+        src: /media/projects/dependent-category-filters-repair/editorial-cover.webp
+        alt: "Иллюстрация: Восстановление зависимых фильтров WooCommerce"
+        featured: true
     name: Восстановление зависимых фильтров WooCommerce
     year: "04.2021"
     role: Веб-разработка и автоматизация
@@ -4503,6 +5454,11 @@ projects:
         url: /showcase/dependent-category-filters-repair/
         type: product
   - slug: electronics-catalog-price-list-assets
+    media:
+      - type: image
+        src: /media/projects/electronics-catalog-price-list-assets/editorial-cover.webp
+        alt: "Иллюстрация: Наполнение каталога электроники по прайсу"
+        featured: true
     name: Наполнение каталога электроники по прайсу
     year: "09.2020"
     role: Веб-разработка и автоматизация
@@ -4521,6 +5477,11 @@ projects:
         url: /showcase/electronics-catalog-price-list-assets/
         type: product
   - slug: kontel-woocommerce-breadcrumbs
+    media:
+      - type: image
+        src: /media/projects/kontel-woocommerce-breadcrumbs/editorial-cover.webp
+        alt: "Иллюстрация: Хлебные крошки WooCommerce в шаблонах сайта"
+        featured: true
     name: Хлебные крошки WooCommerce в шаблонах сайта
     year: "03.2020"
     role: Веб-разработка и автоматизация
@@ -4538,6 +5499,11 @@ projects:
         url: /showcase/kontel-woocommerce-breadcrumbs/
         type: product
   - slug: b2b-woocommerce-order-request
+    media:
+      - type: image
+        src: /media/projects/b2b-woocommerce-order-request/editorial-cover.webp
+        alt: "Иллюстрация: Оформление B2B-заявок через корзину WooCommerce"
+        featured: true
     name: Оформление B2B-заявок через корзину WooCommerce
     year: "01.2020"
     role: Веб-разработка и автоматизация
@@ -4555,6 +5521,11 @@ projects:
         url: /showcase/b2b-woocommerce-order-request/
         type: product
   - slug: schmidt-studio-migration-performance
+    media:
+      - type: image
+        src: /media/projects/schmidt-studio-migration-performance/editorial-cover.webp
+        alt: "Иллюстрация: Schmidt Studio: переезд и оптимизация WordPress"
+        featured: true
     name: "Schmidt Studio: переезд и оптимизация WordPress"
     year: "11.2018"
     role: Веб-разработка и автоматизация
@@ -4573,6 +5544,11 @@ projects:
         url: /showcase/schmidt-studio-migration-performance/
         type: product
   - slug: woocommerce-excerpt-import-repair
+    media:
+      - type: image
+        src: /media/projects/woocommerce-excerpt-import-repair/editorial-cover.webp
+        alt: "Иллюстрация: Восстановление кратких описаний при импорте"
+        featured: true
     name: Восстановление кратких описаний при импорте
     year: "02.2020"
     role: Веб-разработка и автоматизация
@@ -4591,6 +5567,11 @@ projects:
         url: /showcase/woocommerce-excerpt-import-repair/
         type: product
   - slug: avada-furniture-store-foundation
+    media:
+      - type: image
+        src: /media/projects/avada-furniture-store-foundation/editorial-cover.webp
+        alt: "Иллюстрация: Основа мебельного магазина на Avada"
+        featured: true
     name: Основа мебельного магазина на Avada
     year: "02.2020"
     role: Веб-разработка и автоматизация
@@ -4607,6 +5588,11 @@ projects:
         url: /showcase/avada-furniture-store-foundation/
         type: product
   - slug: woocommerce-draft-products-visibility
+    media:
+      - type: image
+        src: /media/projects/woocommerce-draft-products-visibility/editorial-cover.webp
+        alt: "Иллюстрация: Восстановление галереи-магазина WooCommerce в Романово"
+        featured: true
     name: Восстановление галереи-магазина WooCommerce в Романово
     year: "02.2020"
     role: Веб-разработка и автоматизация
@@ -4624,6 +5610,11 @@ projects:
         url: /showcase/woocommerce-draft-products-visibility/
         type: product
   - slug: medical-equipment-catalog-layout
+    media:
+      - type: image
+        src: /media/projects/medical-equipment-catalog-layout/editorial-cover.webp
+        alt: "Иллюстрация: Сетка и габариты каталога медоборудования"
+        featured: true
     name: Сетка и габариты каталога медоборудования
     year: "09.2020"
     role: Веб-разработка и автоматизация
@@ -4642,6 +5633,11 @@ projects:
         url: /showcase/medical-equipment-catalog-layout/
         type: product
   - slug: woocommerce-quick-view-cart-refinement
+    media:
+      - type: image
+        src: /media/projects/woocommerce-quick-view-cart-refinement/editorial-cover.webp
+        alt: "Иллюстрация: Карточка, быстрый просмотр и корзина WooCommerce"
+        featured: true
     name: Карточка, быстрый просмотр и корзина WooCommerce
     year: "04.2021"
     role: Веб-разработка и автоматизация
@@ -4659,6 +5655,11 @@ projects:
         url: /showcase/woocommerce-quick-view-cart-refinement/
         type: product
   - slug: course-price-list-for-business
+    media:
+      - type: image
+        src: /media/projects/course-price-list-for-business/editorial-cover.webp
+        alt: "Иллюстрация: Обновление цен курсов и прайс для организаций"
+        featured: true
     name: Обновление цен курсов и прайс для организаций
     year: "02.2020"
     role: Веб-разработка и автоматизация
@@ -4677,6 +5678,11 @@ projects:
         url: /showcase/course-price-list-for-business/
         type: product
   - slug: ecu-files-table-filter
+    media:
+      - type: image
+        src: /media/projects/ecu-files-table-filter/editorial-cover.webp
+        alt: "Иллюстрация: Таблица файлов прошивок с горизонтальным фильтром"
+        featured: true
     name: Таблица файлов прошивок с горизонтальным фильтром
     year: "06.2020"
     role: Веб-разработка и автоматизация
@@ -4694,6 +5700,11 @@ projects:
         url: /showcase/ecu-files-table-filter/
         type: product
   - slug: confectionery-woocommerce-foundation
+    media:
+      - type: image
+        src: /media/projects/confectionery-woocommerce-foundation/editorial-cover.webp
+        alt: "Иллюстрация: Настройка кондитерского магазина на WoodMart"
+        featured: true
     name: Настройка кондитерского магазина на WoodMart
     year: "04.2021"
     role: Веб-разработка и автоматизация
@@ -4712,6 +5723,11 @@ projects:
         url: /showcase/confectionery-woocommerce-foundation/
         type: product
   - slug: furniture-home-city-selection
+    media:
+      - type: image
+        src: /media/projects/furniture-home-city-selection/editorial-cover.webp
+        alt: "Иллюстрация: Главная мебельного магазина и выбор города"
+        featured: true
     name: Главная мебельного магазина и выбор города
     year: "05.2021"
     role: Веб-разработка и автоматизация
@@ -4729,6 +5745,11 @@ projects:
         url: /showcase/furniture-home-city-selection/
         type: product
   - slug: furniture-product-options-and-media
+    media:
+      - type: image
+        src: /media/projects/furniture-product-options-and-media/editorial-cover.webp
+        alt: "Иллюстрация: Карточки мебели: варианты, фотографии и заявки"
+        featured: true
     name: "Карточки мебели: варианты, фотографии и заявки"
     year: "08.2021"
     role: Веб-разработка и автоматизация
@@ -4747,6 +5768,11 @@ projects:
         url: /showcase/furniture-product-options-and-media/
         type: product
   - slug: skyruss-news-site-foundation
+    media:
+      - type: image
+        src: /media/projects/skyruss-news-site-foundation/editorial-cover.webp
+        alt: "Иллюстрация: Skyruss: переход с Bitrix24 на WordPress для новостного сайта"
+        featured: true
     name: "Skyruss: переход с Bitrix24 на WordPress"
     year: "12.2022"
     role: Веб-разработка и автоматизация
@@ -4764,6 +5790,11 @@ projects:
         url: /showcase/skyruss-news-site-foundation/
         type: product
   - slug: volvoparts-woodmart-demo
+    media:
+      - type: image
+        src: /media/projects/volvoparts-woodmart-demo/editorial-cover.webp
+        alt: "Иллюстрация: Шаблонная витрина автозапчастей Volvoparts"
+        featured: true
     name: Шаблонная витрина автозапчастей Volvoparts
     year: "07.2022"
     role: Веб-разработка и автоматизация
@@ -4782,6 +5813,11 @@ projects:
         url: /showcase/volvoparts-woodmart-demo/
         type: product
   - slug: wordpress-menu-editor-recovery
+    media:
+      - type: image
+        src: /media/projects/wordpress-menu-editor-recovery/editorial-cover.webp
+        alt: "Иллюстрация: Восстановление редактора меню WordPress"
+        featured: true
     name: Восстановление редактора меню WordPress
     year: "05.2022"
     role: Веб-разработка и автоматизация
@@ -4799,6 +5835,11 @@ projects:
         url: /showcase/wordpress-menu-editor-recovery/
         type: product
   - slug: langformula-digital-cart-flow
+    media:
+      - type: image
+        src: /media/projects/langformula-digital-cart-flow/editorial-cover.webp
+        alt: "Иллюстрация: Покупка цифровых материалов Langformula"
+        featured: true
     name: Покупка цифровых материалов Langformula
     year: "08.2022"
     role: Веб-разработка и автоматизация
@@ -4818,6 +5859,11 @@ projects:
         url: /showcase/langformula-digital-cart-flow/
         type: product
   - slug: evrosumka-checkout-footer
+    media:
+      - type: image
+        src: /media/projects/evrosumka-checkout-footer/editorial-cover.webp
+        alt: "Иллюстрация: Упрощение оформления заказа в Evrosumka"
+        featured: true
     name: Упрощение оформления заказа в Evrosumka
     year: "10.2022"
     role: Веб-разработка и автоматизация
@@ -4838,6 +5884,11 @@ projects:
         url: /showcase/evrosumka-checkout-footer/
         type: product
   - slug: medcors-joomla-transition-design
+    media:
+      - type: image
+        src: /media/projects/medcors-joomla-transition-design/editorial-cover.webp
+        alt: "Иллюстрация: Medcors: оформление WordPress-версии сайта"
+        featured: true
     name: "Medcors: оформление WordPress-версии сайта"
     year: "12.2022"
     role: Веб-разработка и автоматизация
@@ -4856,6 +5907,11 @@ projects:
         url: /showcase/medcors-joomla-transition-design/
         type: product
   - slug: goa-tours-stripe-setup
+    media:
+      - type: image
+        src: /media/projects/goa-tours-stripe-setup/editorial-cover.webp
+        alt: "Иллюстрация: Настройка Stripe для магазина Goa Tours"
+        featured: true
     name: Настройка Stripe для магазина Goa Tours
     year: "12.2021"
     role: Веб-разработка и автоматизация
@@ -4873,6 +5929,11 @@ projects:
         url: /showcase/goa-tours-stripe-setup/
         type: product
   - slug: woocommerce-alongside-digiseller
+    media:
+      - type: image
+        src: /media/projects/woocommerce-alongside-digiseller/editorial-cover.webp
+        alt: "Иллюстрация: WooCommerce рядом с витриной Digiseller"
+        featured: true
     name: WooCommerce рядом с витриной Digiseller
     year: "11.2018"
     role: Веб-разработка и автоматизация
@@ -4891,6 +5952,11 @@ projects:
         url: /showcase/woocommerce-alongside-digiseller/
         type: product
   - slug: pelicula-staging-demo-handoff
+    media:
+      - type: image
+        src: /media/projects/pelicula-staging-demo-handoff/editorial-cover.webp
+        alt: "Иллюстрация: Развёртывание Pelicula и передача архива сайта"
+        featured: true
     name: Развёртывание Pelicula и передача архива сайта
     year: "12.2021"
     role: Веб-разработка и автоматизация
@@ -4909,6 +5975,11 @@ projects:
         url: /showcase/pelicula-staging-demo-handoff/
         type: product
   - slug: woocommerce-invoice-approval
+    media:
+      - type: image
+        src: /media/projects/woocommerce-invoice-approval/editorial-cover.webp
+        alt: "Иллюстрация: Автоматический счёт и согласование заказа"
+        featured: true
     name: Автоматический счёт и согласование заказа
     year: "11.2023"
     role: Веб-разработка и автоматизация
@@ -4927,6 +5998,11 @@ projects:
         url: /showcase/woocommerce-invoice-approval/
         type: product
   - slug: cdek-express-checkout-notifications
+    media:
+      - type: image
+        src: /media/projects/cdek-express-checkout-notifications/editorial-cover.webp
+        alt: "Иллюстрация: Экспресс-доставка СДЭК и письма заказа"
+        featured: true
     name: Экспресс-доставка СДЭК и письма заказа
     year: "06.2023"
     role: Веб-разработка и автоматизация
@@ -4945,6 +6021,11 @@ projects:
         url: /showcase/cdek-express-checkout-notifications/
         type: product
   - slug: keytering-domain-cutover
+    media:
+      - type: image
+        src: /media/projects/keytering-domain-cutover/editorial-cover.webp
+        alt: "Иллюстрация: Keytering: смена домена и правка первого экрана"
+        featured: true
     name: "Keytering: смена домена и правка первого экрана"
     year: "05.2022"
     role: Веб-разработка и автоматизация
@@ -4963,6 +6044,11 @@ projects:
         url: /showcase/keytering-domain-cutover/
         type: product
   - slug: outlook-interactive-signature-redesign
+    media:
+      - type: image
+        src: /media/projects/outlook-interactive-signature-redesign/editorial-cover.webp
+        alt: "Иллюстрация: Интерактивная HTML-подпись Outlook вместо статичной визитки"
+        featured: true
     name: "HTML-подпись Outlook: дизайн в два этапа"
     year: 08–09.2023
     role: Веб-разработка и автоматизация
@@ -4981,6 +6067,11 @@ projects:
         url: /showcase/outlook-interactive-signature-redesign/
         type: product
   - slug: digital-database-stores-checkout
+    media:
+      - type: image
+        src: /media/projects/digital-database-stores-checkout/editorial-cover.webp
+        alt: "Иллюстрация: Витрина цифровых баз и настройка оплаты"
+        featured: true
     name: Витрина цифровых баз и настройка оплаты
     year: "09.2023"
     role: Веб-разработка и автоматизация
@@ -4999,6 +6090,11 @@ projects:
         url: /showcase/digital-database-stores-checkout/
         type: product
   - slug: woocommerce-document-pack-product-page
+    media:
+      - type: image
+        src: /media/projects/woocommerce-document-pack-product-page/editorial-cover.webp
+        alt: "Иллюстрация: Карточка пакета документов для WooCommerce"
+        featured: true
     name: Карточка пакета документов для WooCommerce
     year: "09.2023"
     role: Веб-разработка и автоматизация
@@ -5017,6 +6113,11 @@ projects:
         url: /showcase/woocommerce-document-pack-product-page/
         type: product
   - slug: delovye-linii-classic-cart
+    media:
+      - type: image
+        src: /media/projects/delovye-linii-classic-cart/editorial-cover.webp
+        alt: "Иллюстрация: Деловые Линии: диагностика доставки и корзины"
+        featured: true
     name: "Деловые Линии: диагностика доставки и корзины"
     year: "08.2022"
     role: Веб-разработка и автоматизация
@@ -5035,6 +6136,11 @@ projects:
         url: /showcase/delovye-linii-classic-cart/
         type: product
   - slug: wordpress-guest-comments-recovery
+    media:
+      - type: image
+        src: /media/projects/wordpress-guest-comments-recovery/editorial-cover.webp
+        alt: "Иллюстрация: Возврат комментариев для гостей WordPress"
+        featured: true
     name: Возврат комментариев для гостей WordPress
     year: "01.2024"
     role: Веб-разработка и автоматизация
@@ -5053,6 +6159,11 @@ projects:
         url: /showcase/wordpress-guest-comments-recovery/
         type: product
   - slug: presnya-tea-captcha-cdek
+    media:
+      - type: image
+        src: /media/projects/presnya-tea-captcha-cdek/editorial-cover.webp
+        alt: "Иллюстрация: Presnya Tea: защита форм и настройка доставки"
+        featured: true
     name: "Presnya Tea: защита форм и настройка доставки"
     year: "05.2022"
     role: Веб-разработка и автоматизация
@@ -5070,6 +6181,11 @@ projects:
         url: /showcase/presnya-tea-captcha-cdek/
         type: product
   - slug: airmania-selective-product-feed
+    media:
+      - type: image
+        src: /media/projects/airmania-selective-product-feed/editorial-cover.webp
+        alt: "Иллюстрация: Airmania: выборочная выгрузка и поле модели"
+        featured: true
     name: "Airmania: выборочная выгрузка и поле модели"
     year: "08.2022"
     role: Веб-разработка и автоматизация
@@ -5088,6 +6204,11 @@ projects:
         url: /showcase/airmania-selective-product-feed/
         type: product
   - slug: sugarlips-boxberry-city-mapping
+    media:
+      - type: image
+        src: /media/projects/sugarlips-boxberry-city-mapping/editorial-cover.webp
+        alt: "Иллюстрация: Sugarlips: восстановление доставки Boxberry"
+        featured: true
     name: "Sugarlips: восстановление доставки Boxberry"
     year: "11.2021"
     role: Веб-разработка и автоматизация
@@ -5106,6 +6227,11 @@ projects:
         url: /showcase/sugarlips-boxberry-city-mapping/
         type: product
   - slug: sugarlips-category-navigation
+    media:
+      - type: image
+        src: /media/projects/sugarlips-category-navigation/editorial-cover.webp
+        alt: "Иллюстрация: Sugarlips: меню на основе товарных категорий"
+        featured: true
     name: "Sugarlips: меню на основе товарных категорий"
     year: "12.2021"
     role: Веб-разработка и автоматизация
@@ -5123,6 +6249,11 @@ projects:
         url: /showcase/sugarlips-category-navigation/
         type: product
   - slug: bgtgroup-pl-multilingual-redirects
+    media:
+      - type: image
+        src: /media/projects/bgtgroup-pl-multilingual-redirects/editorial-cover.webp
+        alt: "Иллюстрация: Редиректы и битые ссылки трёх языковых версий"
+        featured: true
     name: Редиректы и битые ссылки трёх языковых версий
     year: "01.2024"
     role: Веб-разработка и автоматизация
@@ -5141,6 +6272,11 @@ projects:
         url: /showcase/bgtgroup-pl-multilingual-redirects/
         type: product
   - slug: eclect-furniture-attribute-cleanup
+    media:
+      - type: image
+        src: /media/projects/eclect-furniture-attribute-cleanup/editorial-cover.webp
+        alt: "Иллюстрация: Импорт мебели и очистка атрибутов Eclect"
+        featured: true
     name: Импорт мебели и очистка атрибутов Eclect
     year: "02.2019"
     role: Веб-разработка и автоматизация
@@ -5159,6 +6295,11 @@ projects:
         url: /showcase/eclect-furniture-attribute-cleanup/
         type: product
   - slug: troubleshooter-wordpress-business-card
+    media:
+      - type: image
+        src: /media/projects/troubleshooter-wordpress-business-card/editorial-cover.webp
+        alt: "Иллюстрация: Сайт-визитка Troubleshooter на WordPress"
+        featured: true
     name: Сайт-визитка Troubleshooter на WordPress
     year: "04.2023"
     role: Веб-разработка и автоматизация
@@ -5177,6 +6318,11 @@ projects:
         url: /showcase/troubleshooter-wordpress-business-card/
         type: product
   - slug: woocommerce-cart-cdek-pickup-recovery
+    media:
+      - type: image
+        src: /media/projects/woocommerce-cart-cdek-pickup-recovery/editorial-cover.webp
+        alt: "Иллюстрация: Ремонт корзины WooCommerce и подключение ПВЗ"
+        featured: true
     name: Ремонт корзины WooCommerce и подключение ПВЗ
     year: "12.2022"
     role: Веб-разработка и автоматизация
@@ -5195,6 +6341,11 @@ projects:
         url: /showcase/woocommerce-cart-cdek-pickup-recovery/
         type: product
   - slug: woocommerce-pdf-invoice-branding
+    media:
+      - type: image
+        src: /media/projects/woocommerce-pdf-invoice-branding/editorial-cover.webp
+        alt: "Иллюстрация: Доработка PDF-счёта WooCommerce для B2B"
+        featured: true
     name: Доработка PDF-счёта WooCommerce для B2B
     year: "05.2023"
     role: Веб-разработка и автоматизация
@@ -5213,6 +6364,11 @@ projects:
         url: /showcase/woocommerce-pdf-invoice-branding/
         type: product
   - slug: rpm9000-site-content-ssl-check
+    media:
+      - type: image
+        src: /media/projects/rpm9000-site-content-ssl-check/editorial-cover.webp
+        alt: "Иллюстрация: 9000 RPM: обновление сайта и проверка SSL"
+        featured: true
     name: "9000 RPM: обновление сайта и проверка SSL"
     year: "11.2022"
     role: Веб-разработка и автоматизация
@@ -5231,6 +6387,11 @@ projects:
         url: /showcase/rpm9000-site-content-ssl-check/
         type: product
   - slug: fabric-catalog-webp-compression
+    media:
+      - type: image
+        src: /media/projects/fabric-catalog-webp-compression/editorial-cover.webp
+        alt: "Иллюстрация: Подготовка WebP для каталога тканей и кожи"
+        featured: true
     name: Подготовка WebP для каталога тканей и кожи
     year: "01.2023"
     role: Веб-разработка и автоматизация
@@ -5249,6 +6410,11 @@ projects:
         url: /showcase/fabric-catalog-webp-compression/
         type: product
   - slug: woocommerce-mobile-grid-regression
+    media:
+      - type: image
+        src: /media/projects/woocommerce-mobile-grid-regression/editorial-cover.webp
+        alt: "Иллюстрация: Ремонт мобильной сетки товаров и категорий"
+        featured: true
     name: Ремонт мобильной сетки товаров и категорий
     year: "01.2023"
     role: Веб-разработка и автоматизация
@@ -5267,6 +6433,11 @@ projects:
         url: /showcase/woocommerce-mobile-grid-regression/
         type: product
   - slug: farkop-service-catalog-facets
+    media:
+      - type: image
+        src: /media/projects/farkop-service-catalog-facets/editorial-cover.webp
+        alt: "Иллюстрация: Farkop Service: каталог и фильтр по марке авто"
+        featured: true
     name: "Farkop Service: каталог и фильтр по марке авто"
     year: "02.2023"
     role: Веб-разработка и автоматизация
@@ -5284,6 +6455,11 @@ projects:
         url: /showcase/farkop-service-catalog-facets/
         type: product
   - slug: aravia-mobile-catalog-bulk-editor
+    media:
+      - type: image
+        src: /media/projects/aravia-mobile-catalog-bulk-editor/editorial-cover.webp
+        alt: "Иллюстрация: Aravia: мобильный каталог и пакетное редактирование"
+        featured: true
     name: "Aravia: мобильный каталог и пакетное редактирование"
     year: "05.2021"
     role: Веб-разработка и автоматизация
@@ -5302,6 +6478,11 @@ projects:
         url: /showcase/aravia-mobile-catalog-bulk-editor/
         type: product
   - slug: yookassa-merchant-checkout-handoff
+    media:
+      - type: image
+        src: /media/projects/yookassa-merchant-checkout-handoff/editorial-cover.webp
+        alt: "Иллюстрация: ЮKassa + WooCommerce: подключение кассы и тест checkout"
+        featured: true
     name: "ЮKassa + WooCommerce: подключение кассы и тест checkout"
     year: "06.2023"
     role: Веб-разработка и автоматизация
@@ -5320,6 +6501,11 @@ projects:
         url: /showcase/yookassa-merchant-checkout-handoff/
         type: product
   - slug: goa-tours-interface-copy
+    media:
+      - type: image
+        src: /media/projects/goa-tours-interface-copy/editorial-cover.webp
+        alt: "Иллюстрация: Goa Tours: тексты поиска и пустой корзины"
+        featured: true
     name: "Goa Tours: тексты поиска и пустой корзины"
     year: "07.2022"
     role: Веб-разработка и автоматизация
@@ -5338,6 +6524,11 @@ projects:
         url: /showcase/goa-tours-interface-copy/
         type: product
   - slug: salt-switch-cross-border-checkout
+    media:
+      - type: image
+        src: /media/projects/salt-switch-cross-border-checkout/editorial-cover.webp
+        alt: "Иллюстрация: SALT SWITCH: доставка и счета для двух магазинов"
+        featured: true
     name: "SALT SWITCH: доставка и счета для двух магазинов"
     year: "11.2021"
     role: Веб-разработка и автоматизация
@@ -5356,6 +6547,11 @@ projects:
         url: /showcase/salt-switch-cross-border-checkout/
         type: product
   - slug: blaskos-yandex-market-category-feed
+    media:
+      - type: image
+        src: /media/projects/blaskos-yandex-market-category-feed/editorial-cover.webp
+        alt: "Иллюстрация: Выгрузка выбранных категорий в Яндекс Маркет"
+        featured: true
     name: Выгрузка выбранных категорий в Яндекс Маркет
     year: "11.2018"
     role: Веб-разработка и автоматизация
@@ -5373,6 +6569,11 @@ projects:
         url: /showcase/blaskos-yandex-market-category-feed/
         type: product
   - slug: woocommerce-variant-selector-placement
+    media:
+      - type: image
+        src: /media/projects/woocommerce-variant-selector-placement/editorial-cover.webp
+        alt: "Иллюстрация: Выбор вариаций под ценой в WooCommerce"
+        featured: true
     name: Выбор вариаций под ценой в WooCommerce
     year: "04.2023"
     role: Веб-разработка и автоматизация
@@ -5391,6 +6592,11 @@ projects:
         url: /showcase/woocommerce-variant-selector-placement/
         type: product
   - slug: lossless-product-media-batch
+    media:
+      - type: image
+        src: /media/projects/lossless-product-media-batch/editorial-cover.webp
+        alt: "Иллюстрация: Пакетное сжатие каталожных изображений без потерь"
+        featured: true
     name: Пакетное сжатие каталожных изображений без потерь
     year: "11.2022"
     role: Веб-разработка и автоматизация
@@ -5409,6 +6615,11 @@ projects:
         url: /showcase/lossless-product-media-batch/
         type: product
   - slug: shulpinchik-checkout-styles
+    media:
+      - type: image
+        src: /media/projects/shulpinchik-checkout-styles/editorial-cover.webp
+        alt: "Иллюстрация: Оформление полей и кнопок корзины WooCommerce"
+        featured: true
     name: Оформление полей и кнопок корзины WooCommerce
     year: "01.2024"
     role: Веб-разработка и автоматизация
@@ -5427,6 +6638,11 @@ projects:
         url: /showcase/shulpinchik-checkout-styles/
         type: product
   - slug: woocommerce-compact-cart-cross-sells
+    media:
+      - type: image
+        src: /media/projects/woocommerce-compact-cart-cross-sells/editorial-cover.webp
+        alt: "Иллюстрация: Компактная корзина и связанные товары WooCommerce"
+        featured: true
     name: Компактная корзина и связанные товары WooCommerce
     year: "05.2022"
     role: Веб-разработка и автоматизация
@@ -5445,6 +6661,11 @@ projects:
         url: /showcase/woocommerce-compact-cart-cross-sells/
         type: product
   - slug: le-fontan-multivendor-foundation
+    media:
+      - type: image
+        src: /media/projects/le-fontan-multivendor-foundation/editorial-cover.webp
+        alt: "Иллюстрация: Основа мультвендорного магазина Le Fontan"
+        featured: true
     name: Основа мультвендорного магазина Le Fontan
     year: "12.2022"
     role: Веб-разработка и автоматизация
@@ -5464,6 +6685,11 @@ projects:
         url: /showcase/le-fontan-multivendor-foundation/
         type: product
   - slug: woocommerce-delivery-hidden-fields-conflict
+    media:
+      - type: image
+        src: /media/projects/woocommerce-delivery-hidden-fields-conflict/editorial-cover.webp
+        alt: "Иллюстрация: Диагностика пропавшей доставки в WooCommerce"
+        featured: true
     name: Диагностика пропавшей доставки в WooCommerce
     year: "03.2023"
     role: Веб-разработка и автоматизация
@@ -5482,6 +6708,11 @@ projects:
         url: /showcase/woocommerce-delivery-hidden-fields-conflict/
         type: product
   - slug: woocommerce-checkout-in-stock-recommendations
+    media:
+      - type: image
+        src: /media/projects/woocommerce-checkout-in-stock-recommendations/editorial-cover.webp
+        alt: "Иллюстрация: Упрощение чекаута и подборок товаров в наличии"
+        featured: true
     name: Упрощение чекаута и подборок товаров в наличии
     year: "05.2022"
     role: Веб-разработка и автоматизация
@@ -5524,6 +6755,11 @@ projects:
         url: /showcase/kabanchik-restaurant-website/
         type: product
   - slug: kabanchik-menu-data
+    media:
+      - type: image
+        src: /media/projects/kabanchik-menu-data/editorial-cover.webp
+        alt: "Иллюстрация: «Кабанчик»: 212 позиций меню из DOCX и TXT"
+        featured: true
     name: "«Кабанчик»: 212 позиций меню из DOCX и TXT"
     year: "06.2026"
     role: Веб-разработка и автоматизация
@@ -5593,6 +6829,11 @@ projects:
         alt: Главная витрины DiskPrices
         featured: true
   - slug: ramprices-memory-offer-normalization
+    media:
+      - type: image
+        src: /media/projects/ramprices-memory-offer-normalization/editorial-cover.webp
+        alt: "Иллюстрация: RamPrices: каталог и сопоставление модулей памяти"
+        featured: true
     name: "RamPrices: каталог и сопоставление модулей памяти"
     year: "2026"
     role: Веб-разработка и автоматизация
@@ -5613,6 +6854,11 @@ projects:
         url: /showcase/ramprices-memory-offer-normalization/
         type: product
   - slug: klimat-profi-server-storage
+    media:
+      - type: image
+        src: /media/projects/klimat-profi-server-storage/editorial-cover.webp
+        alt: "Иллюстрация: Климат Профи: освобождение места на сервере"
+        featured: true
     name: "Климат Профи: освобождение места на сервере"
     year: "11.2026"
     role: Веб-разработка и автоматизация
@@ -5633,6 +6879,11 @@ projects:
         url: /showcase/klimat-profi-server-storage/
         type: product
   - slug: klimat-profi-backup-automation
+    media:
+      - type: image
+        src: /media/projects/klimat-profi-backup-automation/editorial-cover.webp
+        alt: "Иллюстрация: Климат Профи: автоматические копии сайта и базы"
+        featured: true
     name: "Климат Профи: автоматические копии сайта и базы"
     year: "11.2026"
     role: Веб-разработка и автоматизация
@@ -5653,6 +6904,11 @@ projects:
         url: /showcase/klimat-profi-backup-automation/
         type: product
   - slug: codex-marketing-skills-workflow
+    media:
+      - type: image
+        src: /media/projects/codex-marketing-skills-workflow/editorial-cover.webp
+        alt: "Иллюстрация: Маркетинговые ИИ-навыки в локальном Codex"
+        featured: true
     name: Маркетинговые ИИ-навыки в локальном Codex
     year: "10.2026"
     role: Веб-разработка и автоматизация
@@ -5824,6 +7080,11 @@ projects:
         url: /showcase/wellland-editorial-ai-production/
         type: product
   - slug: wellland-native-catalog-pagination
+    media:
+      - type: image
+        src: /media/projects/wellland-native-catalog-pagination/pagination-control.webp
+        alt: "Штатная пагинация WooCommerce на мобильном Wellland"
+        featured: true
     name: "Wellland: мобильная пагинация каталога WooCommerce"
     year: "10.2026"
     role: Веб-разработка и автоматизация
@@ -5844,6 +7105,11 @@ projects:
         url: /showcase/wellland-native-catalog-pagination/
         type: product
   - slug: megawatt-service-template-migration
+    media:
+      - type: image
+        src: /media/projects/megawatt-service-template-migration/editorial-cover.webp
+        alt: "Иллюстрация: Мегаватт: перенос 136 коммерческих страниц WordPress"
+        featured: true
     name: "«Мегаватт»: перенос 136 услуг на новый шаблон"
     year: "10.2026"
     role: Веб-разработка и автоматизация
@@ -5864,6 +7130,11 @@ projects:
         url: /showcase/megawatt-service-template-migration/
         type: product
   - slug: promkraska-regional-multisite-audit
+    media:
+      - type: image
+        src: /media/projects/promkraska-regional-multisite-audit/editorial-cover.webp
+        alt: "Иллюстрация: «Промкраска»: SEO-аудит четырёх городских поддоменов"
+        featured: true
     name: "«Промкраска»: SEO-аудит четырёх городских поддоменов"
     year: "08.2026"
     role: Веб-разработка и автоматизация
@@ -5909,6 +7180,11 @@ projects:
         url: /showcase/arenda-pm-catalog-indexability/
         type: product
   - slug: arenda-pm-legacy-js-cleanup
+    media:
+      - type: image
+        src: /media/projects/arenda-pm-legacy-js-cleanup/editorial-cover.webp
+        alt: "Иллюстрация: Аренда-ПМ: устранение ошибки JavaScript без потери аналитики"
+        featured: true
     name: "Аренда-ПМ: устранение ошибки JavaScript без потери аналитики"
     year: "10.2026"
     role: Веб-разработка и автоматизация
@@ -5928,6 +7204,11 @@ projects:
         url: /showcase/arenda-pm-legacy-js-cleanup/
         type: product
   - slug: psy343-gutenberg-site-redesign
+    media:
+      - type: image
+        src: /media/projects/psy343-gutenberg-site-redesign/editorial-cover.webp
+        alt: "Иллюстрация: Редизайн сайта психолога на Gutenberg"
+        featured: true
     name: Редизайн сайта психолога на Gutenberg
     year: "09.2026"
     role: Веб-разработка и автоматизация
@@ -5948,6 +7229,11 @@ projects:
         url: /showcase/psy343-gutenberg-site-redesign/
         type: product
   - slug: psy343-seo-redirect-mapping
+    media:
+      - type: image
+        src: /media/projects/psy343-seo-redirect-mapping/editorial-cover.webp
+        alt: "Иллюстрация: Карта редиректов для редизайна сайта психолога"
+        featured: true
     name: Карта редиректов для редизайна сайта психолога
     year: "09.2026"
     role: Веб-разработка и автоматизация
@@ -5968,6 +7254,11 @@ projects:
         url: /showcase/psy343-seo-redirect-mapping/
         type: product
   - slug: tara-bergman-gallery-batches
+    media:
+      - type: image
+        src: /media/projects/tara-bergman-gallery-batches/editorial-cover.webp
+        alt: "Иллюстрация: Tara Bergman: ускорение фотогалереи порциями"
+        featured: true
     name: "Tara Bergman: ускорение фотогалереи порциями"
     year: "07.2026"
     role: Веб-разработка и автоматизация
@@ -5988,6 +7279,11 @@ projects:
         url: /showcase/tara-bergman-gallery-batches/
         type: product
   - slug: tara-bergman-hreflang-page-mapping
+    media:
+      - type: image
+        src: /media/projects/tara-bergman-hreflang-page-mapping/editorial-cover.webp
+        alt: "Иллюстрация: Tara Bergman: исправление hreflang для внутренних страниц"
+        featured: true
     name: "Tara Bergman: исправление hreflang для внутренних страниц"
     year: "07.2026"
     role: Веб-разработка и автоматизация
@@ -6034,6 +7330,11 @@ projects:
         url: /showcase/nomad-spain-landing-figma/
         type: product
   - slug: nomad-english-megamenu-localization
+    media:
+      - type: image
+        src: /media/projects/nomad-english-megamenu-localization/archive-menu.webp
+        alt: "Английское меню Digital Nomad с пятью колонками"
+        featured: true
     name: "Digital Nomad: локализация английского мегаменю"
     year: "10.2026"
     role: Веб-разработка и автоматизация
@@ -6054,6 +7355,11 @@ projects:
         url: /showcase/nomad-english-megamenu-localization/
         type: product
   - slug: medimarket-image-fallback-recovery
+    media:
+      - type: image
+        src: /media/projects/medimarket-image-fallback-recovery/editorial-cover.webp
+        alt: "Иллюстрация: MediMarket24: восстановление 120 изображений каталога"
+        featured: true
     name: "MediMarket24: восстановление 120 изображений каталога"
     year: "10.2026"
     role: Веб-разработка и автоматизация
@@ -6075,6 +7381,11 @@ projects:
         url: /showcase/medimarket-image-fallback-recovery/
         type: product
   - slug: medimarket-affiliate-click-attribution
+    media:
+      - type: image
+        src: /media/projects/medimarket-affiliate-click-attribution/editorial-cover.webp
+        alt: "Иллюстрация: MediMarket24: аналитика партнёрских переходов"
+        featured: true
     name: "MediMarket24: аналитика партнёрских переходов"
     year: "10.2026"
     role: Веб-разработка и автоматизация
@@ -6095,6 +7406,11 @@ projects:
         url: /showcase/medimarket-affiliate-click-attribution/
         type: product
   - slug: affiliate-feed-readiness-audit
+    media:
+      - type: image
+        src: /media/projects/affiliate-feed-readiness-audit/editorial-cover.webp
+        alt: "Иллюстрация: Аудит товарных фидов трёх партнёрских сетей"
+        featured: true
     name: Аудит товарных фидов трёх партнёрских сетей
     year: "09.2026"
     role: Веб-разработка и автоматизация
@@ -6116,6 +7432,11 @@ projects:
         url: /showcase/affiliate-feed-readiness-audit/
         type: product
   - slug: medimarket-ci-recrawl-resilience
+    media:
+      - type: image
+        src: /media/projects/medimarket-ci-recrawl-resilience/editorial-cover.webp
+        alt: "Иллюстрация: MediMarket24: релизы без блокировки при сбое API"
+        featured: true
     name: "MediMarket24: релизы без блокировки при сбое API"
     year: "10.2026"
     role: Веб-разработка и автоматизация
@@ -6136,6 +7457,11 @@ projects:
         url: /showcase/medimarket-ci-recrawl-resilience/
         type: product
   - slug: medimarket-source-content-validation
+    media:
+      - type: image
+        src: /media/projects/medimarket-source-content-validation/editorial-cover.webp
+        alt: "Иллюстрация: MediMarket24: восстановление данных 140 карточек"
+        featured: true
     name: "MediMarket24: восстановление данных 140 карточек"
     year: "10.2026"
     role: Веб-разработка и автоматизация
@@ -6180,6 +7506,11 @@ projects:
         url: /showcase/solomon-responsive-conversion-audit/
         type: product
   - slug: admitad-order-click-reconciliation
+    media:
+      - type: image
+        src: /media/projects/admitad-order-click-reconciliation/editorial-cover.webp
+        alt: "Иллюстрация: Сверка партнёрских заказов с исходным кликом"
+        featured: true
     name: Сверка партнёрских заказов с исходным кликом
     year: "09.2026"
     role: Веб-разработка и автоматизация
@@ -6201,6 +7532,11 @@ projects:
         url: /showcase/admitad-order-click-reconciliation/
         type: product
   - slug: trends-search-demand-history
+    media:
+      - type: image
+        src: /media/projects/trends-search-demand-history/editorial-cover.webp
+        alt: "Иллюстрация: Дашборд спроса: история выгрузок Google Trends"
+        featured: true
     name: "Дашборд спроса: история выгрузок Google Trends"
     year: "09.2026"
     role: Веб-разработка и автоматизация
@@ -6221,6 +7557,11 @@ projects:
         url: /showcase/trends-search-demand-history/
         type: product
   - slug: svl-avto-woocommerce-catalog
+    media:
+      - type: image
+        src: /media/projects/svl-avto-woocommerce-catalog/editorial-cover.webp
+        alt: "Иллюстрация: SVL-AVTO: перенос магазина с Joomla на WooCommerce"
+        featured: true
     name: "SVL-AVTO: перенос магазина с Joomla на WooCommerce"
     year: 07–08.2025
     role: Веб-разработка и автоматизация
@@ -6383,6 +7724,11 @@ projects:
         url: /showcase/potoc-heater-selection-prototype/
         type: product
   - slug: sport-affiliate-broken-link-audit
+    media:
+      - type: image
+        src: /media/projects/sport-affiliate-broken-link-audit/editorial-cover.webp
+        alt: "Иллюстрация: Sport-man: расследование битых партнёрских ссылок"
+        featured: true
     name: "Sport-man: расследование битых партнёрских ссылок"
     description: Две отключённые программы оставались в отчёте Admitad. Проверил
       метаданные WooCommerce, настройки импорта и 324 файла, не меняя витрину;
@@ -6397,7 +7743,6 @@ projects:
     order: 342
     featured: false
     theme: cyan
-    media: []
     links:
       - label: Читать кейс
         url: /showcase/sport-affiliate-broken-link-audit/
@@ -6426,6 +7771,11 @@ projects:
         url: /showcase/paloma-roja-ticket-embed/
         type: product
   - slug: professional-chemistry-xlsx
+    media:
+      - type: image
+        src: /media/projects/professional-chemistry-xlsx/editorial-cover.webp
+        alt: "Иллюстрация: Каталог профессиональной химии: сбор и очистка данных"
+        featured: true
     name: "Каталог профессиональной химии: сбор и очистка данных"
     description: Из более чем 900 URL выделил 253 предварительные позиции, сверял
       повторы и прайс, передал очищенный XLSX. Итоговое число уникальных строк
@@ -6439,7 +7789,6 @@ projects:
     order: 344
     featured: false
     theme: cyan
-    media: []
     links:
       - label: Читать кейс
         url: /showcase/professional-chemistry-xlsx/
@@ -6467,6 +7816,11 @@ projects:
         url: /showcase/paseka-rodina-wordpress/
         type: product
   - slug: fish-spa-wordpress-site
+    media:
+      - type: image
+        src: /media/projects/fish-spa-wordpress-site/editorial-cover.webp
+        alt: "Иллюстрация: Fish Spa: сайт услуг и инструкция владельцу"
+        featured: true
     name: "Fish Spa: сайт услуг и инструкция владельцу"
     description: Подготовил и переработал дизайн по обратной связи, установил модуль
       отзывов и передал иллюстрированную инструкцию; заказчик принял работу.
@@ -6479,12 +7833,16 @@ projects:
     order: 346
     featured: false
     theme: blue
-    media: []
     links:
       - label: Читать кейс
         url: /showcase/fish-spa-wordpress-site/
         type: product
   - slug: fisher-fish-catalog-import
+    media:
+      - type: image
+        src: /media/projects/fisher-fish-catalog-import/editorial-cover.webp
+        alt: "Иллюстрация: Fisher Fish: импорт рыболовного каталога и категорий"
+        featured: true
     name: "Fisher Fish: импорт рыболовного каталога и категорий"
     description: "Подготовил CSV-импорт выбранных товаров четырёх брендов из 2 105 исходных строк: исключил позиции без цены или фото и согласовал отдельные карточки цветов внутри подкатегорий моделей вместо вариативных товаров. По отчёту этапа загружено 1 941 товар и после исправлений обновлено 147 подкатегорий; заказчик принял работу. Числа приведены по историческому логу, без независимого пересчёта."
     year: "02.2018"
@@ -6496,12 +7854,16 @@ projects:
     order: 347
     featured: false
     theme: cyan
-    media: []
     links:
       - label: Читать кейс
         url: /showcase/fisher-fish-catalog-import/
         type: product
   - slug: glamur-dog-product-import
+    media:
+      - type: image
+        src: /media/projects/glamur-dog-product-import/editorial-cover.webp
+        alt: "Иллюстрация: Glamur Dog: массовая загрузка товаров с изображениями"
+        featured: true
     name: "Glamur Dog: массовая загрузка товаров с изображениями"
     description: Выполнял пакетный импорт каталога WooCommerce и крупных партий изображений с переименованием, повторно обрабатывал данные по замечаниям к фото и артикулам. При достижении лимитов ресурсов заказчик увеличил доступные ресурсы и место на диске; после дополнительной проверки принял этап и положительно оценил сроки и реакцию на пожелания. Итогового пересчёта полноты импорта в архиве нет.
     year: "07.2018"
@@ -6513,12 +7875,16 @@ projects:
     order: 348
     featured: false
     theme: emerald
-    media: []
     links:
       - label: Читать кейс
         url: /showcase/glamur-dog-product-import/
         type: product
   - slug: fashion-affiliate-storefront-launch
+    media:
+      - type: image
+        src: /media/projects/fashion-affiliate-storefront-launch/editorial-cover.webp
+        alt: "Иллюстрация: Партнёрская витрина одежды: WordPress и товарные фиды"
+        featured: true
     name: "Партнёрская витрина одежды: WordPress и товарные фиды"
     description: Подготовил витрину, перенёс её на другой хостинг после ограничений
       импорта, доработал оформление и создал YML; заказчик принял этап.
@@ -6532,12 +7898,16 @@ projects:
     order: 349
     featured: false
     theme: blue
-    media: []
     links:
       - label: Читать кейс
         url: /showcase/fashion-affiliate-storefront-launch/
         type: product
   - slug: motoband-manual-catalog-import
+    media:
+      - type: image
+        src: /media/projects/motoband-manual-catalog-import/editorial-cover.webp
+        alt: "Иллюстрация: Motoband: импорт мототоваров с ручным обновлением"
+        featured: true
     name: "Motoband: импорт мототоваров с ручным обновлением"
     description: "Настроил импорт каталога мототоваров в WooCommerce через WP All Import и согласовал правила повторного обновления: актуализировать цены и наличие, добавлять новые позиции, а исчезнувшие у поставщика убирать в черновики. Владелец выбрал ручной запуск примерно раз в неделю; передал инструкцию запуска и проверки Import Complete. Cron и последующие обновления не подтверждены."
     year: "07.2018"
@@ -6549,12 +7919,16 @@ projects:
     order: 350
     featured: false
     theme: cyan
-    media: []
     links:
       - label: Читать кейс
         url: /showcase/motoband-manual-catalog-import/
         type: product
   - slug: crypt-media-widget-import
+    media:
+      - type: image
+        src: /media/projects/crypt-media-widget-import/editorial-cover.webp
+        alt: "Иллюстрация: Crypt Media: импорт страниц с SEO и виджетами"
+        featured: true
     name: "Crypt Media: импорт страниц с SEO и виджетами"
     description: "Загрузил подготовленные клиентом SEO-страницы криптовалют из CSV в WordPress: сначала проверил тестовую партию из 100 записей, выявил несовпадения data-currency с тикерами, дождался корректных кодов виджетов от команды клиента и после согласования выполнил полный импорт ready.csv. Заказ принят; итоговое число страниц и работа каждого виджета независимо не пересчитывались."
     year: "02.2018"
@@ -6567,12 +7941,16 @@ projects:
     order: 351
     featured: false
     theme: emerald
-    media: []
     links:
       - label: Читать кейс
         url: /showcase/crypt-media-widget-import/
         type: product
   - slug: drivejet-woocommerce-homepage
+    media:
+      - type: image
+        src: /media/projects/drivejet-woocommerce-homepage/editorial-cover.webp
+        alt: "Иллюстрация: DriveJet: главная и ссылки действующего магазина"
+        featured: true
     name: "DriveJet: главная и ссылки действующего магазина"
     description: "Доработал уже запущенный магазин WooCommerce: настроил транслитерацию и структуру URL товара, оформление цены и блок продукции на главной. Показал владельцу, как добавленные им товары будут появляться в подборке. На старте в магазине был один товар; это расширение существующей площадки, не сборка с нуля. Этап принят."
     year: "07.2018"
@@ -6584,12 +7962,16 @@ projects:
     order: 352
     featured: false
     theme: blue
-    media: []
     links:
       - label: Читать кейс
         url: /showcase/drivejet-woocommerce-homepage/
         type: product
   - slug: evko-sober-furniture-store
+    media:
+      - type: image
+        src: /media/projects/evko-sober-furniture-store/editorial-cover.webp
+        alt: "Иллюстрация: Evko Store: настройка мебельной витрины Sober"
+        featured: true
     name: "Evko Store: настройка мебельной витрины Sober"
     description: Согласовал Sober 06 и пять пунктов настройки, передал результат на
       проверку; заказчик принял этап и оставил положительный отзыв.
@@ -6602,12 +7984,16 @@ projects:
     order: 353
     featured: false
     theme: cyan
-    media: []
     links:
       - label: Читать кейс
         url: /showcase/evko-sober-furniture-store/
         type: product
   - slug: dvoretskiy-construction-wordpress
+    media:
+      - type: image
+        src: /media/projects/dvoretskiy-construction-wordpress/editorial-cover.webp
+        alt: "Иллюстрация: «Дворецкий»: многостраничный сайт строительной компании"
+        featured: true
     name: "«Дворецкий»: многостраничный сайт строительной компании"
     description: "Собрал многостраничную основу сайта строительной компании на
       WordPress по визуальному референсу: настроил домен, доработал страницы
@@ -6624,12 +8010,16 @@ projects:
     order: 354
     featured: false
     theme: emerald
-    media: []
     links:
       - label: Читать кейс
         url: /showcase/dvoretskiy-construction-wordpress/
         type: product
   - slug: corporate-training-responsive-ui
+    media:
+      - type: image
+        src: /media/projects/corporate-training-responsive-ui/editorial-cover.webp
+        alt: "Иллюстрация: Сайт корпоративного обучения: шапка, команда и форма"
+        featured: true
     name: "Сайт корпоративного обучения: шапка, команда и форма"
     description: Увеличил контакты, поправил мобильные отступы и наложение формы,
       добавил подписи команды и переработал блок заявки.
@@ -6642,12 +8032,16 @@ projects:
     order: 355
     featured: false
     theme: blue
-    media: []
     links:
       - label: Читать кейс
         url: /showcase/corporate-training-responsive-ui/
         type: product
   - slug: autoazart-wholesale-request
+    media:
+      - type: image
+        src: /media/projects/autoazart-wholesale-request/editorial-cover.webp
+        alt: "Иллюстрация: Autoazart: вместо корзины — оптовая заявка и переход"
+        featured: true
     name: "Autoazart: вместо корзины — оптовая заявка и переход"
     description: "Превратил тестовую копию WooCommerce-магазина в B2B-витрину: из каталога посетитель переходил к карточке, а вместо покупки в корзину видел два сценария — запросить оптовые условия через форму или перейти на основной сайт для покупки. Убрал корзину из шапки, настроил вид кнопок; клиент принял этап. Доставка писем формы отдельно не подтверждена."
     year: "02.2018"
@@ -6659,12 +8053,16 @@ projects:
     order: 356
     featured: false
     theme: cyan
-    media: []
     links:
       - label: Читать кейс
         url: /showcase/autoazart-wholesale-request/
         type: product
   - slug: wisespace-optics-affiliate-import
+    media:
+      - type: image
+        src: /media/projects/wisespace-optics-affiliate-import/editorial-cover.webp
+        alt: "Иллюстрация: WiseSpace: импорт партнёрского каталога оптики"
+        featured: true
     name: "WiseSpace: импорт партнёрского каталога оптики"
     description: "Подобрал рабочий YML-источник для WordPress-каталога телескопов и биноклей: исходную выгрузку примерно на 9 000 позиций отклонил из-за посторонних категорий, валюты и недостатка описаний. Согласовал клиентский файл 4glaza.ru и партнёрский код, выполнил импорт и сообщил о 1 634 товарах; клиент принял этап. Число взято из отчёта, обновления по cron и доход не подтверждены."
     year: "02.2018"
@@ -6676,12 +8074,16 @@ projects:
     order: 357
     featured: false
     theme: emerald
-    media: []
     links:
       - label: Читать кейс
         url: /showcase/wisespace-optics-affiliate-import/
         type: product
   - slug: fisher-fish-knife-catalog
+    media:
+      - type: image
+        src: /media/projects/fisher-fish-knife-catalog/editorial-cover.webp
+        alt: "Иллюстрация: Fisher Fish: импорт ножевого каталога и исправление цен"
+        featured: true
     name: "Fisher Fish: импорт ножевого каталога и исправление цен"
     description: После импорта ножевого каталога WooCommerce исправил атрибуты и
       остатки, регенерировал изображения, добавил фото категорий и сверил цены
@@ -6697,12 +8099,16 @@ projects:
     order: 358
     featured: false
     theme: blue
-    media: []
     links:
       - label: Читать кейс
         url: /showcase/fisher-fish-knife-catalog/
         type: product
   - slug: medical-catalog-mobile-thumbnails
+    media:
+      - type: image
+        src: /media/projects/medical-catalog-mobile-thumbnails/editorial-cover.webp
+        alt: "Иллюстрация: Каталог медоборудования: импорт и мобильные миниатюры"
+        featured: true
     name: "Каталог медоборудования: импорт и мобильные миниатюры"
     description: "Импортировал предоставленный каталог медоборудования и сообщил о 3 325 товарах. После загрузки исправил чрезмерно крупные миниатюры настройками и CSS для экранов до 991 px; карусель в этом диапазоне скрывалась. Иерархию категорий заказчик решил собрать самостоятельно. Клиент подтвердил мобильную правку и принял этап; количество взято из отчёта без независимой сверки."
     year: "03.2018"
@@ -6714,7 +8120,6 @@ projects:
     order: 359
     featured: false
     theme: cyan
-    media: []
     links:
       - label: Читать кейс
         url: /showcase/medical-catalog-mobile-thumbnails/
@@ -6744,6 +8149,11 @@ projects:
       url: /showcase/xone-accessories-catalog-update/
       type: product
   - slug: vysota-tepla-prototype
+    media:
+      - type: image
+        src: /media/projects/vysota-tepla-prototype/editorial-cover.webp
+        alt: "Иллюстрация: Прототип сайта услуг «ВысотаТепла» с калькулятором стоимости"
+        featured: true
     name: Прототип сайта услуг «ВысотаТепла» с калькулятором стоимости
     year: "2026"
     role: Веб-разработка и автоматизация
@@ -6765,6 +8175,11 @@ projects:
         type: product
     featured: false
   - slug: education-store-crawl-audit
+    media:
+      - type: image
+        src: /media/projects/education-store-crawl-audit/editorial-cover.webp
+        alt: "Иллюстрация: Технический SEO-аудит каталога учебных материалов"
+        featured: true
     name: Технический SEO-аудит каталога учебных материалов
     year: "06.2026"
     role: Технический SEO-аудит
@@ -6786,6 +8201,11 @@ projects:
         type: product
     featured: false
   - slug: whois-domain-availability-tool
+    media:
+      - type: image
+        src: /media/projects/whois-domain-availability-tool/editorial-cover.webp
+        alt: "Иллюстрация: Локальная утилита проверки статуса доменов по WHOIS"
+        featured: true
     name: Локальная утилита проверки статуса доменов по WHOIS
     year: "07.2026"
     role: Веб-разработка и автоматизация
@@ -6832,6 +8252,11 @@ projects:
         url: /showcase/goodwin-shop-php83-recovery/
         type: product
   - slug: football-club-outlook-signature
+    media:
+      - type: image
+        src: /media/projects/football-club-outlook-signature/editorial-cover.webp
+        alt: "Иллюстрация: HTML-подпись Outlook для футбольного клуба"
+        featured: true
     name: HTML-подпись Outlook для футбольного клуба
     description: Собрал фирменную HTML-подпись по логотипу и эскизу заказчика,
       подготовил иконки из переданных изображений и передал вариант для Outlook.
@@ -6849,6 +8274,11 @@ projects:
         url: /showcase/football-club-outlook-signature/
         type: product
   - slug: prolog-outlook-signature-template
+    media:
+      - type: image
+        src: /media/projects/prolog-outlook-signature-template/editorial-cover.webp
+        alt: "Иллюстрация: ProLog: редактируемая подпись для Outlook"
+        featured: true
     name: "ProLog: редактируемая подпись для Outlook"
     description: Передал корпоративный HTML-шаблон с заменяемыми данными
       сотрудников, PNG-иконками и инструкциями по установке и редактированию.
@@ -6866,6 +8296,11 @@ projects:
         url: /showcase/prolog-outlook-signature-template/
         type: product
   - slug: outlook-2010-signature-installation
+    media:
+      - type: image
+        src: /media/projects/outlook-2010-signature-installation/editorial-cover.webp
+        alt: "Иллюстрация: HTML-подпись и помощь с установкой в Outlook 2010"
+        featured: true
     name: HTML-подпись и помощь с установкой в Outlook 2010
     description: Сверстал редактируемую подпись по образцу и помог клиенту
       установить её в Outlook 2010, когда скрытая папка AppData мешала найти
@@ -6884,6 +8319,11 @@ projects:
         url: /showcase/outlook-2010-signature-installation/
         type: product
   - slug: corporate-email-signatures-47
+    media:
+      - type: image
+        src: /media/projects/corporate-email-signatures-47/editorial-cover.webp
+        alt: "Иллюстрация: Комплект HTML-подписей для 47 сотрудников"
+        featured: true
     name: Комплект HTML-подписей для 47 сотрудников
     description: Подготовил персональные подписи на основе макета клиента и передал
       обновлённый комплект из 47 HTML-файлов после замечаний по версии для
@@ -6948,6 +8388,11 @@ projects:
         alt: Полностраничный снимок магазина аксессуаров X-ONE
         featured: true
   - slug: prikhodko-content-metadata-export
+    media:
+      - type: image
+        src: /media/projects/prikhodko-content-metadata-export/editorial-cover.webp
+        alt: "Иллюстрация: Выгрузка текстов, Title и Description сайта Prikhodko"
+        featured: true
     name: Выгрузка текстов, Title и Description сайта Prikhodko
     description: Собрал тексты и метаданные страниц Prikhodko в передаваемый файл.
       Клиент принял выгрузку как отдельную работу без импорта на новый сайт.
@@ -6965,6 +8410,11 @@ projects:
         url: /showcase/prikhodko-content-metadata-export/
         type: product
   - slug: smartworld-xls-repeat-import
+    media:
+      - type: image
+        src: /media/projects/smartworld-xls-repeat-import/editorial-cover.webp
+        alt: "Иллюстрация: Smartworld: повторный импорт товаров и цен из XLS"
+        featured: true
     name: "Smartworld: повторный импорт товаров и цен из XLS"
     description: Настроил импорт из XLS, исправил выбор розничной цены и разобрал
       дубли после самостоятельной загрузки клиента.
@@ -6982,6 +8432,11 @@ projects:
         url: /showcase/smartworld-xls-repeat-import/
         type: product
   - slug: videonadzor-import-theme-diagnosis
+    media:
+      - type: image
+        src: /media/projects/videonadzor-import-theme-diagnosis/editorial-cover.webp
+        alt: "Иллюстрация: Импорт товаров и диагностика темы WooCommerce"
+        featured: true
     name: Импорт товаров и диагностика темы WooCommerce
     description: Загрузил каталог на существующий сайт видеонаблюдения и проверил,
       почему после импорта в исходной теме не отображались цены и корзина.
@@ -6999,6 +8454,11 @@ projects:
         url: /showcase/videonadzor-import-theme-diagnosis/
         type: product
   - slug: docx-to-html-email-signature
+    media:
+      - type: image
+        src: /media/projects/docx-to-html-email-signature/editorial-cover.webp
+        alt: "Иллюстрация: Вёрстка почтовой подписи из DOCX в HTML"
+        featured: true
     name: Вёрстка почтовой подписи из DOCX в HTML
     description: Перевёл одну подпись из DOCX в HTML. После неудачной первой
       проверки передал исправленный файл, который клиент принял.
@@ -7015,6 +8475,11 @@ projects:
         url: /showcase/docx-to-html-email-signature/
         type: product
   - slug: don-roof-wordpress-blog-migration
+    media:
+      - type: image
+        src: /media/projects/don-roof-wordpress-blog-migration/editorial-cover.webp
+        alt: "Иллюстрация: «Кровельщик Дона»: перенос 22 статей WordPress"
+        featured: true
     name: "«Кровельщик Дона»: перенос 22 статей WordPress"
     description: Перевёл 22 материала из страниц в записи WordPress, распределил их
       по рубрикам и настроил 8 постоянных редиректов. Поздняя проверка показала,
@@ -7058,6 +8523,11 @@ projects:
         type: product
     featured: false
   - slug: sewing-shop-brand-product-pages
+    media:
+      - type: image
+        src: /media/projects/sewing-shop-brand-product-pages/editorial-cover.webp
+        alt: "Иллюстрация: Магазин швейной техники: бренды, сравнение и избранное"
+        featured: true
     name: "Магазин швейной техники: бренды, сравнение и избранное"
     year: "11.2025"
     role: Веб-разработка и автоматизация
@@ -7077,6 +8547,11 @@ projects:
         type: product
     featured: false
   - slug: promexpert-multi-supplier-catalog
+    media:
+      - type: image
+        src: /media/projects/promexpert-multi-supplier-catalog/editorial-cover.webp
+        alt: "Иллюстрация: Промэксперт: импорт 2 217 товаров в WooCommerce"
+        featured: true
     name: "Промэксперт: импорт 2 217 товаров в WooCommerce"
     year: "11.2025"
     role: Веб-разработка и автоматизация
@@ -7096,6 +8571,11 @@ projects:
         type: product
     featured: false
   - slug: sewing-shop-sku-search-filters
+    media:
+      - type: image
+        src: /media/projects/sewing-shop-sku-search-filters/editorial-cover.webp
+        alt: "Иллюстрация: Поиск по артикулу и фильтры магазина швейной техники"
+        featured: true
     name: Поиск по артикулу и фильтры магазина швейной техники
     year: "12.2025"
     role: Веб-разработка и автоматизация
@@ -7116,6 +8596,11 @@ projects:
         type: product
     featured: false
   - slug: smd-wix-wordpress-service-site
+    media:
+      - type: image
+        src: /media/projects/smd-wix-wordpress-service-site/editorial-cover.webp
+        alt: "Иллюстрация: SMD: сайт услуг на WordPress из материалов Wix"
+        featured: true
     name: "SMD: сайт услуг на WordPress из материалов Wix"
     year: "03.2021"
     role: Веб-разработка и автоматизация
@@ -7136,6 +8621,11 @@ projects:
         type: product
     featured: false
   - slug: dme-tech-download-store-preparation
+    media:
+      - type: image
+        src: /media/projects/dme-tech-download-store-preparation/editorial-cover.webp
+        alt: "Иллюстрация: DME Tech: подготовка магазина цифровых файлов"
+        featured: true
     name: "DME Tech: подготовка магазина цифровых файлов"
     year: "08.2020"
     role: Веб-разработка и автоматизация
@@ -7156,6 +8646,11 @@ projects:
         type: product
     featured: false
   - slug: dme-tech-yandex-checkout-downloads
+    media:
+      - type: image
+        src: /media/projects/dme-tech-yandex-checkout-downloads/editorial-cover.webp
+        alt: "Иллюстрация: DME Tech: оплата и выдача файлов через WooCommerce"
+        featured: true
     name: "DME Tech: оплата и выдача файлов через WooCommerce"
     year: "08.2020"
     role: Веб-разработка и автоматизация
@@ -7175,6 +8670,11 @@ projects:
         type: product
     featured: false
   - slug: dme-tech-payment-buttons-mobile
+    media:
+      - type: image
+        src: /media/projects/dme-tech-payment-buttons-mobile/editorial-cover.webp
+        alt: "Иллюстрация: DME Tech: мобильная витрина и кнопки оплаты"
+        featured: true
     name: "DME Tech: мобильная витрина и кнопки оплаты"
     year: "09.2020"
     role: Веб-разработка и автоматизация
@@ -7220,6 +8720,11 @@ projects:
         type: product
     featured: false
   - slug: werdum-woocommerce-order-email-recovery
+    media:
+      - type: image
+        src: /media/projects/werdum-woocommerce-order-email-recovery/editorial-cover.webp
+        alt: "Иллюстрация: Werdum: восстановление писем о заказах WooCommerce"
+        featured: true
     name: "Werdum: восстановление писем о заказах WooCommerce"
     year: "08.2023"
     role: Веб-разработка и автоматизация
@@ -7239,6 +8744,11 @@ projects:
         type: product
     featured: false
   - slug: bragutsa-woocommerce-order-email-recovery
+    media:
+      - type: image
+        src: /media/projects/bragutsa-woocommerce-order-email-recovery/editorial-cover.webp
+        alt: "Иллюстрация: Bragutsa: письмо о новом заказе снова приходит менеджеру"
+        featured: true
     name: "Bragutsa: письмо о новом заказе снова приходит менеджеру"
     year: "04.2023"
     role: Веб-разработка и автоматизация
@@ -7258,6 +8768,11 @@ projects:
         type: product
     featured: false
   - slug: service-site-max-contact-links
+    media:
+      - type: image
+        src: /media/projects/service-site-max-contact-links/editorial-cover.webp
+        alt: "Иллюстрация: Сайт услуг: замена WhatsApp на MAX в шапке, подвале и контактах"
+        featured: true
     name: "Сайт услуг: замена WhatsApp на MAX в шапке, подвале и контактах"
     year: "04.2026"
     role: Веб-разработка и автоматизация
@@ -7277,6 +8792,11 @@ projects:
         type: product
     featured: false
   - slug: modx-messenger-widget-handoff
+    media:
+      - type: image
+        src: /media/projects/modx-messenger-widget-handoff/editorial-cover.webp
+        alt: "Иллюстрация: Виджет мессенджеров для MODX: код и инструкция для команды клиента"
+        featured: true
     name: "Виджет мессенджеров для MODX: код и инструкция для команды клиента"
     year: "03.2026"
     role: Веб-разработка и автоматизация
@@ -7296,6 +8816,11 @@ projects:
         type: product
     featured: false
   - slug: dvoretskiy-wordpress-backup-migration
+    media:
+      - type: image
+        src: /media/projects/dvoretskiy-wordpress-backup-migration/editorial-cover.webp
+        alt: "Иллюстрация: «Дворецкий»: перенос строительного сайта из резервной копии"
+        featured: true
     name: "«Дворецкий»: перенос строительного сайта из резервной копии"
     year: "01.2018"
     role: Веб-разработка и автоматизация
@@ -7315,6 +8840,11 @@ projects:
         type: product
     featured: false
   - slug: forsage-wordpress-domain-handoff
+    media:
+      - type: image
+        src: /media/projects/forsage-wordpress-domain-handoff/editorial-cover.webp
+        alt: "Иллюстрация: «Форсаж»: запуск готового WordPress-сайта на домене клиента"
+        featured: true
     name: "«Форсаж»: запуск готового WordPress-сайта на домене клиента"
     year: "08.2023"
     role: Веб-разработка и автоматизация
@@ -7335,6 +8865,11 @@ projects:
         type: product
     featured: false
   - slug: robokassa-woocommerce-payment-acceptance
+    media:
+      - type: image
+        src: /media/projects/robokassa-woocommerce-payment-acceptance/editorial-cover.webp
+        alt: "Иллюстрация: Робокасса в WooCommerce: контрольная оплата и заявка на возврат"
+        featured: true
     name: "Робокасса в WooCommerce: контрольная оплата и заявка на возврат"
     year: "12.2025"
     role: Веб-разработка и автоматизация
@@ -7354,6 +8889,11 @@ projects:
         type: product
     featured: false
   - slug: bgtgroup-wordpress-form-antispam
+    media:
+      - type: image
+        src: /media/projects/bgtgroup-wordpress-form-antispam/editorial-cover.webp
+        alt: "Иллюстрация: BGT Group: защита WordPress-форм от спама"
+        featured: true
     name: "BGT Group: защита WordPress-форм от спама"
     year: "03.2024"
     role: Веб-разработка и автоматизация
@@ -7373,6 +8913,11 @@ projects:
         type: product
     featured: false
   - slug: wordpress-callback-form-setup
+    media:
+      - type: image
+        src: /media/projects/wordpress-callback-form-setup/editorial-cover.webp
+        alt: "Иллюстрация: Форма обратного звонка на WordPress: кнопка и настройка"
+        featured: true
     name: "Форма обратного звонка на WordPress: кнопка и настройка"
     year: "01.2018"
     role: Веб-разработка и автоматизация
@@ -7415,6 +8960,11 @@ projects:
         type: product
     featured: false
   - slug: wordpress-mobile-video-measurement-form
+    media:
+      - type: image
+        src: /media/projects/wordpress-mobile-video-measurement-form/editorial-cover.webp
+        alt: "Иллюстрация: WordPress: мобильное видео и форма заявки на замер"
+        featured: true
     name: "WordPress: мобильное видео и форма заявки на замер"
     year: "07.2024"
     role: Веб-разработка и автоматизация
@@ -7434,6 +8984,11 @@ projects:
         type: product
     featured: false
   - slug: voblachke-woocommerce-consultation-buttons
+    media:
+      - type: image
+        src: /media/projects/voblachke-woocommerce-consultation-buttons/editorial-cover.webp
+        alt: "Иллюстрация: «В облачке»: консультация и информация о доставке в карточке"
+        featured: true
     name: "«В облачке»: консультация и информация о доставке в карточке"
     year: "12.2023"
     role: Веб-разработка и автоматизация
@@ -7454,6 +9009,11 @@ projects:
         type: product
     featured: false
   - slug: airmania-product-feed-regeneration
+    media:
+      - type: image
+        src: /media/projects/airmania-product-feed-regeneration/editorial-cover.webp
+        alt: "Иллюстрация: Airmania: восстановление обновления товарного фида"
+        featured: true
     name: "Airmania: восстановление обновления товарного фида"
     year: "02.2023"
     role: Веб-разработка и автоматизация
@@ -7473,6 +9033,11 @@ projects:
         type: product
     featured: false
   - slug: yandex-webmaster-trailer-feed-sets
+    media:
+      - type: image
+        src: /media/projects/yandex-webmaster-trailer-feed-sets/editorial-cover.webp
+        alt: "Иллюстрация: YML для полуприцепов: исправление наборов в Вебмастере"
+        featured: true
     name: "YML для полуприцепов: исправление наборов в Вебмастере"
     year: "03.2026"
     role: Веб-разработка и автоматизация
@@ -7492,6 +9057,11 @@ projects:
         type: product
     featured: false
   - slug: kubachi-silver-shop-yml-feed
+    media:
+      - type: image
+        src: /media/projects/kubachi-silver-shop-yml-feed/editorial-cover.webp
+        alt: "Иллюстрация: Kubachi Silver Shop: товарная выгрузка YML"
+        featured: true
     name: "Kubachi Silver Shop: товарная выгрузка YML"
     year: "09.2022"
     role: Веб-разработка и автоматизация
@@ -7510,6 +9080,11 @@ projects:
         type: product
     featured: false
   - slug: alcotester-brand-attribute-recovery
+    media:
+      - type: image
+        src: /media/projects/alcotester-brand-attribute-recovery/editorial-cover.webp
+        alt: "Иллюстрация: Массовое добавление марок в каталог WooCommerce"
+        featured: true
     name: Массовое добавление марок в каталог WooCommerce
     year: "07.2018"
     role: Веб-разработка и автоматизация
@@ -7530,6 +9105,11 @@ projects:
         type: product
     featured: false
   - slug: ecomyaso-free-shipping-weight-and-value
+    media:
+      - type: image
+        src: /media/projects/ecomyaso-free-shipping-weight-and-value/editorial-cover.webp
+        alt: "Иллюстрация: ЭкоМясо: бесплатная доставка по сумме и весу"
+        featured: true
     name: "ЭкоМясо: бесплатная доставка по сумме и весу"
     year: "12.2023"
     role: Веб-разработка и автоматизация
@@ -7550,6 +9130,11 @@ projects:
         type: product
     featured: false
   - slug: malinaskin-cdek-russian-post-setup
+    media:
+      - type: image
+        src: /media/projects/malinaskin-cdek-russian-post-setup/editorial-cover.webp
+        alt: "Иллюстрация: Malinaskin: подключение СДЭК и Почты России"
+        featured: true
     name: "Malinaskin: подключение СДЭК и Почты России"
     year: "06.2023"
     role: Веб-разработка и автоматизация
@@ -7569,6 +9154,11 @@ projects:
         type: product
     featured: false
   - slug: yml-local-delivery-availability-advice
+    media:
+      - type: image
+        src: /media/projects/yml-local-delivery-availability-advice/editorial-cover.webp
+        alt: "Иллюстрация: YML: как обозначили ограничение доставки по городу"
+        featured: true
     name: "YML: как обозначили ограничение доставки по городу"
     year: "08.2022"
     role: Веб-разработка и автоматизация
@@ -7588,6 +9178,11 @@ projects:
         type: product
     featured: false
   - slug: lightproof-elementor-catalog-filters
+    media:
+      - type: image
+        src: /media/projects/lightproof-elementor-catalog-filters/editorial-cover.webp
+        alt: "Иллюстрация: Lightproof: настройка и ремонт фильтра Elementor"
+        featured: true
     name: "Lightproof: настройка и ремонт фильтра Elementor"
     year: "07.2023"
     role: Веб-разработка и автоматизация
@@ -7608,6 +9203,11 @@ projects:
         type: product
     featured: false
   - slug: woocommerce-contextual-attribute-checkboxes
+    media:
+      - type: image
+        src: /media/projects/woocommerce-contextual-attribute-checkboxes/editorial-cover.webp
+        alt: "Иллюстрация: Фильтры WooCommerce с чекбоксами по категориям"
+        featured: true
     name: Фильтры WooCommerce с чекбоксами по категориям
     year: "06.2024"
     role: Веб-разработка и автоматизация
@@ -7628,6 +9228,11 @@ projects:
         type: product
     featured: false
   - slug: corporate-signature-embedded-images
+    media:
+      - type: image
+        src: /media/projects/corporate-signature-embedded-images/editorial-cover.webp
+        alt: "Иллюстрация: Корпоративная HTML-подпись без внешних картинок"
+        featured: true
     name: Корпоративная HTML-подпись без внешних картинок
     year: "02.2026"
     role: Веб-разработка и автоматизация
@@ -7648,6 +9253,11 @@ projects:
         type: product
     featured: false
   - slug: congress-ticket-checkout-yookassa
+    media:
+      - type: image
+        src: /media/projects/congress-ticket-checkout-yookassa/editorial-cover.webp
+        alt: "Иллюстрация: Оплата билетов на конгресс через WooCommerce"
+        featured: true
     name: Оплата билетов на конгресс через WooCommerce
     year: "03.2025"
     role: Веб-разработка и автоматизация
@@ -7667,6 +9277,11 @@ projects:
         type: product
     featured: false
   - slug: dme-tech-product-cart-recovery
+    media:
+      - type: image
+        src: /media/projects/dme-tech-product-cart-recovery/editorial-cover.webp
+        alt: "Иллюстрация: DME Tech: восстановление карточек и корзины"
+        featured: true
     name: "DME Tech: восстановление карточек и корзины"
     year: "01.2022"
     role: Веб-разработка и автоматизация
@@ -7687,6 +9302,11 @@ projects:
         type: product
     featured: false
   - slug: portfolio-responsive-image-optimization
+    media:
+      - type: image
+        src: /media/projects/portfolio-responsive-image-optimization/editorial-cover.webp
+        alt: "Иллюстрация: Как я облегчил тяжёлые снимки в портфолио"
+        featured: true
     name: Как я облегчил тяжёлые снимки в портфолио
     year: "11.2026"
     role: Веб-разработка и автоматизация

@@ -12,6 +12,10 @@ stack:
   - JSON
   - YAML
 blocks:
+  - type: image
+    src: /media/projects/codex-marketing-skills-workflow/editorial-cover.webp
+    alt: "Иллюстрация: Маркетинговые ИИ-навыки в локальном Codex"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Зачем бизнесу повторяемые ИИ-сценарии
     body: "Разовые запросы к ИИ часто дают разный формат ответа и не сохраняют условия работы.
@@ -49,3 +53,6 @@ blocks:
     links:
       - label: Настройка ИИ-агентов и рабочих процессов
         url: /services/ai-agent-workflows/
+  - type: text
+    title: "Автоматизация с ИИ: что проверить"
+    body: "Сравните работу навыка Codex и ручной разбор одного брифа. Отдельно отметьте выводы без опоры на исходные материалы."

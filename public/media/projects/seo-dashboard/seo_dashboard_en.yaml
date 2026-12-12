@@ -9,6 +9,10 @@ stack:
   - SQLite
   - REST API
 blocks:
+  - type: image
+    src: /media/projects/seo-dashboard/editorial-cover.webp
+    alt: "Illustration: SEO dashboard for analytics and indexing history"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: "The brief: combine SEO data without modifying the site"
     body: Impressions, queries, page status and rewrite dates lived in separate dashboards and

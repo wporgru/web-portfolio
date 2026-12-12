@@ -10,6 +10,10 @@ stack:
   - Database restore
   - Hosting migration
 blocks:
+  - type: image
+    src: /media/projects/dvoretskiy-wordpress-backup-migration/editorial-cover.webp
+    alt: "Illustration: Dvoretskiy: moving a construction site from a WordPress backup"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: "The construction site needed a backup restored and WooCommerce set up.

@@ -8,6 +8,10 @@ stack:
   - Data import
   - Catalog maintenance
 blocks:
+  - type: image
+    src: /media/projects/flooring-catalog-id-refresh/editorial-cover.webp
+    alt: "Illustration: Updating a flooring catalog by product ID"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Updated the catalog by product ID so changes applied to existing listings

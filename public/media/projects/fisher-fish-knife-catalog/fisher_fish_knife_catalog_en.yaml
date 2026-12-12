@@ -8,6 +8,10 @@ stack:
   - Product import
   - Images
 blocks:
+  - type: image
+    src: /media/projects/fisher-fish-knife-catalog/editorial-cover.webp
+    alt: "Illustration: Fisher Fish: knife catalog import and price corrections"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief
     body: Import a knife catalog with categories, specifications, images and correct

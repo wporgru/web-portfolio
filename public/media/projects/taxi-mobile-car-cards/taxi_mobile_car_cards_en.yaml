@@ -10,6 +10,10 @@ stack:
   - CSS
   - Yandex Maps
 blocks:
+  - type: image
+    src: /media/projects/taxi-mobile-car-cards/editorial-cover.webp
+    alt: "Illustration: Mobile car cards for Silver Park Taxi"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Refined the transfer site's car cards and contact block so specifications

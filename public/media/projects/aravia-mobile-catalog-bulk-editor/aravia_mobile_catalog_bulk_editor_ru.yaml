@@ -10,6 +10,10 @@ stack:
   - Mobile UX
   - Stock visibility
 blocks:
+  - type: image
+    src: /media/projects/aravia-mobile-catalog-bulk-editor/editorial-cover.webp
+    alt: "Иллюстрация: Aravia: мобильный каталог и пакетное редактирование"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: Развил существующую витрину после настройки доставки. Задача затронула
@@ -32,3 +36,6 @@ blocks:
     links:
       - label: "Предыдущий этап: доставка по индексам и самовывоз"
         url: /showcase/aravia-postcode-delivery-checkout/
+  - type: text
+    title: "Мобильная версия сайта: что проверить"
+    body: "Обновите небольшую группу Aravia и откройте мобильный список. Сопоставьте новые значения с полной карточкой и данными редактора."

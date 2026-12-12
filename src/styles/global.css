@@ -1143,13 +1143,13 @@ a:hover { text-decoration: underline; }
     max-width: 100% !important;
   }
 }
-/* Shared visual system: ink, linen and lime. */
+/* Shared visual system: paper, ink and vermilion. */
 :root {
-  --bg:#101313; --text:#f4f5ef; --text-strong:#fff; --muted:#b6bdba;
-  --accent:#cefa80; --accent-2:#cefa80; --accent-rgb:206 250 128; --accent-2-rgb:206 250 128;
-  --border:#303635; --border-2:#424b49; --header-bg:rgba(16,19,19,.97);
-  --card-bg:#191d1d; --shadow:none; --shadow-soft:none; --r-lg:12px;
-  --container:1120px;
+  --bg:#faf9f6; --text:#172338; --text-strong:#101a2e; --muted:#485568;
+  --accent:#ad331d; --accent-2:#ad331d; --accent-rgb:173 51 29; --accent-2-rgb:173 51 29;
+  --border:#c9cdd0; --border-2:#9ba3ac; --header-bg:rgba(250,249,246,.98);
+  --card-bg:#fff; --shadow:none; --shadow-soft:none; --r-lg:4px; --r-pill:4px;
+  --container:1240px;
 }
 body::before,body::after{display:none}
 body{font-family:"Segoe UI",Arial,sans-serif}
@@ -1191,3 +1191,20 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var
 .project .case-cover .media__el{width:100%}
 .project .links a:only-child{width:auto}
 .project .card__desc{line-height:1.55}
+
+.brand{white-space:nowrap;font:700 25px/1 Georgia,serif;letter-spacing:-1px}
+.header .brand svg{width:28px;height:28px}
+.header .brand:hover{color:var(--accent)}
+.btn,.btn--ghost,.tag,.pill{border-radius:4px;background:#fff}
+.btn:hover,.pill:hover{color:var(--accent);background:#f6eee9}
+.showcase__header h1,.project-page h1.project-page__title,.studio .intro h1,.studio h2{
+ font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.045em;line-height:1.04}
+.showcase__header h1{font-size:clamp(36px,4.5vw,68px);max-width:23ch}
+.project-page.container{max-width:880px}
+.project-page h1.project-page__title{font-size:clamp(35px,4.5vw,60px)}
+.project-page p.project-page__tagline,.project-page .text-block p.text-block__body{font-size:clamp(17px,1.45vw,20px);line-height:1.6;max-width:72ch}
+.project-page .text-block h2{font-size:clamp(22px,2.1vw,29px);line-height:1.18;letter-spacing:-.025em}
+.project-page .text-block{margin-block:10px}
+.project-page .image-block:has(img[src*="editorial-cover"]){align-self:center;width:min(100%,540px)}
+@media(max-width:1010px){.header .nav{gap:0}.header .nav a{padding-inline:6px}.brand{font-size:21px;gap:6px}}
+@media(max-width:380px){.header .brand svg{width:22px}.header .lang a{font-size:13px;padding:4px}.brand{font-size:19px}.header .nav a{padding-inline:0}}

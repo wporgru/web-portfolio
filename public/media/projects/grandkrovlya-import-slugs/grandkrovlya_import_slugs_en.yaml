@@ -8,6 +8,10 @@ stack:
 - Import
 - URL transliteration
 blocks:
+- type: image
+  src: /media/projects/grandkrovlya-import-slugs/editorial-cover.webp
+  alt: "Illustration: Grandkrovlya: restoring imports and product URLs"
+  caption: Editorial illustration, not a website screenshot.
 - type: text
   title: Brief and constraints
   body: Investigated why WooCommerce URL transliteration was not applied when importing products

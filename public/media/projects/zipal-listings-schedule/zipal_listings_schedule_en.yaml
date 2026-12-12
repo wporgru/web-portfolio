@@ -9,6 +9,10 @@ stack:
   - Scheduled imports
   - Real estate
 blocks:
+  - type: image
+    src: /media/projects/zipal-listings-schedule/editorial-cover.webp
+    alt: "Illustration: Refreshing Zipal property listings every six hours"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The agency needed more frequent listing refreshes so new properties would

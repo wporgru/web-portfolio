@@ -9,6 +9,10 @@ stack:
   - Product variants
   - Preorders
 blocks:
+  - type: image
+    src: /media/projects/anta-preorder-variant-import/editorial-cover.webp
+    alt: "Иллюстрация: Импорт предзаказа ANTA из трёх таблиц"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: "Настроил загрузку предзаказа ANTA из трёх источников: обуви, одежды и
@@ -29,3 +33,6 @@ blocks:
     links:
       - label: "Предыдущий этап: загрузка из YML"
         url: /showcase/anta-yml-size-variant-import/
+  - type: text
+    title: "Импорт из Excel: что проверить"
+    body: "Сопоставьте одну модель ANTA во всех трёх таблицах. За ключ лучше брать код модели и варианта, а не номер строки."

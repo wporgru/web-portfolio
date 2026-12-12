@@ -11,6 +11,10 @@ stack:
   - Catalog QA
   - Node.js
 blocks:
+  - type: image
+    src: /media/projects/medimarket-source-content-validation/editorial-cover.webp
+    alt: "Illustration: MediMarket24: restoring source data for 140 listings"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Some product listings were missing reference sections. The goal was to

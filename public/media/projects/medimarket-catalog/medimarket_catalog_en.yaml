@@ -9,6 +9,10 @@ stack:
   - Python
   - GitHub Actions
 blocks:
+  - type: image
+    src: /media/projects/medimarket-catalog/editorial-cover.webp
+    alt: "Illustration: MediMarket24: catalog builds from affiliate feeds"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Refresh offers and prices without losing editorial content, category

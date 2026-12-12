@@ -7,6 +7,10 @@ stack:
   - Corporate website
   - Responsive design
 blocks:
+  - type: image
+    src: /media/projects/dvoretskiy-construction-wordpress/editorial-cover.webp
+    alt: "Иллюстрация: «Дворецкий»: многостраничный сайт строительной компании"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача
     body: Создать многостраничный корпоративный сайт строительной компании на
@@ -32,3 +36,6 @@ blocks:
     links:
       - label: "«Дворецкий»: восстановление файлов и базы из копии"
         url: /showcase/dvoretskiy-wordpress-backup-migration/
+  - type: text
+    title: "Сайт услуг: что проверить"
+    body: "Откройте проект «Дворецкого» из раздела услуг. Посетителю нужен короткий путь от примера строительства к обращению."

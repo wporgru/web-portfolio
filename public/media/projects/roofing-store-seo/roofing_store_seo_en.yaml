@@ -9,6 +9,10 @@ stack:
   - XML Sitemap
   - Metadata
 blocks:
+  - type: image
+    src: /media/projects/roofing-store-seo/editorial-cover.webp
+    alt: "Illustration: SEO metadata for a roofing materials store"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: Prepared search metadata for a separate roofing materials store without

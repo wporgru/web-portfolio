@@ -10,6 +10,10 @@ stack:
   - Supplier feeds
   - SKU mapping
 blocks:
+  - type: image
+    src: /media/projects/promexpert-multi-supplier-catalog/editorial-cover.webp
+    alt: "Иллюстрация: Промэксперт: импорт 2 217 товаров в WooCommerce"
+    caption: Иллюстрация к задаче, не снимок сайта.
   - type: text
     title: Задача и ограничения
     body: "Добавить ассортимент Промэксперта в действующий магазин швейной техники.
@@ -35,3 +39,6 @@ blocks:
     links:
       - label: "Следующий этап: поиск по артикулу и фильтры"
         url: /showcase/sewing-shop-sku-search-filters/
+  - type: text
+    title: "Импорт товаров в WooCommerce: что проверить"
+    body: "Для 2 217 товаров «Промэксперта» сверьте количество по поставщикам. Общая сумма может скрыть пропуски одной группы и дубли другой."

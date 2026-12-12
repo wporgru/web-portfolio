@@ -9,6 +9,10 @@ stack:
   - Navigation
   - Metadata
 blocks:
+  - type: image
+    src: /media/projects/salt-switch-editorial-blog/editorial-cover.webp
+    alt: "Illustration: SALT SWITCH: English blog and article publishing"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: "The brief: add an editorial section to a live store"
     body: "In December 2021, SALT SWITCH needed English editorial materials

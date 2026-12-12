@@ -8,6 +8,10 @@ stack:
   - Table layout
   - Yandex Mail
 blocks:
+  - type: image
+    src: /media/projects/yandex-mail-signature-kit/editorial-cover.webp
+    alt: "Illustration: Six corporate HTML signatures for Yandex Mail"
+    caption: Editorial illustration, not a website screenshot.
   - type: text
     title: Brief and constraints
     body: The team needed personalized signatures with a consistent visual style.
