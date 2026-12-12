@@ -299,8 +299,9 @@ const breadcrumbJsonLd = breadcrumbs.length > 1 && !noindex ? JSON.stringify({
 
           <a href={showcaseHref}>{t('nav.showcase')}</a>
           <a href={base+'/services'+(lang===defaultLang?'/':'/'+lang+'/')}>{lang==='ru'?'Услуги':'Services'}</a>
-          <a href={base+'/guides'+(lang===defaultLang?'/':'/'+lang+'/')}>{lang==='ru'?'Гайды':'Guides'}</a>
-          <a class="nav__resume" href={buildHref('', lang)+'#project-brief'}>{lang==='ru'?'Контакты':'Contact'}</a>
+          <a class="nav__guides" href={base+'/guides'+(lang===defaultLang?'/':'/'+lang+'/')}>{lang==='ru'?'Гайды':'Guides'}</a>
+          <a class="nav__resume" href={buildHref('', lang)+'#resume'}>{lang==='ru'?'Скачать резюме':'Download CV'}</a>
+          <a class="nav__contact" href={buildHref('', lang)+'#project-brief'}>{lang==='ru'?'Контакты':'Contact'}</a>
         </nav>
 
         <div class="lang">
@@ -363,6 +364,7 @@ const breadcrumbJsonLd = breadcrumbs.length > 1 && !noindex ? JSON.stringify({
           WPORGRU
         </a> © {currentYear}</span>
         <span class="footer__links">
+          <a class="footer__link" href={base+'/guides'+(lang===defaultLang?'/':'/'+lang+'/')}>{lang==='ru'?'Гайды':'Guides'}</a>
           {showFooterCredit && (
             <a href={upstreamGit} target="_blank" rel="noopener" class="footer__link">
               {lang === 'ru' ? 'На базе CV Hub' : 'Built with CV Hub'}
