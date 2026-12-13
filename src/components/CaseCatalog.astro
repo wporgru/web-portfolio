@@ -162,7 +162,7 @@ if(!customElements.get('case-catalog'))customElements.define('case-catalog',Case
 .case-search fieldset{display:flex;align-items:end;flex-wrap:wrap;gap:1rem;border:0;margin:0;padding:0;min-inline-size:0}
 .case-search label{display:grid;gap:.35rem;flex:1 1 210px;min-width:0}
 .case-search input,.case-search select{font:inherit;width:100%;min-width:0;padding:.55rem;color:var(--text);background:var(--card-bg);border:1px solid var(--border);border-radius:8px}
-.case-search option{background:white;color:var(--text)}
+.case-search option{background:var(--card-bg);color:var(--text)}
 .case-search output{padding:.55rem 0;color:var(--muted);min-inline-size:13.5ch}
 @media(max-width:650px){
   .case-search fieldset{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}

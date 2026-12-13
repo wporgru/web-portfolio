@@ -6,6 +6,7 @@
 //  Created by Alexander Gusarov on 03.03.2026.
 //  @spartan121
 //
+import '@fontsource-variable/manrope';
 import '../styles/global.css';
 import { getEntry } from 'astro:content';
 import { makeT } from '../scripts/t';
@@ -212,8 +213,8 @@ const breadcrumbJsonLd = breadcrumbs.length > 1 && !noindex ? JSON.stringify({
     {noindex && <meta name="robots" content="noindex" />}
     {showGoogleVerification && <meta name="google-site-verification" content={googleVerification} />}
     <link rel="canonical" href={canonicalUrl} />
-    <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
-    <link rel="alternate icon" href={`${base}/favicon.ico`} />
+    <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg?v=wporgru`} />
+    <link rel="alternate icon" href={`${base}/favicon.ico?v=wporgru`} />
 
     {showHreflang && (
       <>
@@ -269,7 +270,10 @@ const breadcrumbJsonLd = breadcrumbs.length > 1 && !noindex ? JSON.stringify({
   <body>
     <header class="header">
       <div class="container header__row">
-        <a class="brand" href={homeHref} aria-label={lang==='ru'?'Олег Тишин — главная':'Oleg Tishin — home'}><svg width="32" height="32" viewBox="0 0 36 36" aria-hidden="true"><path fill="currentColor" d="M1 3h34v8H1zm0 12h13v18H6V23H1zm21 0h13v8h-5v10h-8z"/></svg>{lang==='ru'?'Олег Тишин':'Oleg Tishin'}</a>
+        <a class="brand" href={homeHref} aria-label={lang==='ru'?'@wporgru — главная':'@wporgru — home'}>
+          <img src={base+'/favicon.svg?v=wporgru'} width="44" height="36" alt="" />
+          @wporgru
+        </a>
 
         <nav class="nav">
           <a href={homeHref}>{t('nav.home')}</a>
