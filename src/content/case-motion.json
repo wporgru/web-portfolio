@@ -1,0 +1,542 @@
+{
+  "page layout mobile": {
+    "ru": "Страница/Вёрстка/Адаптация",
+    "en": "Page/Layout/Mobile",
+    "slugs": [
+      "woodmart-category-tools",
+      "woodmart-plural-forms",
+      "wordpress-footer-update",
+      "astra-editable-homepage",
+      "woodmart-theme-rebuild",
+      "generator-storefront-rebuild",
+      "woocommerce-template-recovery",
+      "store-theme-reset",
+      "hockey-storefront-ux",
+      "child-theme-store-training",
+      "altr-storefront-adaptation",
+      "creatium-to-elementor-header",
+      "generatepress-editorial-blog",
+      "marketlace-woodmart-transition",
+      "astola-guest-cache-layout",
+      "dommebeli-instoria-catalog-rebrand",
+      "lab-order-dashboard-css",
+      "furniture-home-city-selection",
+      "medcors-joomla-transition-design",
+      "pelicula-staging-demo-handoff",
+      "goa-tours-interface-copy",
+      "megawatt-service-template-migration",
+      "psy343-gutenberg-site-redesign",
+      "drivejet-woocommerce-homepage",
+      "lightproof-elementor-catalog-filters"
+    ]
+  },
+  "grid box cart": {
+    "ru": "Каталог/Товар/Корзина",
+    "en": "Catalog/Product/Cart",
+    "slugs": [
+      "catalog-relaunch-cleanup",
+      "woocommerce-bulk-editor",
+      "tile-storefront-woodmart",
+      "woodmart-marketplace-handoff",
+      "ramayoga-storefront",
+      "tajbazar-store-upgrade",
+      "megamarket-store-foundation",
+      "mega-electronics-setup",
+      "avangard-woodmart-foundation",
+      "bowling-woodmart-launch",
+      "woodmart-equipment-store",
+      "woocommerce-layout-bulk-edit-advice",
+      "spare-parts-enquiry-catalog",
+      "bobst-catalog-accordion",
+      "zooforsale-sber-launch-stage",
+      "osama-market-store-launch",
+      "wordpress-posts-to-woocommerce-catalog",
+      "avada-furniture-store-foundation",
+      "medical-equipment-catalog-layout",
+      "confectionery-woocommerce-foundation",
+      "volvoparts-woodmart-demo",
+      "le-fontan-multivendor-foundation",
+      "evko-sober-furniture-store",
+      "vysota-tepla-prototype"
+    ]
+  },
+  "grid file web": {
+    "ru": "Каталог/Фид/Площадка",
+    "en": "Catalog/Feed/Platform",
+    "slugs": [
+      "medimarket-catalog",
+      "tilda-yml-specifications",
+      "woocommerce-taplink-export",
+      "florist-scheduled-yml-feed",
+      "coffee-machine-yml-model-tag",
+      "belarus-aggregator-yml-feed",
+      "airmania-selective-product-feed",
+      "blaskos-yandex-market-category-feed",
+      "affiliate-feed-readiness-audit",
+      "airmania-product-feed-regeneration",
+      "yandex-webmaster-trailer-feed-sets",
+      "kubachi-silver-shop-yml-feed",
+      "yml-local-delivery-availability-advice"
+    ]
+  },
+  "page server web": {
+    "ru": "Исходник/Перенос/Проверка",
+    "en": "Source/Migration/Review",
+    "slugs": [
+      "hockey-insales-woodmart",
+      "furniture-catalog-csv-migration",
+      "titanfox-catalog-hosting-migration",
+      "video-surveillance-catalog-migration",
+      "skyruss-news-site-foundation",
+      "svl-avto-woocommerce-catalog",
+      "don-roof-wordpress-blog-migration",
+      "smd-wix-wordpress-service-site",
+      "forsage-wordpress-domain-handoff"
+    ]
+  },
+  "page filter mail": {
+    "ru": "Форма/Проверка/Письмо",
+    "en": "Form/Validation/Email",
+    "slugs": [
+      "primeclean-forms",
+      "pool-sites-forms",
+      "form-confirmation-recovery",
+      "taxi-vehicle-booking",
+      "booking-form-email-recovery",
+      "blinds-conditional-enquiry-fields",
+      "woocommerce-delivery-hidden-fields-conflict",
+      "bgtgroup-wordpress-form-antispam",
+      "wordpress-callback-form-setup",
+      "wordpress-mobile-video-measurement-form"
+    ]
+  },
+  "page chat mail": {
+    "ru": "Сайт/Виджет/Сообщение",
+    "en": "Site/Widget/Message",
+    "slugs": [
+      "creatium-contact-widget",
+      "animated-max-telegram-widget",
+      "messenger-and-email-leads",
+      "service-site-max-contact-links",
+      "modx-messenger-widget-handoff"
+    ]
+  },
+  "cart card check": {
+    "ru": "Заказ/Оплата/Статус",
+    "en": "Order/Payment/Status",
+    "slugs": [
+      "yookassa-test-order",
+      "paypal-standard-checkout",
+      "paypal-checkout-presentation",
+      "yookassa-webhook-recovery",
+      "sushi-panda-payment-recovery",
+      "goa-tours-stripe-setup",
+      "yookassa-merchant-checkout-handoff",
+      "dme-tech-yandex-checkout-downloads",
+      "dme-tech-payment-buttons-mobile",
+      "robokassa-woocommerce-payment-acceptance",
+      "congress-ticket-checkout-yookassa"
+    ]
+  },
+  "web arrow check": {
+    "ru": "Адрес/Переход/Проверка",
+    "en": "URL/Routing/Check",
+    "slugs": [
+      "wordpress-internal-https",
+      "three-sites-dns-ssl-migration",
+      "metakredits-wordpress-domain-recovery",
+      "keytering-domain-cutover",
+      "bgtgroup-pl-multilingual-redirects",
+      "rpm9000-site-content-ssl-check",
+      "psy343-seo-redirect-mapping",
+      "whois-domain-availability-tool"
+    ]
+  },
+  "file sliders grid": {
+    "ru": "Файл/Поля/Каталог",
+    "en": "File/Mapping/Catalog",
+    "slugs": [
+      "autopartner-import",
+      "course-catalog-excel",
+      "generator-catalog-variants",
+      "plumbing-catalog-selection",
+      "bitrix-staging-import",
+      "ozon-pet-catalog",
+      "diamond-grinding-products",
+      "aurora-xml-price-stock",
+      "welding-supplier-import",
+      "xlsx-large-catalog",
+      "daichi-two-stage-catalog",
+      "torin-fashion-import",
+      "xml-variable-catalog-refresh",
+      "xml-sewing-equipment-catalog",
+      "flooring-catalog-id-refresh",
+      "lighting-catalog-staged-import",
+      "anta-preorder-variant-import",
+      "grundfos-pump-catalog-import",
+      "textili-header-import-diagnostics",
+      "grandkrovlya-import-slugs",
+      "sugarlips-supplier-csv-import",
+      "electronics-catalog-price-list-assets",
+      "woocommerce-excerpt-import-repair",
+      "fisher-fish-catalog-import",
+      "glamur-dog-product-import",
+      "motoband-manual-catalog-import",
+      "fisher-fish-knife-catalog",
+      "smartworld-xls-repeat-import",
+      "videonadzor-import-theme-diagnosis",
+      "promexpert-multi-supplier-catalog"
+    ]
+  },
+  "grid filter box": {
+    "ru": "Каталог/Фильтр/Подбор",
+    "en": "Catalog/Filter/Results",
+    "slugs": [
+      "ghibli-import-attributes",
+      "woocommerce-attribute-workflow",
+      "product-consultation-and-filters",
+      "hvac-category-filter-templates",
+      "fastener-specification-display",
+      "fastener-catalog-attribute-filters",
+      "fireknife-catalog-facets-import",
+      "dependent-category-filters-repair",
+      "ecu-files-table-filter",
+      "eclect-furniture-attribute-cleanup",
+      "farkop-service-catalog-facets",
+      "sewing-shop-sku-search-filters",
+      "alcotester-brand-attribute-recovery",
+      "woocommerce-contextual-attribute-checkboxes"
+    ]
+  },
+  "web search file": {
+    "ru": "Страницы/Анализ/Отчёт",
+    "en": "Pages/Audit/Report",
+    "slugs": [
+      "seo-dashboard",
+      "regional-seo-metadata",
+      "filament-savoy-storefront",
+      "hvac-store-index-audit",
+      "roofing-store-seo",
+      "prelaunch-wordpress-seo",
+      "yandex-crawl-parameter-cleanup",
+      "bgtgroup-technical-seo-performance",
+      "pariscoiff-mobile-onpage-seo",
+      "vyvoz24-service-site-technical-seo",
+      "promkraska-regional-multisite-audit",
+      "medimarket-ci-recrawl-resilience",
+      "crypt-media-widget-import",
+      "education-store-crawl-audit",
+      "prikhodko-content-metadata-export"
+    ]
+  },
+  "web sliders file": {
+    "ru": "Источник/Обработка/Данные",
+    "en": "Source/Processing/Data",
+    "slugs": [
+      "medicine-data",
+      "wpgencrm-recovery",
+      "electrical-catalog",
+      "zipal-listings-schedule",
+      "automotive-catalog-photo-collection",
+      "fashion-data-preparation",
+      "plumbing-catalog-data-handoff",
+      "edible-bouquet-catalog-data",
+      "randewoo-perfume-data-extract",
+      "cosmetics-catalog-localization-data",
+      "regional-sports-directory-extract",
+      "course-price-list-for-business",
+      "kabanchik-menu-data",
+      "ramprices-memory-offer-normalization",
+      "medimarket-source-content-validation",
+      "trends-search-demand-history",
+      "professional-chemistry-xlsx"
+    ]
+  },
+  "grid arrow web": {
+    "ru": "Витрина/Переход/Партнёр",
+    "en": "Store/Click/Partner",
+    "slugs": [
+      "english-affiliate-storefront",
+      "medimarket-affiliate-click-attribution",
+      "admitad-order-click-reconciliation",
+      "sport-affiliate-broken-link-audit",
+      "fashion-affiliate-storefront-launch",
+      "wisespace-optics-affiliate-import"
+    ]
+  },
+  "layout page mobile": {
+    "ru": "Структура/Страница/Адаптация",
+    "en": "Structure/Page/Mobile",
+    "slugs": [
+      "cargoterra-service-pages",
+      "dme-english-service-site",
+      "construction-services-site",
+      "auto-service-site-handoff",
+      "portuguese-responsive-site",
+      "lingfast-language-site-foundation",
+      "wordpress-editable-profile-directory",
+      "salt-switch-editorial-blog",
+      "murmansk-culture-palace-site",
+      "troubleshooter-wordpress-business-card",
+      "fish-spa-wordpress-site",
+      "dvoretskiy-construction-wordpress"
+    ]
+  },
+  "server code check": {
+    "ru": "Сервер/PHP/Проверка",
+    "en": "Server/PHP/Testing",
+    "slugs": [
+      "legacy-php-compatibility",
+      "php8-layout-repair"
+    ]
+  },
+  "cart card file": {
+    "ru": "Заказ/Оплата/Файл",
+    "en": "Order/Payment/File",
+    "slugs": [
+      "automotive-firmware-digital-store",
+      "langformula-digital-cart-flow",
+      "digital-database-stores-checkout",
+      "dme-tech-download-store-preparation"
+    ]
+  },
+  "box pin truck": {
+    "ru": "Посылка/Адрес/Доставка",
+    "en": "Parcel/Address/Delivery",
+    "slugs": [
+      "guest-cdek",
+      "osmokot-cdek-checkout",
+      "dpd-woocommerce-setup",
+      "cdek-address-and-parcel",
+      "food-delivery-city-selector",
+      "yandex-delivery-pickup-setup",
+      "cdek-pickup-without-rating",
+      "saferoute-shipping-migration",
+      "aravia-postcode-delivery-checkout",
+      "cdek-express-checkout-notifications",
+      "delovye-linii-classic-cart",
+      "presnya-tea-captcha-cdek",
+      "sugarlips-boxberry-city-mapping",
+      "woocommerce-cart-cdek-pickup-recovery",
+      "ecomyaso-free-shipping-weight-and-value",
+      "malinaskin-cdek-russian-post-setup"
+    ]
+  },
+  "search code check": {
+    "ru": "Диагноз/Правка/Проверка",
+    "en": "Diagnosis/Fix/Test",
+    "slugs": [
+      "site-cleanup-recovery",
+      "wordpress-hosting-recovery",
+      "wordpress-editor-map-recovery",
+      "acf-homepage-update-recovery",
+      "wordpress-guest-comments-recovery"
+    ]
+  },
+  "cart page check": {
+    "ru": "Корзина/Данные/Заказ",
+    "en": "Cart/Details/Order",
+    "slugs": [
+      "checkout-tax-breakdown",
+      "checkout-contact-foundation",
+      "tub-store-guest-checkout",
+      "academy-opt-one-page-checkout",
+      "salt-switch-order-recovery",
+      "b2b-woocommerce-order-request",
+      "evrosumka-checkout-footer",
+      "woocommerce-invoice-approval",
+      "woocommerce-pdf-invoice-branding",
+      "salt-switch-cross-border-checkout",
+      "shulpinchik-checkout-styles",
+      "woocommerce-checkout-in-stock-recommendations",
+      "autoazart-wholesale-request"
+    ]
+  },
+  "box filter grid": {
+    "ru": "Товар/Категория/Витрина",
+    "en": "Product/Category/Store",
+    "slugs": [
+      "champs-catalog-structure",
+      "lighting-catalog-navigation",
+      "kontel-woocommerce-breadcrumbs",
+      "woocommerce-draft-products-visibility",
+      "sugarlips-category-navigation"
+    ]
+  },
+  "photo sliders page": {
+    "ru": "Фото/Обработка/Превью",
+    "en": "Photo/Processing/Preview",
+    "slugs": [
+      "catalog-thumbnail-disk",
+      "wordpress-broken-media-repair",
+      "batch-watermark-images",
+      "real-estate-photo-import-repair",
+      "transport-site-media-repair",
+      "wordpress-webp-image-workflow",
+      "industrial-image-ai-upscale",
+      "gauss-image-link-export",
+      "engineering-store-media-regeneration",
+      "antique-store-media-regression",
+      "fabric-catalog-webp-compression",
+      "lossless-product-media-batch",
+      "tara-bergman-gallery-batches",
+      "medimarket-image-fallback-recovery",
+      "medical-catalog-mobile-thumbnails",
+      "portfolio-responsive-image-optimization"
+    ]
+  },
+  "box sliders cart": {
+    "ru": "Модель/Вариант/Корзина",
+    "en": "Model/Variant/Cart",
+    "slugs": [
+      "variation-import-template",
+      "footwear-variation-import",
+      "construction-catalog-variants",
+      "plant-store-variation-repair",
+      "door-catalog-variation-import",
+      "woocommerce-variant-selector-placement"
+    ]
+  },
+  "box layout page": {
+    "ru": "Товар/Шаблон/Карточка",
+    "en": "Product/Template/Page",
+    "slugs": [
+      "product-accessories-logistics",
+      "osmokot-product-page-repair",
+      "woocommerce-product-template-training",
+      "related-articles-product-tabs",
+      "furniture-product-options-and-media",
+      "woocommerce-document-pack-product-page",
+      "sewing-shop-brand-product-pages",
+      "voblachke-woocommerce-consultation-buttons"
+    ]
+  },
+  "file sliders box": {
+    "ru": "Данные/Обновление/Товар",
+    "en": "Data/Update/Product",
+    "slugs": [
+      "bowling-stock-notices",
+      "vstrade-supplier-pricing",
+      "aurora-storefront-availability",
+      "dollor-feed-pricing",
+      "two-store-category-repricing",
+      "coffee-catalog-price-layout",
+      "woocommerce-stock-waitlist-localization"
+    ]
+  },
+  "page web check": {
+    "ru": "Страница/Перевод/Сверка",
+    "en": "Page/Translation/Review",
+    "slugs": [
+      "multilingual-consent-forms",
+      "spanish-portfolio-localization",
+      "nazim-multilingual-catalog",
+      "tara-bergman-hreflang-page-mapping"
+    ]
+  },
+  "server file check": {
+    "ru": "Сервер/Файлы/Проверка",
+    "en": "Server/Files/Check",
+    "slugs": [
+      "wordpress-db-rollback",
+      "klimat-profi-server-storage",
+      "klimat-profi-backup-automation",
+      "dvoretskiy-wordpress-backup-migration"
+    ]
+  },
+  "page arrow chart": {
+    "ru": "Страница/Событие/Метрика",
+    "en": "Page/Event/Analytics",
+    "slugs": [
+      "vk-widget-metrica",
+      "metrica-ecommerce-purchase-goals",
+      "arenda-pm-legacy-js-cleanup"
+    ]
+  },
+  "grid layout page": {
+    "ru": "Разделы/Меню/Страница",
+    "en": "Sections/Menu/Page",
+    "slugs": [
+      "header-logo-and-search",
+      "watchdivision-home-megamenu",
+      "wordpress-menu-editor-recovery"
+    ]
+  },
+  "box cart check": {
+    "ru": "Товар/Корзина/Итог",
+    "en": "Product/Cart/Total",
+    "slugs": [
+      "gadget-store-mobile-cart",
+      "woocommerce-cart-recovery",
+      "woocommerce-quick-view-cart-refinement",
+      "woocommerce-compact-cart-cross-sells",
+      "dme-tech-product-cart-recovery"
+    ]
+  },
+  "layout sliders mobile": {
+    "ru": "Макет/Адаптация/Телефон",
+    "en": "Layout/Resize/Mobile",
+    "slugs": [
+      "tub-store-mobile-layout",
+      "taxi-mobile-car-cards",
+      "woocommerce-mobile-grid-regression",
+      "aravia-mobile-catalog-bulk-editor",
+      "corporate-training-responsive-ui"
+    ]
+  },
+  "server code grid": {
+    "ru": "Источник/API/Магазин",
+    "en": "Source/API/Shop",
+    "slugs": [
+      "breez-api-catalog",
+      "woocommerce-alongside-digiseller"
+    ]
+  },
+  "cart sliders card": {
+    "ru": "Корзина/Скидка/Итог",
+    "en": "Cart/Discount/Total",
+    "slugs": [
+      "prodamus-discount-repair",
+      "cart-gift-thresholds",
+      "per-product-quantity-discounts"
+    ]
+  },
+  "layout code mail": {
+    "ru": "Макет/HTML/Письмо",
+    "en": "Layout/HTML/Email",
+    "slugs": [
+      "yandex-mail-signature-kit",
+      "outlook-interactive-signature-redesign",
+      "football-club-outlook-signature",
+      "prolog-outlook-signature-template",
+      "outlook-2010-signature-installation",
+      "corporate-email-signatures-47",
+      "docx-to-html-email-signature",
+      "corporate-signature-embedded-images"
+    ]
+  },
+  "page sliders chart": {
+    "ru": "Страница/Настройка/Замер",
+    "en": "Page/Tuning/Measure",
+    "slugs": [
+      "schmidt-studio-migration-performance"
+    ]
+  },
+  "cart check mail": {
+    "ru": "Заказ/Статус/Письмо",
+    "en": "Order/Status/Email",
+    "slugs": [
+      "woocommerce-native-order-statuses",
+      "woocommerce-admin-email-items",
+      "werdum-woocommerce-order-email-recovery",
+      "bragutsa-woocommerce-order-email-recovery"
+    ]
+  },
+  "file code check": {
+    "ru": "Задача/ИИ/Проверка",
+    "en": "Brief/AI/Review",
+    "slugs": [
+      "codex-marketing-skills-workflow"
+    ]
+  }
+}

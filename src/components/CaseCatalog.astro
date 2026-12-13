@@ -1,5 +1,6 @@
 ---
 const {projects,lang,t,eagerIdx}=Astro.props;
+import CaseMotion from './CaseMotion.astro';
 import ProjectCard from './ProjectCard.astro';
 import { services } from '../content/services.mjs';
 import { serviceGroups } from '../content/service-groups.mjs';
@@ -41,6 +42,7 @@ const dateKey=(value:unknown)=>{
   <summary>{ru?'Быстрый выбор: примеры по задачам':'Quick picks by client need'}</summary>
   <ul class="tags">{starters.map(([labelRu,labelEn,slug])=><li><a class="pill" href={base+'/showcase/'+slug+(ru?'/':'/en/')}>{ru?labelRu:labelEn}</a></li>)}</ul>
 </details>
+<CaseMotion />
 <case-catalog>
   <form class="card case-search" role="search">
     <fieldset disabled>

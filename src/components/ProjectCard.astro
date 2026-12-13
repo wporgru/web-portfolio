@@ -10,9 +10,9 @@ const cover = project.media?.find(item => item.featured) ?? project.media?.[0];
 const preview = projectImage(cover?.src)?.cover;
 ---
 <article class="work">
-  <a class="case-cover" href={href} aria-label={project.name}>
-    {preview && <img class="media__el" src={base+preview} alt={cover.alt} width="640" height="480"
-      loading={eager?'eager':'lazy'} fetchpriority={eager?'high':undefined} decoding="async"/>}
+  <a class="case-cover" href={href} data-motion={cover?.src.endsWith('/editorial-cover.webp') || undefined} aria-label={project.name}>
+    {preview && <span class="motion-frame"><img class="media__el" src={base+preview} alt={cover.alt} width="640" height="480"
+      loading={eager?'eager':'lazy'} fetchpriority={eager?'high':undefined} decoding="async"/></span>}
     <div class="folio"><span>{project.stack?.slice(0,2).join(' / ')}</span><span data-project-year>{project.year}</span></div>
     <h2 class="card__title">{project.name}<span aria-hidden="true">↗</span></h2>
   </a>

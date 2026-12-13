@@ -1,0 +1,92 @@
+<!-- M21: reveal one step at a time, then keep the complete diagram visible.
+     One overlay per page. Static WebP remains the fallback and lightbox source. -->
+<script>
+  import flows from '../content/case-motion.json';
+
+  const icons:Record<string,string> = {
+    page:'M4 7H44V41H4ZM4 16H44M10 12H13M11 24H36M11 31H27',
+    layout:'M4 6H44V42H4ZM4 16H44M20 16V42M26 24H38M26 31H34',
+    mobile:'M13 3H35V45H13ZM20 8H28M21 40H27M13 34H35',
+    grid:'M5 5H20V20H5ZM28 5H43V20H28ZM5 28H20V43H5ZM28 28H43V43H28Z',
+    box:'M4 14L24 4L44 14V34L24 44L4 34ZM4 14L24 24L44 14M24 24V44M14 9L34 19V26',
+    cart:'M3 6H9L16 34H40M11 13H45L40 27H15M18 40a2 2 0 1 0 4 0a2 2 0 1 0-4 0M33 40a2 2 0 1 0 4 0a2 2 0 1 0-4 0',
+    file:'M10 3H29L39 13V45H10ZM29 3V14H39M17 22H32M17 29H32M17 36H26',
+    web:'M24 4a20 20 0 1 0 .1 0M24 4C11 13 11 35 24 44C37 35 37 13 24 4M4 24H44M8 13H40M8 35H40',
+    server:'M4 6H44V20H4ZM4 28H44V42H4ZM11 13H14M11 35H14M27 13H37M27 35H37',
+    filter:'M4 7H44L29 25V39L19 44V25Z',
+    mail:'M3 9H45V39H3ZM3 10L24 27L45 10M4 38L18 23M44 38L30 23',
+    chat:'M5 6H43V35H22L11 44V35H5ZM13 16H35M13 24H27',
+    card:'M3 9H45V39H3ZM3 18H45M10 30H21M33 30H38',
+    check:'M24 4a20 20 0 1 0 .1 0M13 24L21 32L35 16',
+    arrow:'M4 24H43M28 9L43 24L28 39',
+    sliders:'M5 10H17M25 10H43M5 24H29M37 24H43M5 38H12M20 38H43M17 6H25V14H17ZM29 20H37V28H29ZM12 34H20V42H12Z',
+    search:'M20 4a16 16 0 1 0 .1 0M32 32L44 44',
+    code:'M14 12L3 24L14 36M34 12L45 24L34 36M29 5L19 43',
+    pin:'M24 45Q8 28 8 19a16 16 0 0 1 32 0Q40 28 24 45ZM24 12a7 7 0 1 0 .1 0',
+    truck:'M3 34V10H28V34H16M3 34H6M28 18H38L45 27V34H41M28 34H31M6 35a5 5 0 1 0 10 0a5 5 0 1 0-10 0M31 35a5 5 0 1 0 10 0a5 5 0 1 0-10 0',
+    photo:'M4 6H44V42H4ZM4 35L14 24L21 31L33 17L44 30M15 12a4 4 0 1 0 .1 0',
+    chart:'M5 5V42H44M13 34V26M25 34V19M37 34V10',
+  };
+  const bySlug=new Map<string,string>();
+  for(const [key,flow] of Object.entries(flows)){
+    for(const slug of flow.slugs) bySlug.set(slug,key);
+  }
+  const enabled=matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)');
+  const ru=document.documentElement.lang==='ru';
+  const ns='http://www.w3.org/2000/svg';
+  const svg=document.createElementNS(ns,'svg');
+  svg.setAttribute('viewBox','0 0 600 450');
+  svg.setAttribute('aria-hidden','true');
+  svg.classList.add('case-motion');
+  function draw(link:HTMLElement){
+    if(!enabled.matches||link.contains(svg))return;
+    const frame=link.querySelector('.motion-frame');
+    const slug=link.closest<HTMLElement>('[data-case]')?.dataset.case ?? link.dataset.motion;
+    const key=slug && bySlug.get(slug);
+    if(!key||!frame)return;
+    const flow=flows[key as keyof typeof flows];
+    const labels=flow[ru?'ru':'en'].split('/');
+    svg.remove();
+    svg.replaceChildren();
+    function add(type:string,attrs:Record<string,string|number>,text=''){
+      const el=document.createElementNS(ns,type);
+      for(const [name,value] of Object.entries(attrs))el.setAttribute(name,String(value));
+      el.textContent=text;
+      svg.append(el);
+      return el;
+    }
+    add('text',{x:36,y:61,class:'motion-heading'},ru?'Как это работает':'How it works');
+    add('path',{d:'M36 90H564M36 364H564',stroke:'#46504b','stroke-width':2});
+    key.split(' ').forEach((icon,i)=>{
+      const x=110+190*i;
+      const delay=i*650;
+      if(i) add('path',{d:'M'+(x-129)+' 210h68l-10 -9m10 9-10 9',class:'motion-ink',pathLength:1,style:'animation-delay:'+(delay-275)+'ms'});
+      add('circle',{cx:x,cy:210,r:54,fill:'#25352d',class:'motion-step',style:'animation-delay:'+delay+'ms'});
+      add('path',{d:icons[icon],transform:'translate('+(x-33)+' 177) scale(1.375)',pathLength:1,class:'motion-ink',style:'animation-delay:'+delay+'ms'});
+      add('text',{x,y:312,'text-anchor':'middle',class:'motion-step',style:'animation-delay:'+delay+'ms'},labels[i]);
+      add('text',{x,y:414,'text-anchor':'middle',class:'motion-index motion-step',style:'animation-delay:'+delay+'ms'},'0'+(i+1));
+    });
+    frame.append(svg);
+  }
+  function bind(link:HTMLElement) {
+    link.addEventListener('pointerenter',()=>draw(link));
+    link.addEventListener('focus',()=>{if(link.matches(':focus-visible'))draw(link)});
+    for(const event of ['pointerleave','blur','click'])link.addEventListener(event,()=>{
+      if(link.contains(svg))svg.remove();
+    });
+  }
+  document.querySelectorAll<HTMLElement>('a[data-motion]').forEach(bind);
+  enabled.addEventListener('change',()=>svg.remove());
+</script>
+<style is:global>
+  .motion-frame{position:relative;display:block}
+  .case-motion{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;background:#101814;border-radius:3px;box-shadow:inset 0 0 0 1px #334239;animation:motion-enter .22s ease-out both}
+  .case-motion text{fill:#f4f5ef;font-size:23px;font-weight:600}
+  .case-motion .motion-index{fill:var(--accent);font-size:19px;letter-spacing:2px}
+  .case-motion .motion-heading{font-size:30px;font-weight:750;letter-spacing:-1px}
+  .motion-ink{stroke:var(--accent);stroke-width:2.7;stroke-linejoin:round;stroke-linecap:round;fill:none;stroke-dasharray:1;animation:motion-line .44s ease-in-out both}
+  .motion-step{animation:motion-enter .36s ease-out both}
+  @keyframes motion-line{from{stroke-dashoffset:1;opacity:0}to{stroke-dashoffset:0;opacity:1}}
+  @keyframes motion-enter{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+  @media(prefers-reduced-motion:reduce),(hover:none){.case-motion{display:none}}
+</style>

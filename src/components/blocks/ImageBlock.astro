@@ -16,6 +16,7 @@
 //  image block stays lazy.
 //
 
+import CaseMotion from '../CaseMotion.astro';
 import InlineText from './InlineText.astro';
 import { projectImage } from '../../scripts/project-images';
 
@@ -34,12 +35,14 @@ const withBase = (p = '') => {
   const base = String(import.meta.env.BASE_URL || '/');
   return (base.endsWith('/') ? base : base + '/') + clean;
 };
+const motionSlug = src?.endsWith('/editorial-cover.webp') ? src.split('/').at(-2) : undefined;
 const displaySrc=image?.display ?? src;
 const srcset = image?.variants.length
   ? [...image.variants, {url:displaySrc,width:image.width}].map(v=>withBase(v.url)+' '+v.width+'w').join(', ')
   : undefined;
 ---
 
+{motionSlug && <CaseMotion />}
 <div class="image-block" id={anchor || undefined}>
   {title    && <h2 class="image-block__title"><InlineText text={title} /></h2>}
   {subtitle && <p  class="image-block__subtitle"><InlineText text={subtitle} /></p>}
@@ -47,8 +50,8 @@ const srcset = image?.variants.length
 
   {hasSrc && (
     <figure class="image-block__figure">
-      <a href={withBase(src)} data-original-image target="_blank" rel="noopener" aria-label={lang === "en" ? "Open original image" : "Открыть изображение в полном размере"}>
-      <img
+      <a href={withBase(src)} data-original-image data-motion={motionSlug} target="_blank" rel="noopener" aria-label={lang === "en" ? "Open original image" : "Открыть изображение в полном размере"}>
+      <span class="motion-frame"><img
         src={withBase(displaySrc)}
         width={image?.width}
         height={image?.height}
@@ -60,7 +63,7 @@ const srcset = image?.variants.length
         fetchpriority={eager ? 'high' : undefined}
         class="image-block__img"
         onerror="this.closest('figure')?.remove();"
-      />
+      /></span>
       </a>
       {caption && (
         <figcaption class="image-block__caption"><InlineText text={caption} /></figcaption>
