@@ -114,11 +114,13 @@ const facts = [
           <legend>{ru?'Главная магазина до и после редизайна':'Store homepage before and after redesign'}</legend>
           <label><input type="radio" name="design" value="before"/><span>{ru?'До':'Before'}</span></label>
           <label><input type="radio" name="design" value="after" checked/><span>{ru?'После':'After'}</span></label>
+          <button class="play-compare" type="button" hidden></button>
         </fieldset>
         <div class="browser">
           <div class="browserbar" aria-hidden="true"><b></b>78dosok.ru</div>
           <img class="after" src={preview('78-dosok--after-redesign.webp')} width="640" height="480" fetchpriority="high" alt={ru?'Витрина «78 Досок» после смены темы':'78 Dosok after the theme change'}/>
-          <img class="before" src={preview('78-dosok--before-redesign.webp')} width="640" height="480" loading="lazy" alt={ru?'Главная «78 Досок» до редизайна':'78 Dosok before the redesign'}/>
+          <img class="before" src={preview('78-dosok--before-redesign.webp')} width="640" height="480" loading="eager" alt={ru?'Главная «78 Досок» до редизайна':'78 Dosok before the redesign'}/>
+          <i class="wipe-line" aria-hidden="true"></i>
         </div>
       </div>
       <figcaption><a href={projectHref('78-dosok')}>{ru?'78 Досок':'78 Dosok'} <span>↗</span></a>
@@ -227,6 +229,70 @@ const facts = [
 
 </div>
 </Layout>
+<script>
+  const panel=document.querySelector<HTMLElement>('.studio .compare');
+  if(panel) {
+    const before=panel.querySelector<HTMLImageElement>('.before')!;
+    const after=panel.querySelector<HTMLImageElement>('.after')!;
+    const line=panel.querySelector<HTMLElement>('.wipe-line')!;
+    const toggle=panel.querySelector<HTMLButtonElement>('.play-compare')!;
+    const options=panel.querySelectorAll<HTMLInputElement>('input[name="design"]');
+    const ru=document.documentElement.lang==='ru';
+    const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+    let visible=false, playing=!reduced.matches, manual=false;
+    const frames=[0,0.12,0.42,0.7,1];
+    const positions=[0,0,100,100,0];
+    const timing={duration:8000,iterations:Infinity};
+    const sequence=(values:string[])=>values.map((value,i)=>({offset:frames[i],easing:'ease-in-out',value}));
+    const animations=[
+      before.animate(sequence(positions.map(x=>'inset(0 0 0 '+x+'%)')).map(({value,...frame})=>({...frame,clipPath:value})),timing),
+      line.animate(sequence(positions.map(x=>x+'%')).map(({value,...frame})=>({...frame,left:value})),timing)
+    ];
+    function update(){
+      for(const anim of animations) playing && visible ? anim.play() : anim.pause();
+      toggle.textContent=playing?(ru?'Пауза':'Pause'):(ru?'Запустить':'Play');
+      panel.classList.toggle('comparing',!manual);
+    }
+    function choose(){
+      playing=false;
+      manual=true;
+      update();
+      for(const anim of animations) anim.cancel();
+    }
+    options.forEach(option=>{
+      option.addEventListener('change',choose);
+      option.addEventListener('click',choose);
+    });
+    toggle.addEventListener('click',()=>{
+      playing=!playing;
+      manual=false;
+      update();
+    });
+    reduced.addEventListener('change',()=>{if(reduced.matches)choose()});
+    animations[0].onfinish=()=>{};
+    // Synchronise the active label at the middle of each wipe.
+    function sync(){
+      if(!manual && visible && playing){
+        const ms=Number(animations[0].currentTime)%8000;
+        options[ms>=2160 && ms<6800?1:0].checked=true;
+      }
+    }
+    manual=reduced.matches;
+    update();
+    if(manual)choose();
+    Promise.all([before.decode(),after.decode()]).then(()=>{
+      toggle.hidden=false;
+      let timer:number|undefined;
+      new IntersectionObserver(([entry])=>{
+        visible=entry.isIntersecting;
+        clearInterval(timer);
+        if(visible)timer=window.setInterval(sync,120);
+        update();
+        sync();
+      },{threshold:0.3}).observe(panel!);
+    }).catch(choose);
+  }
+</script>
 <style>
   @import '../styles/studio.css';
 </style>

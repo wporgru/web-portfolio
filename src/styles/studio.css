@@ -25,12 +25,23 @@
 .studio .browser img{display:block;width:100%;height:auto}
 .studio .browser .after{margin-top:-2.1%}
 .studio .compare fieldset{order:2;display:flex;gap:2px;margin:0;border:0;padding:3px;background:#132923;border-radius:8px}
+.studio .compare .play-compare:not([hidden]){display:block;background:none;border:0;border-left:1px solid #415b50;color:var(--accent);font-size:14px;min-width:100px;cursor:pointer;font-weight:650}
+.studio .compare.comparing .browser .after{display:block}
+.studio .compare.comparing .browser .before{display:block;position:absolute;left:0;top:26px}
+.studio .wipe-line{display:none}
+.studio .comparing .wipe-line{display:block;position:absolute;top:26px;bottom:0;width:3px;background:var(--accent);box-shadow:0 0 8px #06120c99;transform:translateX(-50%)}
+.studio .comparing .wipe-line:after{content:"↔";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font:700 18px/30px Arial;color:#101814;background:var(--accent);text-align:center;width:30px;border-radius:50%}
+@media(max-width:480px){
+  .studio .compare.comparing .browser .before,.studio .comparing .wipe-line{top:19px}
+  .studio .compare fieldset label span{min-width:62px;padding-inline:9px}
+  .studio .compare .play-compare:not([hidden]){min-width:88px}
+}
 .studio .compare legend,.studio .compare input{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .studio .compare label span{display:block;text-align:center;min-width:86px;padding:7px 15px;font-size:14px;cursor:pointer;border-radius:6px;color:#dce5df}
 .studio .compare input:checked+span{color:#10211c;background:#f0f4ef;font-weight:650}
 .studio .compare input:focus-visible+span{outline:2px solid var(--accent);outline-offset:2px}
-.studio .browser .before,.studio .compare:has([value=before]:checked) .after{display:none}
-.studio .compare:has([value=before]:checked) .before{display:block}
+.studio .browser .before,.studio .compare:not(.comparing):has([value=before]:checked) .after{display:none}
+.studio .compare:not(.comparing):has([value=before]:checked) .before{display:block}
 .studio figcaption{padding-top:16px;display:grid;grid-template-columns:auto 1fr;align-items:baseline;gap:18px}
 .studio figcaption a{font-size:19px;letter-spacing:-.03em;font-weight:650}
 .studio figcaption a span,.studio .num{color:var(--accent)}

@@ -31,7 +31,8 @@
   for(const [key,flow] of Object.entries(flows)){
     for(const slug of flow.slugs) bySlug.set(slug,key);
   }
-  const enabled=matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)');
+  const enabled=matchMedia('(prefers-reduced-motion: no-preference)');
+  const hover=matchMedia('(hover: hover) and (pointer: fine)');
   const ru=document.documentElement.lang==='ru';
   const ns='http://www.w3.org/2000/svg';
   const svg=document.createElementNS(ns,'svg');
@@ -69,13 +70,38 @@
     frame.append(svg);
   }
   function bind(link:HTMLElement) {
-    link.addEventListener('pointerenter',()=>draw(link));
-    link.addEventListener('focus',()=>{if(link.matches(':focus-visible'))draw(link)});
+    link.addEventListener('pointerenter',()=>{if(hover.matches)draw(link)});
+    link.addEventListener('focus',()=>{if(hover.matches && link.matches(':focus-visible'))draw(link)});
     for(const event of ['pointerleave','blur','click'])link.addEventListener(event,()=>{
       if(link.contains(svg))svg.remove();
     });
   }
-  document.querySelectorAll<HTMLElement>('a[data-motion]').forEach(bind);
+  document.querySelectorAll<HTMLElement>('a[data-motion]').forEach(link=>{
+    bind(link);
+    const detail=link.hasAttribute('data-original-image');
+    const button=document.createElement('button');
+    button.type='button';
+    button.className='play-motion';
+    button.textContent=ru?'▶ Схема':'▶ Steps';
+    button.setAttribute('aria-label',ru?'Показать этапы работы':'Show workflow');
+    const host=link.parentElement!;
+    host.classList.add('motion-host');
+    host.append(button);
+    let timer:number|undefined;
+    function preview(){
+      clearTimeout(timer);
+      svg.remove();
+      draw(link);
+      timer=window.setTimeout(()=>{if(link.contains(svg))svg.remove()},4300);
+    }
+    button.addEventListener('click',preview);
+    if(detail && enabled.matches){
+      const observer=new IntersectionObserver(([entry])=>{
+        if(entry.isIntersecting){observer.disconnect();preview()}
+      },{threshold:0.55});
+      observer.observe(link);
+    }
+  });
   enabled.addEventListener('change',()=>svg.remove());
 </script>
 <style is:global>
@@ -88,5 +114,7 @@
   .motion-step{animation:motion-enter .36s ease-out both}
   @keyframes motion-line{from{stroke-dashoffset:1;opacity:0}to{stroke-dashoffset:0;opacity:1}}
   @keyframes motion-enter{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
-  @media(prefers-reduced-motion:reduce),(hover:none){.case-motion{display:none}}
+  .motion-host{position:relative}
+  .play-motion{position:absolute;right:10px;top:10px;z-index:1;border:1px solid #ffffff40;border-radius:6px;background:#0c1512;color:var(--accent);padding:7px 11px;font:650 13px/1.3 'Manrope Variable',sans-serif;cursor:pointer}
+  @media(prefers-reduced-motion:reduce){.case-motion,.play-motion{display:none}}
 </style>
